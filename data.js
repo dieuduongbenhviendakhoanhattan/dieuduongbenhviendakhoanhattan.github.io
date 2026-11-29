@@ -1561,8 +1561,8 @@ window.PULSE_DATA = {
     "en": "Tuyển dụng"
    },
    "intro": {
-    "vi": "Thông tin tuyển dụng của Bệnh viện Đa khoa Nhật Tân, cập nhật 25/11/2026. Thông báo chính thức chỉ đăng tại trang này và các kênh chính thức của bệnh viện.",
-    "en": "Thông tin tuyển dụng của Bệnh viện Đa khoa Nhật Tân, cập nhật 25/11/2026. Thông báo chính thức chỉ đăng tại trang này và các kênh chính thức của bệnh viện."
+    "vi": "Thông tin tuyển dụng của Bệnh viện Đa khoa Nhật Tân, cập nhật 29/11/2026. Thông báo chính thức chỉ đăng tại trang này và các kênh chính thức của bệnh viện.",
+    "en": "Thông tin tuyển dụng của Bệnh viện Đa khoa Nhật Tân, cập nhật 29/11/2026. Thông báo chính thức chỉ đăng tại trang này và các kênh chính thức của bệnh viện."
    },
    "sections": [
     {
@@ -1605,30 +1605,6 @@ window.PULSE_DATA = {
       "en": [
        "Nam, dưới 35 tuổi",
        "Tốt nghiệp trung cấp, cao đẳng ngành điện, điện tử, điện lạnh hoặc ngành liên quan",
-       "Ưu tiên người có kinh nghiệm"
-      ]
-     }
-    },
-    {
-     "h": {
-      "vi": "Nhân viên thông dịch tiếng Khmer: 01 người (đăng 06/11/2026)",
-      "en": "Nhân viên thông dịch tiếng Khmer: 01 người (đăng 06/11/2026)"
-     },
-     "p": {
-      "vi": "Hình thức làm việc: toàn thời gian. Quyền lợi: môi trường làm việc chuyên nghiệp, có cơ hội phát triển nghề nghiệp; BHXH, BHYT, BHTN, nghỉ phép, thưởng, lễ tết theo quy định; khám sức khỏe định kỳ hằng năm.",
-      "en": "Hình thức làm việc: toàn thời gian. Quyền lợi: môi trường làm việc chuyên nghiệp, có cơ hội phát triển nghề nghiệp; BHXH, BHYT, BHTN, nghỉ phép, thưởng, lễ tết theo quy định; khám sức khỏe định kỳ hằng năm."
-     },
-     "items": {
-      "vi": [
-       "Dưới 35 tuổi, tốt nghiệp trung cấp trở lên",
-       "Thành thạo tiếng Khmer cả 4 kỹ năng nghe, nói, đọc, viết",
-       "Thông dịch Khmer – Việt và ngược lại trong giao tiếp trực tiếp",
-       "Ưu tiên người có kinh nghiệm"
-      ],
-      "en": [
-       "Dưới 35 tuổi, tốt nghiệp trung cấp trở lên",
-       "Thành thạo tiếng Khmer cả 4 kỹ năng nghe, nói, đọc, viết",
-       "Thông dịch Khmer – Việt và ngược lại trong giao tiếp trực tiếp",
        "Ưu tiên người có kinh nghiệm"
       ]
      }
