@@ -2817,6 +2817,11 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-tang-huyet-ap.jpg",
      "caption": "Poster Tăng huyết áp"
+    },
+    "video": {
+     "src": "video/gdsk/reel-giam-muoi.mp4?v=20261129a",
+     "poster": "video/gdsk/reel-giam-muoi.jpg?v=20261129a",
+     "caption": "Video: Bữa ăn hôm nay, bớt mặn một chút (20 giây, giảm muối dưới 5 g mỗi ngày; hình minh họa AI; nguồn WHO)"
     }
    },
    {

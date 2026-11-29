@@ -1,5 +1,6 @@
 /* Bản dịch tiếng Anh: khóa là câu tiếng Việt trong data.js */
 window.PULSE_EN = {
+"Video: Bữa ăn hôm nay, bớt mặn một chút (20 giây, giảm muối dưới 5 g mỗi ngày; hình minh họa AI; nguồn WHO)": "Video: Today's meal, a little less salty (20 seconds, under 5 g of salt a day; AI illustrations; source WHO)",
 "Mở trang đăng ký": "Open booking page",
 "Mở Zalo Tổ Tiêm chủng": "Open the Immunization Unit on Zalo",
 "Đường dây nóng: 0855 08 03 04 (có Zalo)": "Hotline: 0855 08 03 04 (also on Zalo)",
