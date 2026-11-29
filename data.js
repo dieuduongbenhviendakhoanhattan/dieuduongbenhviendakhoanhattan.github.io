@@ -6591,7 +6591,7 @@ window.PULSE_DATA = {
       "h": "Làm ngay",
       "blocks": [
        {
-        "p": "Người bất tỉnh, gọi không đáp, không thở hoặc thở ngáp: hô hoán người hỗ trợ, gọi cấp cứu 115 (khi ở ngoài cộng đồng), bắt đầu ép tim ngay. Trong bệnh viện: gọi hỗ trợ, kích hoạt báo động nội viện. Tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Người bất tỉnh, gọi không đáp, không thở hoặc thở ngáp: hô hoán người hỗ trợ, nhờ người gọi ngay cơ sở y tế gần nhất (khi ở ngoài cộng đồng), bắt đầu ép tim ngay. Trong bệnh viện: gọi hỗ trợ, kích hoạt báo động nội viện. Tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
