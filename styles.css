@@ -1055,3 +1055,9 @@ html[lang="en"] .btn-booking::after, html[lang="en"] .booking-bar::after { conte
   .brand-text { display: none; }
   .main-nav a { padding: 8px 7px; font-size: 13.5px; }
 }
+
+/* Số điện thoại dưới mã QR, cho người không quét được */
+.qr-phone { font-weight: 700; color: #d0202a; margin: 6px 0; }
+.qr-phone a { color: #d0202a; font-size: 1.15em; text-decoration: underline; text-underline-offset: 3px; }
+:root[data-theme="dark"] .qr-phone, :root[data-theme="dark"] .qr-phone a { color: #ff6b6b; }
+.qr-phone-km { font-weight: 400; color: var(--muted, #444); font-family: "Noto Sans Khmer", "Khmer OS", "Khmer UI", sans-serif; }
