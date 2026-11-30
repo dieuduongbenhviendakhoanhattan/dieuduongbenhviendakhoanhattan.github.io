@@ -6,17 +6,42 @@
   var state = { lang: "en", category: "ALL", query: "", toolId: null };
   try {
     var saved = localStorage.getItem("pulse-lang");
-    state.lang = saved === "en" ? "en" : "vi";
+    state.lang = saved === "en" || saved === "km" ? saved : "vi";
   } catch (e) { state.lang = "vi"; }
 
   // Bản dịch tiếng Anh: tra theo câu tiếng Việt (i18n-en.js)
   var EN = window.PULSE_EN || {};
-  function tr(s) { return state.lang === "en" && typeof s === "string" && EN[s] ? EN[s] : s; }
-  function L(vi, en) { return state.lang === "en" ? en : vi; }
+  // Bản dịch tiếng Khmer (i18n-km.js): câu chưa dịch hiện tiếng Việt
+  var KM = window.PULSE_KM || {}, KMS = window.PULSE_KM_STATIC || {};
+  function tr(s) {
+    if (typeof s !== "string") return s;
+    if (state.lang === "en") return EN[s] || s;
+    if (state.lang === "km") return KM[s] || s;
+    return s;
+  }
+  // Câu ghép có số: dịch theo mẫu
+  var KMP = [
+    [/^Có (\d+) bài phù hợp\.$/, "មានអត្ថបទ $1 ត្រូវគ្នា។"],
+    [/^Có (\d+) bài\. Chọn nhóm chủ đề hoặc khoa bên dưới\.$/, "មានអត្ថបទ $1។ ជ្រើសក្រុមប្រធានបទ ឬផ្នែកខាងក្រោម។"],
+    [/^Xem thêm (\d+) tin$/, "មើលព័ត៌មាន $1 ទៀត"], [/^Xem thêm (\d+) chủ đề$/, "មើលប្រធានបទ $1 ទៀត"],
+    [/^Xem thêm (\d+) hoạt động$/, "មើលសកម្មភាព $1 ទៀត"], [/^Xem thêm (\d+) bài$/, "មើលអត្ថបទ $1 ទៀត"],
+    [/^Xem (\d+) bước$/, "មើល $1 ជំហាន"], [/^Tất cả khoa, bộ phận \((\d+) bài\)$/, "គ្រប់ផ្នែក ($1 អត្ថបទ)"],
+    [/^Phòng khám chuyên khoa \((\d+)\)$/, "បន្ទប់ពិនិត្យឯកទេស ($1)"], [/^Bài giáo dục sức khỏe \((\d+)\)$/, "អត្ថបទអប់រំសុខភាព ($1)"],
+    [/^Nguồn tham khảo \((\d+)\) — bấm để xem$/, "ឯកសារយោង ($1) — ចុចដើម្បីមើល"]
+  ];
+  function kmL(vi) {
+    if (KM[vi]) return KM[vi];
+    for (var i = 0; i < KMP.length; i++) if (KMP[i][0].test(vi)) return vi.replace(KMP[i][0], KMP[i][1]);
+    return vi;
+  }
+  function L(vi, en) { return state.lang === "en" ? en : (state.lang === "km" ? kmL(vi) : vi); }
   (function fillEn(o) {
     if (!o || typeof o !== "object") return;
     if (Array.isArray(o)) { o.forEach(fillEn); return; }
     if ("vi" in o && "en" in o) {
+      if (typeof o.vi === "string") o.km = KM[o.vi] || o.vi;
+      else if (Array.isArray(o.vi)) o.km = o.vi.map(function (x) { return KM[x] || x; });
+      else if (o.vi && typeof o.vi === "object") { o.km = {}; Object.keys(o.vi).forEach(function (k) { var v = o.vi[k]; o.km[k] = typeof v === "string" ? (KM[v] || v) : v; }); }
       if (typeof o.vi === "string") o.en = EN[o.vi] || (o.en && o.en !== o.vi ? o.en : o.vi);
       else if (Array.isArray(o.vi)) { var own = Array.isArray(o.en) ? o.en : []; o.en = o.vi.map(function (x, i) { return EN[x] || (own[i] && own[i] !== x ? own[i] : x); }); }
       else if (o.vi && typeof o.vi === "object") Object.keys(o.vi).forEach(function (k) {
@@ -28,6 +53,16 @@
     Object.keys(o).forEach(function (k) { fillEn(o[k]); });
   })(DATA);
 
+  DATA.i18n.km = Object.assign({}, DATA.i18n.vi, window.PULSE_KM_UI || {});
+  // Bài có bản tiếng Khmer: 3 điều cần nhớ trên thẻ bài cũng hiện tiếng Khmer
+  (function () {
+    var G = window.PULSE_GDSK_KM || {};
+    (DATA.gdsk && DATA.gdsk.topics || []).forEach(function (tp) {
+      var k = G[tp.slug]; if (!k || !k.remember) return;
+      (tp.points || []).forEach(function (p, i) { if (k.remember[i] && !KM[p]) KM[p] = k.remember[i]; });
+      if (tp.article && tp.article.remember) tp.article.remember.forEach(function (p, i) { if (k.remember[i] && !KM[p]) KM[p] = k.remember[i]; });
+    });
+  })();
   function t(key) { return DATA.i18n[state.lang][key]; }
 
   function el(tag, props, children) {
@@ -64,19 +99,23 @@
     document.querySelectorAll("[data-i18n-aria]").forEach(function (n) { n.setAttribute("aria-label", t(n.getAttribute("data-i18n-aria"))); });
     document.querySelectorAll("[data-en]").forEach(function (n) {
       if (n.dataset.vi == null) n.dataset.vi = n.innerHTML;
-      n.innerHTML = state.lang === "en" ? n.getAttribute("data-en") : n.dataset.vi;
+      var en = n.getAttribute("data-en");
+      n.innerHTML = state.lang === "en" ? en : (state.lang === "km" ? (KMS[en] || n.dataset.vi) : n.dataset.vi);
     });
     ["aria-label", "alt", "placeholder"].forEach(function (a) {
       document.querySelectorAll("[data-en-" + a + "]").forEach(function (n) {
         var k = "vi" + a.replace("-", "");
         if (n.dataset[k] == null) n.dataset[k] = n.getAttribute(a);
-        n.setAttribute(a, state.lang === "en" ? n.getAttribute("data-en-" + a) : n.dataset[k]);
+        var ea = n.getAttribute("data-en-" + a);
+        n.setAttribute(a, state.lang === "en" ? ea : (state.lang === "km" ? (KMS[ea] || n.dataset[k]) : n.dataset[k]));
       });
     });
     var lb = $("lang-btn");
-    lb.textContent = state.lang === "en" ? "VI" : "EN";
-    lb.setAttribute("aria-label", state.lang === "en" ? "Chuyển sang tiếng Việt" : "Switch to English");
+    lb.value = state.lang;
+    lb.setAttribute("aria-label", "Ngôn ngữ / Language / ភាសា");
     lb.setAttribute("title", lb.getAttribute("aria-label"));
+    var kn = $("km-note");
+    if (kn) { kn.hidden = state.lang !== "km"; kn.textContent = KM.__kmNote || ""; }
   }
 
   function renderTabs() {
@@ -499,8 +538,8 @@
   });
 
   // Language
-  $("lang-btn").addEventListener("click", function () {
-    state.lang = state.lang === "en" ? "vi" : "en";
+  $("lang-btn").addEventListener("change", function () {
+    state.lang = this.value === "en" || this.value === "km" ? this.value : "vi";
     try { localStorage.setItem("pulse-lang", state.lang); } catch (e) {}
     renderAll();
     if (state.toolId) fillDialog();
@@ -1166,6 +1205,8 @@
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
     var art = tp.article;
+    var kmArt = window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug];
+    if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g);
     } else if (art) {
@@ -1239,7 +1280,7 @@
       return el("a", ext ? { class: "lh-link", href: href, target: "_blank", rel: "noopener", text: label } : { class: "lh-link", href: href, text: label });
     };
     if (kind === "map") return el("p", {}, [a("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Bệnh viện Đa khoa Nhật Tân, 32 Phạm Ngọc Thạch, Châu Đốc, An Giang"), txt, true)]);
-    var li = el("li"), re = /(0\d{2,3}(?: ?\d){6,8})|([\w.+-]+@[\w-]+\.[\w.]+)|(\(có Zalo\)|\(also on Zalo\))/g, last = 0, m, phone = "";
+    var li = el("li"), re = /(0\d{2,3}(?: ?\d){6,8})|([\w.+-]+@[\w-]+\.[\w.]+)|(\(có Zalo\)|\(also on Zalo\)|\(មាន Zalo\))/g, last = 0, m, phone = "";
     while ((m = re.exec(txt))) {
       if (m.index > last) li.appendChild(document.createTextNode(txt.slice(last, m.index)));
       if (m[1]) { phone = m[1].replace(/ /g, ""); li.appendChild(a("tel:" + phone, m[1])); }
@@ -1263,7 +1304,7 @@
     if (page.intro) pageView.appendChild(el("p", { class: "page-intro", text: page.intro[state.lang] }));
     if (page.updated) {
       var d = new Date(page.updated + "T00:00:00");
-      pageView.appendChild(el("p", { class: "page-updated", text: t("lastUpdated") + ": " + d.toLocaleDateString(state.lang === "vi" ? "vi-VN" : "en-US", { year: "numeric", month: "long", day: "numeric" }) }));
+      pageView.appendChild(el("p", { class: "page-updated", text: t("lastUpdated") + ": " + d.toLocaleDateString(state.lang === "vi" ? "vi-VN" : (state.lang === "km" ? "km-KH" : "en-US"), { year: "numeric", month: "long", day: "numeric" }) }));
     }
     var lk = name === "privacy";
     page.sections.forEach(function (s, si) {
