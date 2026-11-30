@@ -54,6 +54,15 @@
   })(DATA);
 
   DATA.i18n.km = Object.assign({}, DATA.i18n.vi, window.PULSE_KM_UI || {});
+  // Bài có bản tiếng Khmer: 3 điều cần nhớ trên thẻ bài cũng hiện tiếng Khmer
+  (function () {
+    var G = window.PULSE_GDSK_KM || {};
+    (DATA.gdsk && DATA.gdsk.topics || []).forEach(function (tp) {
+      var k = G[tp.slug]; if (!k || !k.remember) return;
+      (tp.points || []).forEach(function (p, i) { if (k.remember[i] && !KM[p]) KM[p] = k.remember[i]; });
+      if (tp.article && tp.article.remember) tp.article.remember.forEach(function (p, i) { if (k.remember[i] && !KM[p]) KM[p] = k.remember[i]; });
+    });
+  })();
   function t(key) { return DATA.i18n[state.lang][key]; }
 
   function el(tag, props, children) {
@@ -1196,6 +1205,8 @@
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
     var art = tp.article;
+    var kmArt = window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug];
+    if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g);
     } else if (art) {
