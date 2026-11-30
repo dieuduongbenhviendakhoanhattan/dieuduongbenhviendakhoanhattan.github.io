@@ -4215,6 +4215,177 @@ window.PULSE_DATA = {
     }
    },
    {
+    "group": "ck",
+    "title": "Chăm sóc sau mổ mộng thịt",
+    "points": [
+     "Nhỏ thuốc đúng toa, đủ thời gian; không tự ý ngưng thuốc.",
+     "Không dụi mắt; đeo kính râm, đội nón khi ra ngoài để tránh nắng, gió, bụi.",
+     "Tái khám đúng hẹn; đau nhức tăng, nhìn mờ, mắt đỏ nhiều có ghèn: đến bệnh viện ngay."
+    ],
+    "slug": "mong-thit",
+    "khoa": "Khoa Liên chuyên khoa",
+    "article": {
+     "layout": "v2",
+     "code": "TTGDSK.MT.BTT",
+     "version": "01",
+     "issued": false,
+     "checked": "2026-11-30",
+     "lead": "Dành cho người bệnh vừa mổ mộng thịt (mộng mắt) và người chăm sóc.",
+     "heading": "Sau mổ mộng thịt: chăm sóc đúng, tái khám đúng hẹn, hạn chế mọc lại",
+     "urgent": {
+      "h": "Cần đến bệnh viện ngay",
+      "blocks": [
+       {
+        "p": "Đau nhức mắt tăng dần, nhìn mờ đi rõ, mắt đỏ nhiều, chảy ghèn vàng xanh, sưng nề mi hoặc bị va đập vào mắt mổ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+       }
+      ]
+     },
+     "remember": [
+      "Nhỏ thuốc đúng toa, đủ thời gian; không tự ý ngưng thuốc.",
+      "Không dụi mắt; đeo kính râm, đội nón khi ra ngoài để tránh nắng, gió, bụi.",
+      "Tái khám đúng hẹn; đau nhức tăng, nhìn mờ, mắt đỏ nhiều có ghèn: đến bệnh viện ngay."
+     ],
+     "sections": [
+      {
+       "h": "Hiểu đúng về mộng thịt",
+       "blocks": [
+        {
+         "p": "Mộng thịt là mô xơ có mạch máu mọc từ kết mạc (lòng trắng), thường ở góc trong mắt, lấn dần vào giác mạc (lòng đen). Bệnh liên quan nhiều đến ánh nắng, gió và bụi, hay gặp ở người làm việc ngoài trời. Mộng lớn gây cộm, đỏ, nhìn mờ hoặc che tầm nhìn; khi đó bác sĩ chỉ định mổ cắt mộng, thường kèm ghép kết mạc để giảm mọc lại. [1] [2]"
+        }
+       ]
+      },
+      {
+       "h": "Sau mổ, điều gì là bình thường",
+       "blocks": [
+        {
+         "items": [
+          "Cộm, xốn, chảy nước mắt, hơi đau trong vài ngày đầu.",
+          "Vùng mổ đỏ, có thể thấy chỉ khâu; đỏ giảm dần sau vài tuần.",
+          "Nhìn hơi mờ nhẹ do nước mắt và thuốc nhỏ."
+         ],
+         "ordered": false
+        },
+        {
+         "note": "Nếu cộm, đau tăng dần thay vì giảm dần, báo ngay nhân viên y tế hoặc đến bệnh viện."
+        }
+       ]
+      },
+      {
+       "h": "Chăm sóc tại nhà",
+       "blocks": [
+        {
+         "sub": "Băng mắt"
+        },
+        {
+         "items": [
+          "Giữ băng che mắt đến khi nhân viên y tế tháo hoặc hướng dẫn tháo; không tự gỡ băng sớm."
+         ],
+         "ordered": false
+        },
+        {
+         "sub": "Dùng thuốc"
+        },
+        {
+         "items": [
+          "Dùng thuốc nhỏ và thuốc uống đúng toa bác sĩ chuyên khoa mắt; thuốc nhỏ có thể kéo dài nhiều tuần, không tự ý ngưng.",
+          "Rửa tay trước khi nhỏ; đầu lọ thuốc không chạm vào mắt; nhỏ nhiều loại thì cách nhau ít nhất 5 phút.",
+          "Không tự mua thêm thuốc nhỏ mắt, nhất là thuốc có corticoid, để dùng kéo dài."
+         ],
+         "ordered": false
+        },
+        {
+         "sub": "Vệ sinh"
+        },
+        {
+         "items": [
+          "Không để nước, xà phòng, dầu gội vào mắt mổ trong khoảng 2 tuần đầu; lau mặt bằng khăn sạch, tránh vùng mắt.",
+          "Không trang điểm vùng mắt, không bơi lội trong thời gian bác sĩ dặn."
+         ],
+         "ordered": false
+        },
+        {
+         "sub": "Sinh hoạt"
+        },
+        {
+         "items": [
+          "Không dụi, không ấn vào mắt; khi ngủ có thể đeo tấm che mắt để tránh vô ý dụi.",
+          "Đeo kính râm hoặc kính bảo hộ khi ra ngoài; tránh khói, bụi, gió.",
+          "Ăn uống bình thường, không cần kiêng; hạn chế rượu bia, thuốc lá.",
+          "Xem ti vi, điện thoại vừa phải; nghỉ mắt khi thấy mỏi."
+         ],
+         "ordered": false
+        },
+        {
+         "sub": "Tái khám"
+        },
+        {
+         "items": [
+          "Tái khám đúng ngày ghi trên giấy hẹn của bệnh viện; bác sĩ sẽ kiểm tra vết mổ và cắt chỉ nếu cần.",
+          "Mang theo giấy hẹn, căn cước công dân (dùng thay thẻ bảo hiểm y tế) và các thuốc đang dùng.",
+          "Thắc mắc trong giờ hành chính, gọi số tư vấn ghi trên giấy hẹn."
+         ],
+         "ordered": false
+        }
+       ]
+      },
+      {
+       "h": "Phòng mộng mọc lại",
+       "blocks": [
+        {
+         "p": "Mộng thịt có thể mọc lại, nhất là trong năm đầu sau mổ. [2]"
+        },
+        {
+         "items": [
+          "Đeo kính chống tia cực tím, đội nón rộng vành khi ra nắng, lâu dài chứ không chỉ sau mổ.",
+          "Tránh để mắt khô: nghỉ mắt, dùng nước mắt nhân tạo nếu bác sĩ hướng dẫn.",
+          "Khám mắt định kỳ; thấy mộng mọc lại thì đi khám sớm."
+         ],
+         "ordered": false
+        }
+       ]
+      },
+      {
+       "h": "Đến bệnh viện ngay khi",
+       "blocks": [
+        {
+         "items": [
+          "Đau nhức mắt tăng dần, không đỡ với thuốc giảm đau thông thường.",
+          "Nhìn mờ đi rõ rệt so với ngày đầu sau mổ.",
+          "Mắt đỏ nhiều, chảy ghèn vàng hoặc xanh, mi mắt sưng nề.",
+          "Bị va đập vào mắt vừa mổ."
+         ],
+         "ordered": false
+        }
+       ]
+      }
+     ],
+     "quiz": [
+      {
+       "q": "Sau mổ mộng thịt có được dụi mắt không?",
+       "a": "Không. Dụi mắt có thể làm bung chỉ, chảy máu hoặc nhiễm trùng vùng mổ."
+      },
+      {
+       "q": "Làm gì để mộng ít mọc lại?",
+       "a": "Đeo kính râm, đội nón khi ra nắng, tránh gió bụi, dùng thuốc đủ thời gian và tái khám đúng hẹn."
+      }
+     ],
+     "refs": [
+      {
+       "t": "American Academy of Ophthalmology. What Is a Pinguecula and a Pterygium (Surfer's Eye)?",
+       "url": "https://www.aao.org/eye-health/diseases/pinguecula-pterygium",
+       "org": "American Academy of Ophthalmology"
+      },
+      {
+       "t": "MedlinePlus Medical Encyclopedia. Pterygium.",
+       "url": "https://medlineplus.gov/ency/article/001011.htm",
+       "org": "U.S. National Library of Medicine"
+      }
+     ],
+     "unit": "Khoa Liên chuyên khoa · Phòng Điều dưỡng"
+    },
+    "icon": "eye"
+   },
+   {
     "group": "me",
     "title": "Tật khúc xạ ở trẻ em",
     "points": [
@@ -14398,6 +14569,7 @@ window.PULSE_DATA = {
       "BK Mắt 2",
       [
        "duc-thuy-tinh-the",
+       "mong-thit",
        "viem-ket-mac",
        "tat-khuc-xa"
       ]
@@ -14407,6 +14579,7 @@ window.PULSE_DATA = {
       "BK Mắt 1",
       [
        "duc-thuy-tinh-the",
+       "mong-thit",
        "viem-ket-mac",
        "tat-khuc-xa"
       ]
