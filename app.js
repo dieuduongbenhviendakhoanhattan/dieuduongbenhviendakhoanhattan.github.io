@@ -745,7 +745,7 @@
     var hit = unitByCode(x.khoa);
     if (hit && x.khoa !== "kham-benh") pageView.appendChild(el("p", { class: "unit-also" }, [document.createTextNode(L("Điều trị nội trú liên quan: ", "Related inpatient department: ")), el("a", { href: "#/khoa/" + x.khoa, text: tr(hit.u.name) })]));
     pageView.appendChild(el("section", { class: "page-section khoa-qr" }, [el("h2", { text: L("Mã QR của phòng khám", "Clinic QR code") }),
-      el("img", { src: "img/qr/pk-" + x.slug + ".png", alt: L("Mã QR ", "QR code ") + x.name, loading: "lazy", width: "280" }),
+      el("img", { src: "img/qr/pk-" + x.slug + ".png?v=20261130a", alt: L("Mã QR ", "QR code ") + x.name, loading: "lazy", width: "280" }),
       el("p", { text: L("Dán tại cửa phòng khám; người bệnh quét để đăng ký khám và đọc bài giáo dục sức khỏe.", "Posted at the clinic door.") })]));
     document.title = x.name + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
@@ -945,7 +945,7 @@
     pageView.appendChild(sec);
     pageView.appendChild(el("section", { class: "page-section gdsk-qr" }, [
       el("h2", { text: L("Mã QR của đơn vị", "QR code for this unit") }),
-      el("img", { src: "img/qr/don-vi-" + key + ".png", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(name), width: "180", height: "180" }),
+      el("img", { src: "img/qr/don-vi-" + key + ".png?v=20261130a", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(name), width: "180", height: "180" }),
       el("p", { text: L("Quét mã để mở trang giới thiệu này trên điện thoại.", "Scan to open this introduction page on your phone.") }),
     ]));
   }
@@ -1223,7 +1223,7 @@
     }
     pageView.appendChild(el("section", { class: "page-section gdsk-qr" }, [
       el("h2", { text: L("Mã QR của chủ đề", "QR code for this topic") }),
-      el("img", { src: "img/qr/gdsk-" + tp.slug + ".png", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(tp.title), width: "180", height: "180" }),
+      el("img", { src: "img/qr/gdsk-" + tp.slug + ".png?v=20261130a", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(tp.title), width: "180", height: "180" }),
       el("p", { text: L("Quét mã để mở lại trang này trên điện thoại. Khoa có thể in mã này lên tờ bướm, poster.", "Scan to reopen this page on your phone. Wards can print this code on leaflets and posters.") }),
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
