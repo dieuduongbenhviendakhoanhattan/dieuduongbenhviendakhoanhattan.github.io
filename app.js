@@ -367,6 +367,8 @@
     "Trưởng phòng Điều dưỡng": ["Head of Nursing", "ប្រធានការិយាល័យគិលានុបដ្ឋាក"],
     "Tổ trưởng Tổ Tiêm chủng": ["Vaccination Team Lead", "ប្រធានក្រុមចាក់វ៉ាក់សាំង"],
     "Điều dưỡng trưởng": ["Head nurse", "ប្រធានគិលានុបដ្ឋាក"],
+    "Kỹ thuật viên trưởng": ["Lead technician", "ប្រធានអ្នកបច្ចេកទេស"],
+    "Người phụ trách": ["Person in charge", "អ្នកទទួលខុសត្រូវ"],
     "Hộ sinh trưởng": ["Head midwife", "ប្រធានឆ្មប"],
     "Kỹ thuật y trưởng": ["Head medical technologist", "ប្រធានអ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ"]
   };
@@ -374,6 +376,7 @@
     var facts = rich && rich.facts ? rich.facts.slice() : [];
     var fallback = DATA.unitFacts && DATA.unitFacts[code];
     if (fallback && fallback.head) facts.push(fallback.head);
+    if (fallback && fallback.clinicalHead) facts.push(fallback.clinicalHead);
     var seen = {}, rows = [];
     facts.forEach(function (fact) {
       var title = fact[0] === "KTY trưởng" ? "Kỹ thuật y trưởng" : fact[0];
@@ -917,6 +920,10 @@
     var head = take(/trưởng|Trưởng/);
     var defHead = grp === "Phòng chức năng" ? L("Trưởng phòng", "Head") : grp === "Tổ chuyên trách" ? L("Tổ trưởng", "Team leader") : L("Điều dưỡng trưởng", "Head nurse");
     out.push(head || (X.head ? [X.head[0], X.head[1]] : [defHead, PEND()]));
+    if (X.clinicalHead) {
+      var chTitle = X.clinicalHead[0], labels = unitLeadTitles[chTitle];
+      out.push([labels ? (state.lang === "km" ? labels[1] : L(chTitle, labels[0])) : chTitle, X.clinicalHead[1]]);
+    }
     out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), X.vitri || PEND()]);
     if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), X.giuong || PEND()]);
     var nl = take(/^Nhân (lực|sự)/); out.push(nl || [L("Nhân lực", "Staff"), X.nhanluc || PEND()]);

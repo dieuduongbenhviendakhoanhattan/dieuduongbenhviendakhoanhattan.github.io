@@ -14777,7 +14777,17 @@ window.PULSE_DATA = {
     "Trưởng khoa",
     "Trần Hoài Nam"
    ],
+   "clinicalHead": [
+    "Kỹ thuật viên trưởng",
+    "Nguyễn Hoàng Nam"
+   ],
    "nhanluc": "22 dược sĩ"
+  },
+  "dinh-duong": {
+   "head": [
+    "Người phụ trách",
+    "BS. Lý Hồng Nguyệt"
+   ]
   },
   "ksnk": {
    "head": [
