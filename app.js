@@ -470,7 +470,7 @@
     var cntEl = $("gdsk-count");
     if (cntEl) cntEl.textContent = (gdskQ || gdskGroup !== "all" || gdskKhoa !== "all") ? (list.length ? L("Có " + list.length + " bài phù hợp.", list.length + " matching articles.") : L("Chưa có bài phù hợp. Thử từ khác, hoặc gọi tổng đài 0296 3562 357 để được hướng dẫn.", "No matching article. Try another word or call 0296 3562 357.")) : L("Có " + list.length + " bài. Chọn nhóm chủ đề hoặc khoa bên dưới.", list.length + " articles. Pick a topic group or department below.");
     if (!list.length && gdskKhoa !== "all") {
-      box.appendChild(el("p", { class: "gdsk-empty", text: L("Bài truyền thông của " + gdskKhoa + " sẽ được bổ sung sau. Chọn \"Tất cả khoa, bộ phận\" để xem các bài hiện có.", "Articles from this department are coming soon.") }));
+      box.appendChild(el("p", { class: "gdsk-empty", text: (state.lang === "km" ? "មិនទាន់មានអត្ថបទអប់រំសុខភាពសម្រាប់ " + tr(gdskKhoa) + " ទេ។ សូមជ្រើសគ្រប់ផ្នែក ដើម្បីមើលអត្ថបទដែលមាន។" : L("Bài truyền thông của " + gdskKhoa + " sẽ được bổ sung sau. Chọn \"Tất cả khoa, bộ phận\" để xem các bài hiện có.", "Articles from this department are coming soon.")) }));
     }
     var base = window.innerWidth < 640 ? 6 : 8;
     var limit = (gdskAll || state.query || gdskQ) ? list.length : base;
@@ -919,7 +919,7 @@
     var out = [];
     var head = take(/trưởng|Trưởng/);
     var defHead = grp === "Phòng chức năng" ? L("Trưởng phòng", "Head") : grp === "Tổ chuyên trách" ? L("Tổ trưởng", "Team leader") : L("Điều dưỡng trưởng", "Head nurse");
-    out.push(head || (X.head ? [X.head[0], X.head[1]] : [defHead, PEND()]));
+    out.push(head || (X.head ? [state.lang === "km" ? tr(X.head[0]) : X.head[0], X.head[1]] : [defHead, PEND()]));
     if (X.clinicalHead) {
       var chTitle = X.clinicalHead[0], labels = unitLeadTitles[chTitle];
       out.push([labels ? (state.lang === "km" ? labels[1] : L(chTitle, labels[0])) : chTitle, X.clinicalHead[1]]);
@@ -1244,6 +1244,9 @@
     var art = tp.article;
     var kmArt = window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug];
     if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
+    if (state.lang === "km" && art && !kmArt) {
+      pageView.appendChild(el("p", { class: "art-pending", lang: "km", text: KM["Bản tiếng Khmer đầy đủ của bài này chưa có. Nội dung bên dưới bằng tiếng Việt. Nếu cần hỗ trợ, xin hỏi điều dưỡng hoặc gọi 0296 3562 357."] }));
+    }
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g);
     } else if (art) {
