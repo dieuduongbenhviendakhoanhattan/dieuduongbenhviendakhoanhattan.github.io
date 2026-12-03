@@ -330,7 +330,7 @@
       kt.textContent = "";
       var units = ["Phòng Điều dưỡng"];
       (DATA.departments || []).forEach(function (g) {
-        if (["lamsang", "canlamsang", "bophan"].indexOf(g.group) >= 0) g.units.forEach(function (u) { units.push(u.name); });
+        if (["lamsang", "canlamsang", "bophan", "to"].indexOf(g.group) >= 0) g.units.forEach(function (u) { units.push(u.name); });
       });
       var cnt = {};
       units.forEach(function (u) { cnt[u] = unitTopics(u).length; });
@@ -345,6 +345,21 @@
       sel.addEventListener("change", function () { gdskKhoa = sel.value; gdskAll = false; renderGdsk(); var s2 = $("gdsk-khoa-select"); if (s2) s2.focus(); });
       kt.appendChild(el("label", { class: "khoa-filter-label", for: "gdsk-khoa-select", text: L("Theo khoa, bộ phận:", "By department:") }));
       kt.appendChild(sel);
+    }
+    var info = $("gdsk-unit-info");
+    if (info) {
+      info.textContent = "";
+      var code = gdskKhoa === "all" ? null : unitCodeOf(gdskKhoa);
+      var hit = code ? unitByCode(code) : null;
+      info.hidden = !hit;
+      if (hit) {
+        var rich = DATA.khoa && DATA.khoa[code];
+        info.appendChild(el("section", { class: "page-section unit-card" }, [
+          el("p", { class: "unit-card-kicker", text: L("Thông tin đơn vị", "Unit information") }),
+          el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
+          el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
+        ]));
+      }
     }
     box.textContent = "";
     var best = 0, scored = DATA.gdsk.topics.filter(function (tp) {
@@ -829,7 +844,7 @@
     var u = hit.u, g = hit.g;
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
-    pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Danh sách khoa, phòng", "← Departments") }));
+    pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Truyền thông", "← Health communication") }));
     pageView.appendChild(el("div", { class: "unit-head" }, [
       el("img", { class: "art-logo", src: "logo-nhattan.png", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
       el("span", { class: "tag", style: "--c:#0b4f9c", text: tr(g.groupLabel) }),
@@ -976,7 +991,7 @@
   function renderRichKhoa(k) {
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
-    pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Danh sách khoa, phòng", "← Departments") }));
+    pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Truyền thông", "← Health communication") }));
     pageView.appendChild(el("span", { class: "tag", style: "--c:#0b4f9c", text: L("Trang khoa", "Department page") }));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(k.name) }));
     pageView.appendChild(el("p", { class: "page-intro", text: tr(k.intro) }));

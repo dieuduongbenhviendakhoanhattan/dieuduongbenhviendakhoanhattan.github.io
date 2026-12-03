@@ -212,7 +212,6 @@
           </ul>
         </div>
       </div>
-      <div style="margin:16px 0 8px"><a class="pill-btn big" style="display:inline-flex" href="#dept-section" data-en="Departments">Phòng, khoa</a></div>
       <p class="block-note tt-note" data-en="For reference only; does not replace your doctor's advice.">Thông tin tham khảo, không thay thế chỉ định của bác sĩ.</p>
       <div class="gdsk-find" role="search">
         <h3 id="gdsk-find-h" class="gdsk-find-h" data-en="What information do you need?">Bạn cần tìm thông tin gì?</h3>
@@ -224,17 +223,13 @@
         <p id="gdsk-count" class="gdsk-count" aria-live="polite"></p>
       </div>
       <div id="gdsk-tabs" class="tabs" role="group" aria-label="Nhóm chủ đề" data-en-aria-label="Topic groups"></div>
-      <div id="gdsk-khoa" class="khoa-filter" role="group" aria-label="Lọc theo khoa" data-en-aria-label="Filter by department"></div>
+      <div id="dept-section" style="scroll-margin-top:120px">
+        <div id="gdsk-khoa" class="khoa-filter" role="group" aria-label="Lọc theo khoa" data-en-aria-label="Filter by department"></div>
+        <div id="gdsk-unit-info" aria-live="polite" hidden></div>
+      </div>
       <div id="gdsk-list" class="gdsk-grid"></div>
       <button id="gdsk-more" class="more-btn" type="button" hidden>Xem thêm</button>
 
-      <section id="dept-section" class="block" aria-labelledby="dept-heading">
-        <div class="section-head">
-          <span class="kicker" data-en="DEPARTMENTS &amp; UNITS">PHÒNG, KHOA, BỘ PHẬN</span>
-          <h2 id="dept-heading" data-en="Offices, departments &amp; units">Phòng, khoa, bộ phận</h2>
-        </div>
-        <div id="dept-list" class="dept-groups"></div>
-      </section>
     </div>
   </section>
 
@@ -364,6 +359,6 @@
 <script src="i18n-en.js?v=20261130d"></script>
 <script src="i18n-km.js?v=20261202a"></script>
 <script src="gdsk-km.js?v=20261130d"></script>
-<script src="app.js?v=20261203b"></script>
+<script src="app.js?v=20261203c"></script>
 </body>
 </html>
