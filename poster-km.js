@@ -123,5 +123,70 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-tat-khuc-xa.webp",
     "thumb": "km-thumb-tat-khuc-xa.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ បញ្ហាកំហុសចំណាំងបែរនៃភ្នែកកុមារ"
+  },
+  "img/gdsk/poster-an-toan-nguoi-benh.jpg": {
+    "img": "km-poster-an-toan-nguoi-benh.webp",
+    "thumb": "km-thumb-an-toan-nguoi-benh.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សុវត្ថិភាពអ្នកជំងឺ"
+  },
+  "img/gdsk/poster-ngung-tim-ep-tim.jpg": {
+    "img": "km-poster-ngung-tim-ep-tim.webp",
+    "thumb": "km-thumb-ngung-tim-ep-tim.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បេះដូងឈប់ដើរចំពោះមនុស្សពេញវ័យ"
+  },
+  "img/gdsk/info-cap-cuu-ngung-tim-trong-benh-vien.jpg": {
+    "img": "km-poster-info-cap-cuu-ngung-tim-trong-benh-vien.webp",
+    "thumb": "km-thumb-info-cap-cuu-ngung-tim-trong-benh-vien.webp",
+    "caption": "គំនូសបង្ហាញ៖ សង្គ្រោះបន្ទាន់ពេលបេះដូង និងដង្ហើមឈប់"
+  },
+  "img/gdsk/poster-viem-da-co-dia.jpg": {
+    "img": "km-poster-viem-da-co-dia.webp",
+    "thumb": "km-thumb-viem-da-co-dia.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកស្បែកប្រភេទអាតូពី (អេកហ្សេម៉ា)"
+  },
+  "img/gdsk/poster-nhoi-mau-co-tim.jpg": {
+    "img": "km-poster-nhoi-mau-co-tim.webp",
+    "thumb": "km-thumb-nhoi-mau-co-tim.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺគាំងបេះដូង"
+  },
+  "img/gdsk/info-nhoi-mau-co-tim.jpg": {
+    "img": "km-poster-info-nhoi-mau-co-tim.webp",
+    "thumb": "km-thumb-info-nhoi-mau-co-tim.webp",
+    "caption": "គំនូសបង្ហាញ៖ ជំងឺគាំងបេះដូង"
+  },
+  "img/gdsk/poster-ran-can.jpg": {
+    "img": "km-poster-ran-can.webp",
+    "thumb": "km-thumb-ran-can.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពស់ចឹក"
+  },
+  "img/gdsk/poster-phan-ve.jpg": {
+    "img": "km-poster-phan-ve.webp",
+    "thumb": "km-thumb-phan-ve.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ប្រតិកម្មអាលែកហ្ស៊ីធ្ងន់ធ្ងរ"
+  },
+  "img/gdsk/poster-ngo-doc-thuoc-tru-sau.jpg": {
+    "img": "km-poster-ngo-doc-thuoc-tru-sau.webp",
+    "thumb": "km-thumb-ngo-doc-thuoc-tru-sau.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការពុលថ្នាំសម្លាប់សត្វល្អិត"
+  },
+  "img/gdsk/poster-ngo-doc-ruou-thuc-pham.jpg": {
+    "img": "km-poster-ngo-doc-ruou-thuc-pham.webp",
+    "thumb": "km-thumb-ngo-doc-ruou-thuc-pham.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការពុលស្រា និងអាហារ"
+  },
+  "img/gdsk/poster-quai-bi.jpg": {
+    "img": "km-poster-quai-bi.webp",
+    "thumb": "km-thumb-quai-bi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺស្រឡទែន"
+  },
+  "img/gdsk/poster-thuy-dau.jpg": {
+    "img": "km-poster-thuy-dau.webp",
+    "thumb": "km-thumb-thuy-dau.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺអុតស្វាយ"
+  },
+  "img/gdsk/poster-cham-soc-rang-mieng.jpg": {
+    "img": "km-poster-cham-soc-rang-mieng.webp",
+    "thumb": "km-thumb-cham-soc-rang-mieng.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំមាត់ធ្មេញ និងបង្ការធ្មេញពុក"
   }
 };
