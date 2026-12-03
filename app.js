@@ -402,6 +402,7 @@
   }
   // Approved department slogans: preserve their original Vietnamese wording.
   var gdskUnitSlogans = {
+    "noi-tq": "Người bệnh người thân, ân cần phục vụ",
     "tc": "Tiêm chủng dự phòng\nSức khoẻ cá nhân - Cộng đồng vững mạnh",
     "ptgmhs": "Vô trùng tuyệt đối, sai sót gần không",
     "noi-th": "Chăm sóc tận tình, hết mình phục vụ",
@@ -413,7 +414,7 @@
     "ngoai-ct": "Phục hồi chấn thương- Tăng cường hạnh phúc",
     "cdha": "Kỹ thuật tân tiến, chính xác, kịp thời.",
     "yhct": "Trí Tuệ Mồ Hôi - Phục Hồi Sức Khoẻ",
-    "phu-san": "Mẹ tròn con vuông an tâm vượt cạn"
+    "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn"
   };
   function gdskUnitSlogan(code) {
     if (!Object.prototype.hasOwnProperty.call(gdskUnitSlogans, code)) return null;
