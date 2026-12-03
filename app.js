@@ -402,17 +402,17 @@
   }
   // Approved department slogans: preserve their original Vietnamese wording.
   var gdskUnitSlogans = {
-    "noi-tq": "Người bệnh người thân, ân cần phục vụ",
-    "tc": "Tiêm chủng dự phòng\nSức khoẻ cá nhân - Cộng đồng vững mạnh",
-    "ptgmhs": "Vô trùng tuyệt đối, sai sót gần không",
-    "noi-th": "Chăm sóc tận tình, hết mình phục vụ",
+    "noi-tq": "Người bệnh người thân - ân cần phục vụ",
+    "tc": "Tiêm chủng dự phòng - Sức khoẻ cá nhân - Cộng đồng vững mạnh",
+    "ptgmhs": "Vô trùng tuyệt đối - sai sót gần không",
+    "noi-th": "Chăm sóc tận tình - hết mình phục vụ",
     "nhi": "Sức khoẻ của trẻ - Vui vẻ mẹ cha - Thầy thuốc làm tròn - Kiện toàn cho trẻ",
     "ngoai-tq": "Kỹ thuật chuyên sâu - Giúp mau lành bệnh",
-    "tnt": "Tận Tâm - chu đáo - An toàn- Hiệu quả",
-    "cap-cuu": "nhanh chóng kịp thời tận lực tận tâm",
-    "truyen-nhiem": "Phòng Chống bệnh lây, chung tay trách nhiệm",
-    "ngoai-ct": "Phục hồi chấn thương- Tăng cường hạnh phúc",
-    "cdha": "Kỹ thuật tân tiến, chính xác, kịp thời.",
+    "tnt": "Tận Tâm - chu đáo - An toàn - Hiệu quả",
+    "cap-cuu": "nhanh chóng kịp thời - tận lực tận tâm",
+    "truyen-nhiem": "Phòng Chống bệnh lây - chung tay trách nhiệm",
+    "ngoai-ct": "Phục hồi chấn thương - Tăng cường hạnh phúc",
+    "cdha": "Kỹ thuật tân tiến - chính xác, kịp thời.",
     "yhct": "Trí Tuệ Mồ Hôi - Phục Hồi Sức Khoẻ",
     "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn"
   };
