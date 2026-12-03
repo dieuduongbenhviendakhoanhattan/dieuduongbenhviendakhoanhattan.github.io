@@ -450,7 +450,6 @@
           card = el("a", { class: "dept-card dept-" + g.group + " dept-has-page", href: "#/khoa/" + u.page }, [
             el("span", { class: "dept-name", text: tr(u.name) }),
             (u.roles && u.roles.length) ? el("span", { class: "dept-roles" }, u.roles.map(function (r) { return el("span", { class: "role-tag", text: tr(r) }); })) : null,
-            el("span", { class: "dept-page-link", text: L("Xem giới thiệu →", "View introduction →") }),
           ]);
         } else {
           card.addEventListener("click", function () { card.setAttribute("aria-expanded", String(card.getAttribute("aria-expanded") !== "true")); });
@@ -649,19 +648,12 @@
   }
 
   function unitGdskList(name) { return unitTopics(name); }
-  function cpkLink() { return el("a", { class: "cpk-link", href: "#/chon-phong-kham", text: L("Chưa biết chọn phòng khám nào? Dùng trợ lý gợi ý →", "Not sure which clinic? Use the helper →") }); }
-  function addClinicHelper() {
-    if (!DATA.trolyPK) return;
-    var intro = pageView.querySelector(".page-intro");
-    if (intro && intro.nextSibling) pageView.insertBefore(cpkLink(), intro.nextSibling); else pageView.appendChild(cpkLink());
-  }
   function pkGuide() {
     var P = DATA.phongkham;
     return el("section", { class: "page-section pk-guide" }, [
       el("h2", { text: L("Hướng dẫn khi đi khám", "Visiting the clinic") }),
       el("ul", {}, P.huongdan.map(function (x) { return telify(el("li"), x); })),
       el("p", { class: "unit-guide-hint", text: L("Giờ khám: ", "Hours: ") + P.gio }),
-      DATA.trolyPK ? cpkLink() : null,
     ].filter(Boolean));
   }
   function pkList() {
@@ -711,7 +703,6 @@
     pageView.appendChild(el("span", { class: "tag", style: "--c:#0b4f9c", text: L("Phòng khám", "Clinic") }));
     pageView.appendChild(el("h1", { class: "page-title", text: x.name }));
     pageView.appendChild(el("p", { class: "page-intro", text: L("Thuộc Khoa Khám bệnh, Bệnh viện Đa khoa Nhật Tân. Giờ khám: ", "Outpatient department, Nhat Tan General Hospital. Hours: ") + P.gio + "." }));
-    addClinicHelper();
     pageView.appendChild(pkGuide());
     var tps = x.topics.map(function (s) { return DATA.gdsk.topics.filter(function (t) { return t.slug === s; })[0]; }).filter(Boolean);
     pageView.appendChild(el("section", { class: "page-section unit-gdsk" }, [el("h2", { text: L("Bài giáo dục sức khỏe nên đọc", "Health education articles") }),
@@ -798,7 +789,7 @@
   function renderKhoaPage(key) {
     var hit = unitByCode(key);
     var k = DATA.khoa && DATA.khoa[key];
-    if (!k) { renderUnitPage(hit); var uv = DATA.unitVideo && DATA.unitVideo[key]; if (uv) pageView.appendChild(el("section", { class: "page-section" }, [el("h2", { text: L("Video truyền thông", "Videos") })].concat([].concat(uv).map(reelFigure)))); unitExtras(hit, key); addClinicHelper(); return; }
+    if (!k) { renderUnitPage(hit); var uv = DATA.unitVideo && DATA.unitVideo[key]; if (uv) pageView.appendChild(el("section", { class: "page-section" }, [el("h2", { text: L("Video truyền thông", "Videos") })].concat([].concat(uv).map(reelFigure)))); unitExtras(hit, key); return; }
     currentKhoa = key; renderRichKhoa(k);
     if (key === "kham-benh" && DATA.phongkham) {
       var vsec = pageView.querySelector(".reel") ? pageView.querySelector(".reel").parentNode : null;
@@ -806,7 +797,6 @@
       pageView.insertBefore(pkGuide(), ref); pageView.insertBefore(pkList(), ref); if (DATA.buongkham) pageView.insertBefore(bkList(), ref);
     }
     unitExtras(hit || { u: { name: k.name, page: key } }, key);
-    addClinicHelper();
     document.title = tr(k.name) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
   // Khung "Thông tin đơn vị" thống nhất cho mọi khoa, phòng, bộ phận: người phụ trách, vị trí, giường bệnh (đơn vị có giường), nhân lực, hoạt động, tổng đài.
@@ -1194,7 +1184,6 @@
         el("h2", { text: tr(owner.u.name) }),
         el("p", { text: rich && rich.intro ? tr(rich.intro) : tr(owner.u.desc) }),
         (DATA.huongdan && (DATA.huongdan.show.all.indexOf(owner.g.group) >= 0 || DATA.huongdan.show.all.indexOf(owner.g.group + ":" + owner.u.page) >= 0)) ? el("p", { class: "unit-card-note", text: L("Trang giới thiệu có: nội quy khoa, quyền lợi bảo hiểm y tế, hướng dẫn khi nhập viện, trong khi nằm viện và khi ra viện.", "The unit page includes ward rules, health insurance benefits and admission, inpatient and discharge guidance.") }) : null,
-        el("a", { class: "art-btn unit-card-btn", href: "#/khoa/" + owner.u.page }, [el("span", { text: L("Xem giới thiệu " + tr(owner.u.name), "View introduction") }), el("strong", { text: "→" })]),
       ]));
     }
     pageView.appendChild(el("section", { class: "page-section gdsk-qr" }, [
