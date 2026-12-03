@@ -118,5 +118,10 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-nuoi-con-bang-sua-me.webp",
     "thumb": "km-thumb-nuoi-con-bang-sua-me.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ការបំបៅកូនដោយទឹកដោះម្តាយ"
+  },
+  "img/gdsk/poster-tat-khuc-xa.jpg": {
+    "img": "km-poster-tat-khuc-xa.webp",
+    "thumb": "km-thumb-tat-khuc-xa.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បញ្ហាកំហុសចំណាំងបែរនៃភ្នែកកុមារ"
   }
 };
