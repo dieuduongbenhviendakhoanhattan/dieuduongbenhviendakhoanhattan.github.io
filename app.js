@@ -424,21 +424,22 @@
   function renderDepts() {
     var box = $("dept-list");
     if (!box || !DATA.departments) return;
+    var groups = DATA.departments.filter(function (g) { return g.group !== "phong"; });
     box.textContent = "";
     var total = 0;
-    DATA.departments.forEach(function (g) { if (g.group !== "phong" && g.group !== "to") total += g.units.length; });
+    groups.forEach(function (g) { if (g.group !== "phong" && g.group !== "to") total += g.units.length; });
     var c = $("dept-count"); if (c) c.textContent = total;
     var searching = !!state.query;
-    if (!deptGroup) deptGroup = DATA.departments[0].group;
+    if (!groups.some(function (g) { return g.group === deptGroup; })) deptGroup = groups.length ? groups[0].group : null;
     var tabs = el("div", { class: "tabs seg-tabs", role: "group", "aria-label": L("Nhóm đơn vị", "Unit group") });
-    DATA.departments.forEach(function (g) {
+    groups.forEach(function (g) {
       var b = el("button", { class: "tab", type: "button", style: "--c:#0b4f9c", "aria-pressed": String(!searching && deptGroup === g.group), text: tr(g.groupLabel) + " (" + g.units.length + ")" });
       b.addEventListener("click", function () { deptGroup = g.group; renderDepts(); });
       tabs.appendChild(b);
     });
     box.appendChild(tabs);
     var grid = el("div", { class: "dept-grid" });
-    DATA.departments.forEach(function (g) {
+    groups.forEach(function (g) {
       if (!searching && g.group !== deptGroup) return;
       g.units.filter(function (u) { return matches(state.query, [tr(u.name), tr(u.desc)]); }).forEach(function (u) {
         var card = el("button", { class: "dept-card dept-" + g.group, type: "button", "aria-expanded": "false" }, [
