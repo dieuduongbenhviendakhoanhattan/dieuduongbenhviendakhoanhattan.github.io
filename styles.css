@@ -1156,3 +1156,22 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
 }
 #gdsk-unit-info .unit-lead-contacts dd:last-child { margin-bottom: 0; }
 .unit-lead-hint, .unit-lead-missing { margin: 0; color: var(--muted); font-size: 14px; }
+
+/* Slogans remain directly under the selected unit name. */
+.unit-card .unit-slogan {
+  display: block;
+  align-content: center;
+  min-block-size: 3.4rem;
+  margin: .55rem 0 .9rem;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #123961, #145887);
+  color: #fff;
+  font-size: clamp(1.15rem, 1rem + .8vw, 1.55rem);
+  letter-spacing: .005em;
+  text-wrap: pretty;
+  box-shadow: 0 4px 12px rgba(15, 51, 87, .16);
+}
+:root[data-theme="dark"] .unit-card .unit-slogan {
+  background: linear-gradient(135deg, #1a4775, #195381);
+  box-shadow: none;
+}
