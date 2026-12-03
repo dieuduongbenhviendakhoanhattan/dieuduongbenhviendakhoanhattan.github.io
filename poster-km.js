@@ -203,5 +203,15 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-chuan-bi-truoc-mo.webp",
     "thumb": "km-thumb-chuan-bi-truoc-mo.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ របៀបងូតទឹកមុនវះកាត់"
+  },
+  "img/gdsk/poster-cham-soc-bo-bot.jpg": {
+    "img": "km-poster-cham-soc-bo-bot.webp",
+    "thumb": "km-thumb-cham-soc-bo-bot.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំបង់ម្នាងសិលា និងរណប"
+  },
+  "img/gdsk/poster-tap-van-dong-tai-nha.jpg": {
+    "img": "km-poster-tap-van-dong-tai-nha.webp",
+    "thumb": "km-thumb-tap-van-dong-tai-nha.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ហាត់ចលនាស្តារនីតិសម្បទានៅផ្ទះ"
   }
 };
