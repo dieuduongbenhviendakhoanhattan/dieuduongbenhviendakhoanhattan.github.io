@@ -68,5 +68,25 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-viem-gan-b.webp",
     "thumb": "km-thumb-viem-gan-b.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកថ្លើមប្រភេទ B"
+  },
+  "img/gdsk/poster-lao-phoi.jpg": {
+    "img": "km-poster-lao-phoi.webp",
+    "thumb": "km-thumb-lao-phoi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរបេងសួត"
+  },
+  "img/gdsk/poster-sot-xuat-huyet.jpg": {
+    "img": "km-poster-sot-xuat-huyet.webp",
+    "thumb": "km-thumb-sot-xuat-huyet.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រួមគ្នាបង្ការជំងឺគ្រុនឈាម"
+  },
+  "img/gdsk/poster-soi.jpg": {
+    "img": "km-poster-soi.webp",
+    "thumb": "km-thumb-soi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺកញ្ជ្រឹល"
+  },
+  "img/gdsk/poster-tay-chan-mieng-o-tre.jpg": {
+    "img": "km-poster-tay-chan-mieng-o-tre.webp",
+    "thumb": "km-thumb-tay-chan-mieng-o-tre.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺដៃ ជើង និងមាត់"
   }
 };
