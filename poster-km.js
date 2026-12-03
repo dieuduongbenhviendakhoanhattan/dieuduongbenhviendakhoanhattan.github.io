@@ -223,5 +223,10 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-duc-thuy-tinh-the.webp",
     "thumb": "km-thumb-duc-thuy-tinh-the.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺភ្នែកឡើងបាយ"
+  },
+  "img/gdsk/poster-cham-soc-cau-noi-fav.jpg": {
+    "img": "km-poster-cham-soc-cau-noi-fav.webp",
+    "thumb": "km-thumb-cham-soc-cau-noi-fav.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំកន្លែងតភ្ជាប់សរសៃឈាម FAV"
   }
 };
