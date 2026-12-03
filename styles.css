@@ -1124,3 +1124,35 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
 @media (prefers-reduced-motion: no-preference) {
   .news-card:is(:hover, :focus-visible) .news-illustration { transform: translateY(-2px) scale(1.06); }
 }
+
+/* The news thumbnails share one optimized photographic contact sheet. */
+.news-card .news-thumb { overflow: hidden; }
+.news-card .news-thumb .news-photo {
+  position: absolute;
+  display: block;
+  left: var(--photo-x);
+  top: var(--photo-y);
+  width: 300%;
+  height: 300%;
+  max-width: none;
+  pointer-events: none;
+}
+
+/* Show the clinical lead before the department description. */
+#gdsk-unit-info .unit-lead-contacts {
+  grid-template-columns: 1fr;
+  gap: 4px;
+  margin: 10px 0 14px;
+  padding: 12px 14px;
+  border-inline-start: 4px solid #3075b6;
+  background: var(--topbar-bg);
+}
+#gdsk-unit-info .unit-lead-contacts dd {
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: clamp(18px, 2.3vw, 22px);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+#gdsk-unit-info .unit-lead-contacts dd:last-child { margin-bottom: 0; }
+.unit-lead-hint, .unit-lead-missing { margin: 0; color: var(--muted); font-size: 14px; }

@@ -156,16 +156,29 @@
     drop: '<path fill="#ff8ea2" d="M32 10C25 20 16 28 16 38a16 16 0 0 0 32 0c0-10-9-18-16-28Z"/><path d="M23 36c-1 6 2 10 7 11" fill="none" stroke="#ffe9ed" stroke-width="3" stroke-linecap="round"/><path d="M39 31v12m-6-6h12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>',
     award: '<path fill="#93e3c3" d="m20 31-5 24 11-5 6 5 5-22Zm24 0 5 24-11-5-6 5-5-22Z"/><circle cx="32" cy="27" r="17" fill="#ffd778"/><circle cx="32" cy="27" r="12" fill="#fff1b9"/><path d="m26 27 4 4 8-9" fill="none" stroke="#178164" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
   };
-  function newsIllustration(n) {
+  function newsArtKey(n) {
     var byUrl = { "#/hoidap": "chat", "#/daotao": "book", "#/khoa/tc": "vaccine", "#/khoa/tnt": "drop" };
     var byCategory = { SUCKHOE: "heart", HOATDONG: "activity", DAOTAO: "book", CHATLUONG: "award" };
-    var key = byUrl[n.url] || byCategory[n.category] || "activity";
+    return byUrl[n.url] || byCategory[n.category] || "activity";
+  }
+  function newsIllustration(key) {
     return '<svg class="news-illustration" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="27" fill="#fff" opacity=".13"/><path d="M52 10v8m-4-4h8M11 46v6m-3-3h6" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".65"/>' + NEWS_ART[key] + '</svg>';
   }
   function newsCard(n) {
       var cat = DATA.categories[n.category];
       var thumb = el("div", { class: "news-thumb", "aria-hidden": "true" });
-      thumb.innerHTML = newsIllustration(n);
+      var artKey = newsArtKey(n);
+      thumb.innerHTML = newsIllustration(artKey);
+      var photoCell = ({ heart: 0, chat: 1, book: 2, activity: 3, vaccine: 4, drop: 5, award: 6 })[artKey];
+      if (n.url === "#/khoa/yhct") photoCell = 7;
+      var photo = el("img", {
+        class: "news-photo", src: "news-photo-grid.webp", alt: "", width: "768", height: "768",
+        decoding: "async", loading: "lazy",
+        style: "--photo-x:" + (-(photoCell % 3) * 100) + "%;--photo-y:" + (-Math.floor(photoCell / 3) * 100) + "%"
+      });
+      photo.addEventListener("load", function () { thumb.title = L("Ảnh minh họa tạo bằng AI", "AI-generated illustrative image"); }, { once: true });
+      photo.addEventListener("error", function () { photo.remove(); }, { once: true });
+      thumb.appendChild(photo);
       var body = el("div", { class: "news-body" }, [
         el("div", { class: "news-meta" }, [
           el("span", { class: "tag", text: cat.label[state.lang] }),
@@ -351,6 +364,7 @@
     ]);
   }
   var unitLeadTitles = {
+    "Trưởng phòng Điều dưỡng": ["Head of Nursing", "ប្រធានការិយាល័យគិលានុបដ្ឋាក"],
     "Điều dưỡng trưởng": ["Head nurse", "ប្រធានគិលានុបដ្ឋាក"],
     "Hộ sinh trưởng": ["Head midwife", "ប្រធានឆ្មប"],
     "Kỹ thuật y trưởng": ["Head medical technologist", "ប្រធានអ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ"]
@@ -362,6 +376,7 @@
     var seen = {}, rows = [];
     facts.forEach(function (fact) {
       var title = fact[0] === "KTY trưởng" ? "Kỹ thuật y trưởng" : fact[0];
+      if (code === "dieu-duong" && title === "Trưởng phòng") title = "Trưởng phòng Điều dưỡng";
       if (!Object.prototype.hasOwnProperty.call(unitLeadTitles, title) || !fact[1] || seen[title]) return;
       seen[title] = true;
       var labels = unitLeadTitles[title];
@@ -376,7 +391,9 @@
       }
       rows.push(el("dt", { text: label }), detail);
     });
-    return rows.length ? el("dl", { class: "khoa-facts unit-lead-contacts" }, rows) : null;
+    if (rows.length) return el("dl", { class: "khoa-facts unit-lead-contacts" }, rows);
+    var note = state.lang === "km" ? "មិនទាន់មានឈ្មោះអ្នកទទួលខុសត្រូវសម្រាប់ផ្នែកនេះទេ។" : L("Trang chưa có tên người phụ trách chuyên môn của đơn vị này.", "The clinical lead for this unit is not listed yet.");
+    return el("p", { class: "unit-lead-missing", text: note });
   }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
@@ -408,6 +425,10 @@
       sel.addEventListener("change", function () { gdskKhoa = sel.value; gdskAll = false; renderGdsk(); var s2 = $("gdsk-khoa-select"); if (s2) s2.focus(); });
       kt.appendChild(el("label", { class: "khoa-filter-label", for: "gdsk-khoa-select", text: L("Theo khoa, bộ phận:", "By department:") }));
       kt.appendChild(sel);
+      if (gdskKhoa === "all") {
+        var hint = state.lang === "km" ? "ជ្រើសរើសផ្នែកមួយ ដើម្បីមើលឈ្មោះអ្នកទទួលខុសត្រូវ ប្រសិនបើមាន។" : L("Chọn một đơn vị để xem tên người phụ trách (nếu có).", "Select a unit to see its clinical lead, if listed.");
+        kt.appendChild(el("p", { class: "unit-lead-hint", text: hint }));
+      }
     }
     var info = $("gdsk-unit-info");
     if (info) {
@@ -420,8 +441,8 @@
         info.appendChild(el("section", { class: "page-section unit-card" }, [
           el("p", { class: "unit-card-kicker", text: L("Thông tin đơn vị", "Unit information") }),
           el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
-          el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
           unitLeadContacts(code, rich),
+          el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
           unitCareRoles(hit.u),
         ]));
       }
