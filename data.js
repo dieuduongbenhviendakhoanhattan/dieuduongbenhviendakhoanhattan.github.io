@@ -12661,10 +12661,6 @@ window.PULSE_DATA = {
      "55 người: 12 bác sĩ, 36 điều dưỡng, 04 dược sĩ, 03 nhân viên khác"
     ],
     [
-     "Đăng ký khám trực tuyến",
-     "Có, quét mã QR ở cuối trang"
-    ],
-    [
      "Tổng đài, cấp cứu 24/24",
      "0296 3562 357"
     ],
@@ -12707,12 +12703,6 @@ window.PULSE_DATA = {
      ]
     }
    ],
-   "qr": {
-    "title": "Đăng ký khám trực tuyến",
-    "img": "img/qr/dang-ky-kham.png",
-    "href": "https://89338.byt.vn/kcb/dang-ky-kham",
-    "text": "Quét mã hoặc bấm nút để đăng ký khám trước trên cổng thông tin của bệnh viện, giảm thời gian chờ tại quầy."
-   },
    "photos": [
     [
      "img/khoa/kham-benh-01.jpg",
@@ -13709,11 +13699,10 @@ window.PULSE_DATA = {
  "phongkham": {
   "updated": "2026-11-22",
   "source": "Danh mục chuyên khoa trên cổng đăng ký khám của bệnh viện (89338.byt.vn), 22/11/2026",
-  "intro": "Danh sách phòng khám theo chuyên khoa tại Khoa Khám bệnh. Mỗi phòng khám có mã QR riêng dẫn đến trang này: đăng ký khám trực tuyến và các bài giáo dục sức khỏe phù hợp.",
+  "intro": "Danh sách phòng khám theo chuyên khoa tại Khoa Khám bệnh. Mỗi phòng khám có mã QR dẫn đến thông tin phòng khám và các bài giáo dục sức khỏe phù hợp.",
   "huongdan": [
-   "Khám lần đầu hoặc muốn đổi sang phòng khám khác: gọi tổng đài 0296 3562 357 hoặc hỏi Tổ Nhận bệnh để được tư vấn chọn phòng khám (chuyên khoa) phù hợp, sau đó mới đăng ký.",
+   "Khám lần đầu hoặc muốn đổi sang phòng khám khác: gọi tổng đài 0296 3562 357 hoặc hỏi Tổ Nhận bệnh để được tư vấn chọn phòng khám (chuyên khoa) phù hợp.",
    "Tái khám: chọn lại đúng phòng khám (chuyên khoa) đã khám lần trước, mang theo giấy hẹn tái khám, đơn thuốc và kết quả cũ.",
-   "Đăng ký trước ít nhất 1 ngày; chọn khung giờ khám: sáng 7g00 – 11g00, chiều 13g00 – 17g00.",
    "Mang theo căn cước công dân, thẻ BHYT (hoặc ứng dụng VNeID) khi đến khám."
   ],
   "gio": "Sáng 7g00 – 11g00 · Chiều 13g00 – 17g00 (khung 1 giờ)",
