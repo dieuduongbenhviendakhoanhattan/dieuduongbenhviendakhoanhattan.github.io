@@ -334,6 +334,34 @@
       }))
     ]);
   }
+  var unitLeadTitles = {
+    "Điều dưỡng trưởng": ["Head nurse", "ប្រធានគិលានុបដ្ឋាក"],
+    "Hộ sinh trưởng": ["Head midwife", "ប្រធានឆ្មប"],
+    "Kỹ thuật y trưởng": ["Head medical technologist", "ប្រធានអ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ"]
+  };
+  function unitLeadContacts(code, rich) {
+    var facts = rich && rich.facts ? rich.facts.slice() : [];
+    var fallback = DATA.unitFacts && DATA.unitFacts[code];
+    if (fallback && fallback.head) facts.push(fallback.head);
+    var seen = {}, rows = [];
+    facts.forEach(function (fact) {
+      var title = fact[0] === "KTY trưởng" ? "Kỹ thuật y trưởng" : fact[0];
+      if (!Object.prototype.hasOwnProperty.call(unitLeadTitles, title) || !fact[1] || seen[title]) return;
+      seen[title] = true;
+      var labels = unitLeadTitles[title];
+      var label = state.lang === "km" ? labels[1] : L(title, labels[0]);
+      var detail = el("dd", { text: fact[1] });
+      // Only show a contact explicitly published for this person, never the unit or hospital switchboard.
+      var phone = typeof fact[2] === "string" ? fact[2].trim() : "";
+      var digits = phone.replace(/[ .()-]/g, "");
+      if (/^(?:0\d{9,10}|\+84\d{8,10})$/.test(digits)) {
+        detail.appendChild(document.createTextNode(" · "));
+        detail.appendChild(el("a", { href: "tel:" + digits, text: phone }));
+      }
+      rows.push(el("dt", { text: label }), detail);
+    });
+    return rows.length ? el("dl", { class: "khoa-facts unit-lead-contacts" }, rows) : null;
+  }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
     if (!box || !DATA.gdsk) return;
@@ -377,6 +405,7 @@
           el("p", { class: "unit-card-kicker", text: L("Thông tin đơn vị", "Unit information") }),
           el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
           el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
+          unitLeadContacts(code, rich),
           unitCareRoles(hit.u),
         ]));
       }
