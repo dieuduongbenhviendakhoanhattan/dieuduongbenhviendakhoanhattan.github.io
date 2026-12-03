@@ -505,7 +505,8 @@
       var g = G[tp.group];
       var a = el("a", { class: "gdsk-pcard", href: "#/gdsk/" + tp.slug, style: "--c:" + g.color, "aria-label": L("Đọc bài ", "Read ") + tr(tp.title) });
       if (tp.poster) {
-        a.appendChild(el("span", { class: "gdsk-pimg" }, [el("img", { src: tp.poster.img.replace("img/gdsk/", "img/gdsk/thumb/"), alt: tr(tp.poster.caption), loading: "lazy", width: "440", height: "622" })]));
+        var thumb = choosePoster(tp.poster, true);
+        a.appendChild(el("span", { class: "gdsk-pimg" }, [el("img", { src: thumb.img, alt: thumb.caption, loading: "lazy", width: "440", height: "622" })]));
       } else {
         var ph = el("span", { class: "gdsk-pimg gdsk-pph" }, [el("span", { class: "gdsk-pph-ico" }), el("span", { class: "gdsk-pph-t", text: tr(tp.title) }), el("span", { class: "gdsk-pph-s", text: L("Poster đang cập nhật", "Poster coming soon") })]);
         ph.firstChild.innerHTML = gIcon(tp.icon, 44);
@@ -1189,6 +1190,19 @@
       }
     });
   }
+  function choosePoster(source, thumb) {
+    var copies = window.PULSE_POSTERS_KM || {};
+    var key = source.img.split("?")[0];
+    var km = state.lang === "km" && Object.prototype.hasOwnProperty.call(copies, key) ? copies[key] : null;
+    return { img: km ? (thumb ? km.thumb : km.img) : (thumb ? source.img.replace("img/gdsk/", "img/gdsk/thumb/") : source.img), caption: km ? km.caption : tr(source.caption) };
+  }
+  function articlePoster(source) {
+    var p = choosePoster(source, false);
+    return el("figure", { class: "art-poster" }, [
+      el("a", { href: p.img, target: "_blank", rel: "noopener" }, [el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
+      el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
+    ]);
+  }
   function renderArticleV2(tp, art, g) {
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
@@ -1216,12 +1230,8 @@
     });
     if (tp.poster) pageView.appendChild(el("section", { class: "page-section art-section" }, [
       el("h2", { text: L("Poster tóm tắt", "Summary poster") }),
-      el("figure", { class: "art-poster" }, [
-        el("a", { href: tp.poster.img, target: "_blank", rel: "noopener" }, [el("img", { src: tp.poster.img, alt: tr(tp.poster.caption), loading: "lazy" })]),
-        el("figcaption", { text: tr(tp.poster.caption) + L(" (bấm để phóng to)", " (tap to enlarge)") }),
-      ])].concat((tp.posterExtra || []).map(function (px) { return el("figure", { class: "art-poster" }, [
-        el("a", { href: px.img, target: "_blank", rel: "noopener" }, [el("img", { src: px.img, alt: tr(px.caption), loading: "lazy" })]),
-        el("figcaption", { text: tr(px.caption) + L(" (bấm để phóng to)", " (tap to enlarge)") })]); }))));
+      articlePoster(tp.poster)
+    ].concat((tp.posterExtra || []).map(articlePoster))));
     if (art.quiz && art.quiz.length) {
       var q = el("section", { class: "page-section art-quiz" }, [el("h2", { text: L("Tự kiểm tra: bạn đã nhớ chưa?", "Self-check: do you remember?") }),
         el("p", { class: "art-quiz-hint", text: L("Bấm vào từng câu hỏi để xem đáp án.", "Tap each question to see the answer.") })]);
@@ -1291,10 +1301,7 @@
           else if (b.note) { var nt = el("p", { class: "art-note" }); nt.innerHTML = gIcon("alert", 22); nt.appendChild(document.createTextNode(b.note)); box.appendChild(nt); }
         });
         pageView.appendChild(box);
-        if (si === 0 && tp.poster) pageView.appendChild(el("figure", { class: "art-poster" }, [
-          el("a", { href: tp.poster.img, target: "_blank", rel: "noopener" }, [el("img", { src: tp.poster.img, alt: tr(tp.poster.caption), loading: "lazy" })]),
-          el("figcaption", { text: tr(tp.poster.caption) + L(" (bấm để phóng to)", " (tap to enlarge)") }),
-        ]));
+        if (si === 0 && tp.poster) pageView.appendChild(articlePoster(tp.poster));
       });
       if (art.key) pageView.appendChild(el("div", { class: "art-key" }, [el("strong", { text: L("Thông điệp cần nhớ", "Key message") }),
         el("ul", { class: "art-key-list" }, art.key.split(" · ").map(function (k) { var li = el("li"); li.innerHTML = gIcon("star", 18); li.appendChild(document.createTextNode(k.replace(/\.$/, ""))); return li; }))]));

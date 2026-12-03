@@ -1,0 +1,72 @@
+window.PULSE_POSTERS_KM = {
+  "img/gdsk/poster-phong-te-nga-khi-nam-vien.jpg": {
+    "img": "km-poster-phong-te-nga-khi-nam-vien.webp",
+    "thumb": "km-thumb-phong-te-nga-khi-nam-vien.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការពារការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ"
+  },
+  "img/gdsk/poster-dung-thuoc-an-toan.jpg": {
+    "img": "km-poster-dung-thuoc-an-toan.webp",
+    "thumb": "km-thumb-dung-thuoc-an-toan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការប្រើថ្នាំដោយសុវត្ថិភាព"
+  },
+  "img/gdsk/poster-phong-loet-ti-de.jpg": {
+    "img": "km-poster-phong-loet-ti-de.webp",
+    "thumb": "km-thumb-phong-loet-ti-de.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការពារដំបៅដោយសារសម្ពាធ"
+  },
+  "img/gdsk/poster-rua-tay-dung-cach.jpg": {
+    "img": "km-poster-rua-tay-dung-cach.webp",
+    "thumb": "km-thumb-rua-tay-dung-cach.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ លាងដៃឱ្យបានត្រឹមត្រូវ"
+  },
+  "img/gdsk/poster-dinh-duong-cho-nguoi-benh.jpg": {
+    "img": "km-poster-dinh-duong-cho-nguoi-benh.webp",
+    "thumb": "km-thumb-dinh-duong-cho-nguoi-benh.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ អាហារូបត្ថម្ភសម្រាប់អ្នកជំងឺ"
+  },
+  "img/gdsk/poster-cac-buoc-di-kham-benh.jpg": {
+    "img": "km-poster-cac-buoc-di-kham-benh.webp",
+    "thumb": "km-thumb-cac-buoc-di-kham-benh.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំហានមកពិនិត្យជំងឺ"
+  },
+  "img/gdsk/poster-tang-huyet-ap.jpg": {
+    "img": "km-poster-tang-huyet-ap.webp",
+    "thumb": "km-thumb-tang-huyet-ap.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺលើសសម្ពាធឈាម"
+  },
+  "img/gdsk/poster-dai-thao-duong.jpg": {
+    "img": "km-poster-dai-thao-duong.webp",
+    "thumb": "km-thumb-dai-thao-duong.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺទឹកនោមផ្អែមប្រភេទ 2"
+  },
+  "img/gdsk/poster-viem-phe-quan.jpg": {
+    "img": "km-poster-viem-phe-quan.webp",
+    "thumb": "km-thumb-viem-phe-quan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកទងសួតស្រួចស្រាវ"
+  },
+  "img/gdsk/poster-cum.jpg": {
+    "img": "km-poster-cum.webp",
+    "thumb": "km-thumb-cum.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺផ្តាសាយធំតាមរដូវ"
+  },
+  "img/gdsk/poster-chuan-bi-lay-mau-xet-nghiem.jpg": {
+    "img": "km-poster-chuan-bi-lay-mau-xet-nghiem.webp",
+    "thumb": "km-thumb-chuan-bi-lay-mau-xet-nghiem.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមមុនពេលយកឈាមទៅពិនិត្យ"
+  },
+  "img/gdsk/poster-chuan-bi-sieu-am-chup-phim.jpg": {
+    "img": "km-poster-chuan-bi-sieu-am-chup-phim.webp",
+    "thumb": "km-thumb-chuan-bi-sieu-am-chup-phim.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមមុនពេលអ៊ុលត្រាសោន និងថតរូបវេជ្ជសាស្ត្រ"
+  },
+  "img/gdsk/poster-dung-khang-sinh-dung-cach.jpg": {
+    "img": "km-poster-dung-khang-sinh-dung-cach.webp",
+    "thumb": "km-thumb-dung-khang-sinh-dung-cach.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ប្រើថ្នាំអង់ទីប៊ីយោទិចឱ្យបានត្រឹមត្រូវ"
+  },
+  "img/gdsk/poster-viem-gan-b.jpg": {
+    "img": "km-poster-viem-gan-b.webp",
+    "thumb": "km-thumb-viem-gan-b.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកថ្លើមប្រភេទ B"
+  }
+};
