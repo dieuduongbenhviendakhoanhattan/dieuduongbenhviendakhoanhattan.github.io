@@ -315,6 +315,25 @@
       return toks.some(function (t) { return w.length <= 3 ? t === w : t.indexOf(w) === 0; });
     }).length;
   }
+  // Brief, patient-facing descriptions; unit membership comes from DATA.departments.
+  var careRoleInfo = {
+    "ĐD": ["Điều dưỡng", "Theo dõi và chăm sóc người bệnh; hướng dẫn người bệnh và gia đình trong thời gian điều trị và khi ra viện.", "Monitor and care for patients, and guide patients and families during treatment and at discharge.", "តាមដាន និងថែទាំអ្នកជំងឺ ព្រមទាំងណែនាំអ្នកជំងឺ និងក្រុមគ្រួសារអំឡុងពេលព្យាបាល និងពេលចេញពីមន្ទីរពេទ្យ។"],
+    "HS": ["Hộ sinh", "Theo dõi chuyển dạ, chăm sóc mẹ và trẻ sơ sinh; tư vấn chăm sóc sau sinh và nuôi con bằng sữa mẹ.", "Monitor labor, care for mothers and newborns, and offer guidance on postnatal care and breastfeeding.", "តាមដានការឈឺពោះសម្រាល ថែទាំម្តាយ និងទារកទើបកើត ព្រមទាំងផ្តល់ដំបូន្មានអំពីការថែទាំក្រោយសម្រាល និងការបំបៅដោះកូន។"],
+    "KTY": ["Kỹ thuật y", "Thực hiện các kỹ thuật y tế theo chuyên môn của từng đơn vị, như xét nghiệm, chẩn đoán hình ảnh hoặc phục hồi chức năng.", "Perform medical procedures appropriate to the unit, such as laboratory tests, diagnostic imaging or rehabilitation.", "អនុវត្តបច្ចេកទេសវេជ្ជសាស្ត្រតាមជំនាញរបស់ផ្នែកនីមួយៗ ដូចជា ការធ្វើតេស្តមន្ទីរពិសោធន៍ ការថតរូបភាពរោគវិនិច្ឆ័យ ឬការស្តារនីតិសម្បទា។"]
+  };
+  function unitCareRoles(unit) {
+    var codes = (unit.roles || []).filter(function (code) { return Object.prototype.hasOwnProperty.call(careRoleInfo, code); });
+    if (!codes.length) return null;
+    var title = state.lang === "km" ? "តួនាទីវិជ្ជាជីវៈ" : L("Vai trò chuyên môn", "Care team roles");
+    return el("section", { class: "unit-care-roles" }, [
+      el("h4", { text: title }),
+      el("ul", { class: "role-items" }, codes.map(function (code) {
+        var role = careRoleInfo[code];
+        var desc = role[state.lang === "en" ? 2 : state.lang === "km" ? 3 : 1];
+        return el("li", {}, [el("strong", { text: tr(role[0]) + ": " }), document.createTextNode(desc)]);
+      }))
+    ]);
+  }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
     if (!box || !DATA.gdsk) return;
@@ -358,6 +377,7 @@
           el("p", { class: "unit-card-kicker", text: L("Thông tin đơn vị", "Unit information") }),
           el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
           el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
+          unitCareRoles(hit.u),
         ]));
       }
     }
