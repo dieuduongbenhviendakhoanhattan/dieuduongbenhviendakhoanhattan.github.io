@@ -34,7 +34,6 @@
     </a>
     <nav class="main-nav" aria-label="Main">
       <a href="#/about" data-i18n="navAbout">About</a>
-      <a href="#dept-section" data-en="Departments">Phòng, khoa</a>
       <a href="#roles-section" data-i18n="navTools">Tools</a>
       <a href="#gdsk-section" class="nav-tt" data-en="Health communication">Truyền thông</a>
       <a href="#/reel" data-en="Reels">Reel</a>
@@ -58,7 +57,6 @@
   </div>
   <nav class="container mobile-nav" data-i18n-aria="mainNav">
     <a href="#/about" data-i18n="navAbout">About</a>
-    <a href="#dept-section" data-en="Departments">Phòng, khoa</a>
     <a href="#roles-section" data-i18n="navTools">Tools</a>
       <a href="#gdsk-section" class="nav-tt" data-en="Health communication">Truyền thông</a>
       <a href="#/reel" data-en="Reels">Reel</a>
@@ -194,14 +192,6 @@
       </article>
     </div>
   </section>
-  <section id="dept-section" class="container block" aria-labelledby="dept-heading">
-    <div class="section-head">
-      <span class="kicker" data-en="DEPARTMENTS &amp; UNITS">PHÒNG, KHOA, BỘ PHẬN</span>
-      <h2 id="dept-heading" data-en="Offices, departments &amp; units">Phòng, khoa, bộ phận</h2>
-    </div>
-    <div id="dept-list" class="dept-groups"></div>
-  </section>
-
   <section id="roles-section" class="container block" aria-labelledby="roles-heading">
     <div class="section-head">
       <span class="kicker" data-en="ACTIVITIES">HOẠT ĐỘNG</span>
@@ -224,6 +214,7 @@
           </ul>
         </div>
       </div>
+      <div style="margin:16px 0 8px"><a class="pill-btn big" style="display:inline-flex" href="#dept-section" data-en="Departments">Phòng, khoa</a></div>
       <p class="block-note tt-note" data-en="For reference only; does not replace your doctor's advice.">Thông tin tham khảo, không thay thế chỉ định của bác sĩ.</p>
       <div class="gdsk-find" role="search">
         <h3 id="gdsk-find-h" class="gdsk-find-h" data-en="What information do you need?">Bạn cần tìm thông tin gì?</h3>
@@ -238,6 +229,14 @@
       <div id="gdsk-khoa" class="khoa-filter" role="group" aria-label="Lọc theo khoa" data-en-aria-label="Filter by department"></div>
       <div id="gdsk-list" class="gdsk-grid"></div>
       <button id="gdsk-more" class="more-btn" type="button" hidden>Xem thêm</button>
+
+      <section id="dept-section" class="block" aria-labelledby="dept-heading">
+        <div class="section-head">
+          <span class="kicker" data-en="DEPARTMENTS &amp; UNITS">PHÒNG, KHOA, BỘ PHẬN</span>
+          <h2 id="dept-heading" data-en="Offices, departments &amp; units">Phòng, khoa, bộ phận</h2>
+        </div>
+        <div id="dept-list" class="dept-groups"></div>
+      </section>
     </div>
   </section>
 
