@@ -188,5 +188,10 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-cham-soc-rang-mieng.webp",
     "thumb": "km-thumb-cham-soc-rang-mieng.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំមាត់ធ្មេញ និងបង្ការធ្មេញពុក"
+  },
+  "img/gdsk/poster-dau-hieu-nguy-hiem-khi-mang-thai.jpg": {
+    "img": "km-poster-dau-hieu-nguy-hiem-khi-mang-thai.webp",
+    "thumb": "km-thumb-dau-hieu-nguy-hiem-khi-mang-thai.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សញ្ញាគ្រោះថ្នាក់ពេលមានផ្ទៃពោះ"
   }
 };
