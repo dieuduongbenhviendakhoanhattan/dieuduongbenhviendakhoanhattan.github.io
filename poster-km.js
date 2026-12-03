@@ -193,5 +193,15 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-dau-hieu-nguy-hiem-khi-mang-thai.webp",
     "thumb": "km-thumb-dau-hieu-nguy-hiem-khi-mang-thai.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ សញ្ញាគ្រោះថ្នាក់ពេលមានផ្ទៃពោះ"
+  },
+  "img/gdsk/poster-cham-soc-vet-mo-tai-nha.jpg": {
+    "img": "km-poster-cham-soc-vet-mo-tai-nha.webp",
+    "thumb": "km-thumb-cham-soc-vet-mo-tai-nha.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំមុខរបួសវះកាត់នៅផ្ទះ"
+  },
+  "img/gdsk/poster-chuan-bi-truoc-mo.jpg": {
+    "img": "km-poster-chuan-bi-truoc-mo.webp",
+    "thumb": "km-thumb-chuan-bi-truoc-mo.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ របៀបងូតទឹកមុនវះកាត់"
   }
 };
