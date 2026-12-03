@@ -400,6 +400,30 @@
     var note = state.lang === "km" ? "មិនទាន់មានឈ្មោះអ្នកទទួលខុសត្រូវសម្រាប់ផ្នែកនេះទេ។" : L("Trang chưa có tên người phụ trách chuyên môn của đơn vị này.", "The clinical lead for this unit is not listed yet.");
     return el("p", { class: "unit-lead-missing", text: note });
   }
+  // Approved department slogans: preserve their original Vietnamese wording.
+  var gdskUnitSlogans = {
+    "tc": "Tiêm chủng dự phòng\nSức khoẻ cá nhân - Cộng đồng vững mạnh",
+    "ptgmhs": "Vô trùng tuyệt đối, sai sót gần không",
+    "noi-th": "Chăm sóc tận tình, hết mình phục vụ",
+    "nhi": "Sức khoẻ của trẻ - Vui vẻ mẹ cha - Thầy thuốc làm tròn - Kiện toàn cho trẻ",
+    "ngoai-tq": "Kỹ thuật chuyên sâu - Giúp mau lành bệnh",
+    "tnt": "Tận Tâm - chu đáo - An toàn- Hiệu quả",
+    "cap-cuu": "nhanh chóng kịp thời tận lực tận tâm",
+    "truyen-nhiem": "Phòng Chống bệnh lây, chung tay trách nhiệm",
+    "ngoai-ct": "Phục hồi chấn thương- Tăng cường hạnh phúc",
+    "cdha": "Kỹ thuật tân tiến, chính xác, kịp thời.",
+    "yhct": "Trí Tuệ Mồ Hôi - Phục Hồi Sức Khoẻ",
+    "phu-san": "Mẹ tròn con vuông an tâm vượt cạn"
+  };
+  function gdskUnitSlogan(code) {
+    if (!Object.prototype.hasOwnProperty.call(gdskUnitSlogans, code)) return null;
+    return el("p", {
+      class: "unit-slogan",
+      lang: "vi",
+      style: "white-space: pre-line; overflow-wrap: anywhere; border-inline-start: 4px solid var(--brand, #0b4f9c); padding: .45rem .8rem; font-weight: 700; line-height: 1.5;",
+      text: gdskUnitSlogans[code]
+    });
+  }
   function gdskUnitExcluded(code) { return code === "qlcl" || code === "bhyt"; }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
@@ -449,6 +473,7 @@
         info.appendChild(el("section", { class: "page-section unit-card" }, [
           el("p", { class: "unit-card-kicker", text: L("Thông tin đơn vị", "Unit information") }),
           el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
+          gdskUnitSlogan(code),
           unitLeadContacts(code, rich),
           el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
           unitCareRoles(hit.u),
