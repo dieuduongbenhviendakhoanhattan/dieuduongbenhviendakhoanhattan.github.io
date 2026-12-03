@@ -213,5 +213,15 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-tap-van-dong-tai-nha.webp",
     "thumb": "km-thumb-tap-van-dong-tai-nha.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ហាត់ចលនាស្តារនីតិសម្បទានៅផ្ទះ"
+  },
+  "img/gdsk/poster-viem-ket-mac.jpg": {
+    "img": "km-poster-viem-ket-mac.webp",
+    "thumb": "km-thumb-viem-ket-mac.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកភ្នាសភ្នែក"
+  },
+  "img/gdsk/poster-duc-thuy-tinh-the.jpg": {
+    "img": "km-poster-duc-thuy-tinh-the.webp",
+    "thumb": "km-thumb-duc-thuy-tinh-the.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺភ្នែកឡើងបាយ"
   }
 };
