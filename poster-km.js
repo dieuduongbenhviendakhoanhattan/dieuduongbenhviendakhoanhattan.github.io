@@ -108,5 +108,15 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-so-cuu-bong.webp",
     "thumb": "km-thumb-so-cuu-bong.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ សង្គ្រោះបឋមពេលរលាក"
+  },
+  "img/gdsk/poster-theo-doi-tre-sau-tiem-chung.jpg": {
+    "img": "km-poster-theo-doi-tre-sau-tiem-chung.webp",
+    "thumb": "km-thumb-theo-doi-tre-sau-tiem-chung.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ តាមដានកុមារក្រោយចាក់វ៉ាក់សាំង"
+  },
+  "img/gdsk/poster-nuoi-con-bang-sua-me.jpg": {
+    "img": "km-poster-nuoi-con-bang-sua-me.webp",
+    "thumb": "km-thumb-nuoi-con-bang-sua-me.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការបំបៅកូនដោយទឹកដោះម្តាយ"
   }
 };
