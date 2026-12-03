@@ -146,10 +146,26 @@
     if (nm) { nm.hidden = shown.length <= nb || !!state.query; nm.textContent = newsAll ? L("Thu gọn", "Show less") : L("Xem thêm " + (shown.length - nb) + " tin", "Show " + (shown.length - nb) + " more"); }
   }
 
+  // Small editorial illustrations, paired with the topic of each news card.
+  var NEWS_ART = {
+    heart: '<path fill="#ff8d75" d="M32 51 13 34c-14-14 4-27 15-17l4 4 4-4c11-10 29 3 15 17Z"/><path fill="#ffb39f" d="M15 27c0-9 11-13 17-6l-4-4c-7-6-16-2-16 7 0 4 2 7 5 10-2-3-2-5-2-7Z"/><path d="M18 32h8l4-7 4 13 4-6h8" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+    chat: '<path fill="#82dafa" d="M30 28h17a9 9 0 0 1 9 9v5a9 9 0 0 1-9 9h-3l-8 5v-5h-6a8 8 0 0 1-8-8v-7a8 8 0 0 1 8-8Z"/><path fill="#f7fdff" d="M17 13h22a9 9 0 0 1 9 9v8a9 9 0 0 1-9 9H24l-9 6v-7a9 9 0 0 1-7-9v-7a9 9 0 0 1 9-9Z"/><path d="M24 23c1-5 10-5 10 0 0 3-5 4-5 7m0 4h.01" fill="none" stroke="#1b64ae" stroke-width="3" stroke-linecap="round"/>',
+    book: '<path fill="#a8c5ff" d="M9 19h46v30H39l-7 4-7-4H9Z"/><path fill="#fff" d="M12 14c8-3 15-2 20 4v31c-6-5-13-6-20-4Zm40 0c-8-3-15-2-20 4v31c6-5 13-6 20-4Z"/><path d="M18 22c4-1 6 0 9 2m-9 5c4-1 6 0 9 2m10-7c3-2 5-3 9-2m-9 9c3-2 5-3 9-2" fill="none" stroke="#7252ba" stroke-width="2" stroke-linecap="round"/>',
+    activity: '<rect x="11" y="15" width="42" height="31" rx="7" fill="#e9fbff"/><path d="M17 31h8l4-8 6 14 4-6h8" fill="none" stroke="#177bbc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path fill="#88d9fb" d="M27 46h10v5h8v3H19v-3h8Z"/>',
+    vaccine: '<path d="m37 11 15 15m-6-12-7 7m-6-4 14 14M20 44l-7 7" stroke="#ecfeff" fill="none" stroke-width="4" stroke-linecap="round"/><path fill="#91eadb" d="m19 34 14-14 12 12-14 14a5 5 0 0 1-7 0l-5-5a5 5 0 0 1 0-7Z"/><path d="m31 24 5 5m-10 0 5 5m-10 0 5 5" stroke="#166b70" fill="none" stroke-width="2.3" stroke-linecap="round"/>',
+    drop: '<path fill="#ff8ea2" d="M32 10C25 20 16 28 16 38a16 16 0 0 0 32 0c0-10-9-18-16-28Z"/><path d="M23 36c-1 6 2 10 7 11" fill="none" stroke="#ffe9ed" stroke-width="3" stroke-linecap="round"/><path d="M39 31v12m-6-6h12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>',
+    award: '<path fill="#93e3c3" d="m20 31-5 24 11-5 6 5 5-22Zm24 0 5 24-11-5-6 5-5-22Z"/><circle cx="32" cy="27" r="17" fill="#ffd778"/><circle cx="32" cy="27" r="12" fill="#fff1b9"/><path d="m26 27 4 4 8-9" fill="none" stroke="#178164" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+  function newsIllustration(n) {
+    var byUrl = { "#/hoidap": "chat", "#/daotao": "book", "#/khoa/tc": "vaccine", "#/khoa/tnt": "drop" };
+    var byCategory = { SUCKHOE: "heart", HOATDONG: "activity", DAOTAO: "book", CHATLUONG: "award" };
+    var key = byUrl[n.url] || byCategory[n.category] || "activity";
+    return '<svg class="news-illustration" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="27" fill="#fff" opacity=".13"/><path d="M52 10v8m-4-4h8M11 46v6m-3-3h6" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".65"/>' + NEWS_ART[key] + '</svg>';
+  }
   function newsCard(n) {
       var cat = DATA.categories[n.category];
       var thumb = el("div", { class: "news-thumb", "aria-hidden": "true" });
-      thumb.innerHTML = cat.icon ? '<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + cat.icon + '</svg>' : BOLT;
+      thumb.innerHTML = newsIllustration(n);
       var body = el("div", { class: "news-body" }, [
         el("div", { class: "news-meta" }, [
           el("span", { class: "tag", text: cat.label[state.lang] }),

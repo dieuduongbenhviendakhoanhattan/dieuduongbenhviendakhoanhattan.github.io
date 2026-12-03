@@ -1109,3 +1109,18 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
 :root[data-theme="dark"] #gdsk-khoa .khoa-filter-label { color: #c7e2ff; }
 :root[data-theme="dark"] #gdsk-khoa-select { border-color: #93c5fd; }
 :root[data-theme="dark"] #gdsk-khoa-select:focus-visible { outline-color: #fbbf24; }
+
+/* Multicolor illustrations in the news list; keep article text and layout intact. */
+.news-card .news-thumb { position: relative; isolation: isolate; }
+.news-card .news-thumb svg.news-illustration {
+  width: 62px;
+  height: 62px;
+  filter: drop-shadow(0 2px 3px #14203945);
+  transition: transform .18s ease-out;
+}
+@media (max-width: 640px) {
+  .news-card .news-thumb svg.news-illustration { width: 52px; height: 52px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .news-card:is(:hover, :focus-visible) .news-illustration { transform: translateY(-2px) scale(1.06); }
+}
