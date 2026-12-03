@@ -365,6 +365,7 @@
   }
   var unitLeadTitles = {
     "Trưởng phòng Điều dưỡng": ["Head of Nursing", "ប្រធានការិយាល័យគិលានុបដ្ឋាក"],
+    "Tổ trưởng Tổ Tiêm chủng": ["Vaccination Team Lead", "ប្រធានក្រុមចាក់វ៉ាក់សាំង"],
     "Điều dưỡng trưởng": ["Head nurse", "ប្រធានគិលានុបដ្ឋាក"],
     "Hộ sinh trưởng": ["Head midwife", "ប្រធានឆ្មប"],
     "Kỹ thuật y trưởng": ["Head medical technologist", "ប្រធានអ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ"]
@@ -377,6 +378,7 @@
     facts.forEach(function (fact) {
       var title = fact[0] === "KTY trưởng" ? "Kỹ thuật y trưởng" : fact[0];
       if (code === "dieu-duong" && title === "Trưởng phòng") title = "Trưởng phòng Điều dưỡng";
+      if (code === "tc" && (title === "Tổ trưởng" || title === "Trưởng tổ")) title = "Tổ trưởng Tổ Tiêm chủng";
       if (!Object.prototype.hasOwnProperty.call(unitLeadTitles, title) || !fact[1] || seen[title]) return;
       seen[title] = true;
       var labels = unitLeadTitles[title];
@@ -395,7 +397,7 @@
     var note = state.lang === "km" ? "មិនទាន់មានឈ្មោះអ្នកទទួលខុសត្រូវសម្រាប់ផ្នែកនេះទេ។" : L("Trang chưa có tên người phụ trách chuyên môn của đơn vị này.", "The clinical lead for this unit is not listed yet.");
     return el("p", { class: "unit-lead-missing", text: note });
   }
-  function gdskUnitExcluded(code) { return code === "qlcl" || code === "tc"; }
+  function gdskUnitExcluded(code) { return code === "qlcl" || code === "bhyt"; }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
     if (!box || !DATA.gdsk) return;

@@ -14787,8 +14787,8 @@ window.PULSE_DATA = {
   },
   "tc": {
    "head": [
-    "Trưởng tổ",
-    "Nguyễn Thị Diễm Phương"
+    "Tổ trưởng",
+    "CNĐD. Nguyễn Thị Diễm Phương"
    ]
   }
  }
