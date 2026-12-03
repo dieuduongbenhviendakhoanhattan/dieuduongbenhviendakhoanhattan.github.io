@@ -395,6 +395,7 @@
     var note = state.lang === "km" ? "មិនទាន់មានឈ្មោះអ្នកទទួលខុសត្រូវសម្រាប់ផ្នែកនេះទេ។" : L("Trang chưa có tên người phụ trách chuyên môn của đơn vị này.", "The clinical lead for this unit is not listed yet.");
     return el("p", { class: "unit-lead-missing", text: note });
   }
+  function gdskUnitExcluded(code) { return code === "qlcl" || code === "tc"; }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
     if (!box || !DATA.gdsk) return;
@@ -410,7 +411,9 @@
       kt.textContent = "";
       var units = ["Phòng Điều dưỡng"];
       (DATA.departments || []).forEach(function (g) {
-        if (["lamsang", "canlamsang", "bophan", "to"].indexOf(g.group) >= 0) g.units.forEach(function (u) { units.push(u.name); });
+        if (["lamsang", "canlamsang", "bophan", "to"].indexOf(g.group) >= 0) g.units.forEach(function (u) {
+          if (!gdskUnitExcluded(u.page)) units.push(u.name);
+        });
       });
       var cnt = {};
       units.forEach(function (u) { cnt[u] = unitTopics(u).length; });
@@ -1427,7 +1430,8 @@
       var ttm = TT_RE.exec(location.hash), ttk = ttm ? khoaFromSlug(ttm[1]) : null;
       if (ttk) {
         pageView.hidden = true; homeView.hidden = false; document.title = t("pageTitle");
-        gdskKhoa = ttk; gdskGroup = "all"; gdskAll = true; renderGdsk();
+        gdskKhoa = gdskUnitExcluded(unitCodeOf(ttk)) ? "all" : ttk;
+        gdskGroup = "all"; gdskAll = gdskKhoa !== "all"; renderGdsk();
         setTimeout(function () { var sec = $("gdsk-khoa-select") || $("gdsk-section"); if (sec) window.scrollTo(0, sec.getBoundingClientRect().top + window.pageYOffset - 150); }, 300);
         return;
       }
