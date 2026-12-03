@@ -88,5 +88,25 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-tay-chan-mieng-o-tre.webp",
     "thumb": "km-thumb-tay-chan-mieng-o-tre.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺដៃ ជើង និងមាត់"
+  },
+  "img/gdsk/poster-nhan-biet-som-dot-quy.jpg": {
+    "img": "km-poster-nhan-biet-som-dot-quy.webp",
+    "thumb": "km-thumb-nhan-biet-som-dot-quy.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺដាច់សរសៃឈាមខួរក្បាល"
+  },
+  "img/gdsk/poster-hen-phe-quan.jpg": {
+    "img": "km-poster-hen-phe-quan.webp",
+    "thumb": "km-thumb-hen-phe-quan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺហឺតទងសួត"
+  },
+  "img/gdsk/poster-copd.jpg": {
+    "img": "km-poster-copd.webp",
+    "thumb": "km-thumb-copd.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺស្ទះសួតរ៉ាំរ៉ៃ (COPD)"
+  },
+  "img/gdsk/poster-so-cuu-bong.jpg": {
+    "img": "km-poster-so-cuu-bong.webp",
+    "thumb": "km-thumb-so-cuu-bong.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សង្គ្រោះបឋមពេលរលាក"
   }
 };
