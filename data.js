@@ -14697,7 +14697,7 @@ window.PULSE_DATA = {
   "kham-benh": {
    "head": [
     "Điều dưỡng trưởng",
-    "Nguyễn Thị Dung"
+    "CNĐD. Nguyễn Thị Dung"
    ]
   },
   "cap-cuu": {
@@ -14711,13 +14711,13 @@ window.PULSE_DATA = {
   "noi-th": {
    "head": [
     "Điều dưỡng trưởng",
-    "Võ Thị Ngọc Nhờ"
+    "CNĐD. Võ Thị Ngọc Nhờ"
    ]
   },
   "nhi": {
    "head": [
     "Điều dưỡng trưởng",
-    "Thái Thị Thúy Hằng"
+    "CNĐD. Thái Thị Thúy Hằng"
    ]
   },
   "ngoai-tq": {
@@ -14735,7 +14735,7 @@ window.PULSE_DATA = {
   "ngoai-ct": {
    "head": [
     "Điều dưỡng trưởng",
-    "Huỳnh Thanh Tuyền"
+    "CNĐD. Huỳnh Thanh Tuyền"
    ],
    "giuong": "18 giường kế hoạch / 18 giường thực kê",
    "nhanluc": "06 điều dưỡng",
@@ -14747,7 +14747,7 @@ window.PULSE_DATA = {
   "ptgmhs": {
    "head": [
     "Điều dưỡng trưởng",
-    "Nguyễn Thị Diễm My"
+    "CNĐD. Nguyễn Thị Diễm My"
    ],
    "giuong": "05 giường kế hoạch / 05 giường thực kê",
    "nhanluc": "12 người khối điều dưỡng"
@@ -14755,7 +14755,7 @@ window.PULSE_DATA = {
   "lien-ck": {
    "head": [
     "Điều dưỡng trưởng",
-    "Huỳnh Thị Cẩm Tú"
+    "CNĐD. Huỳnh Thị Cẩm Tú"
    ],
    "nhanluc": "17 người khối điều dưỡng"
   },
