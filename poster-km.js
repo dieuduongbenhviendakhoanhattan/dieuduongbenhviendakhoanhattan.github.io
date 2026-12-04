@@ -228,5 +228,225 @@ window.PULSE_POSTERS_KM = {
     "img": "km-poster-cham-soc-cau-noi-fav.webp",
     "thumb": "km-thumb-cham-soc-cau-noi-fav.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំកន្លែងតភ្ជាប់សរសៃឈាម FAV"
+  },
+  "img/gdsk/poster-viem-hong-amidan.jpg": {
+    "img": "km-poster-viem-hong-amidan.webp",
+    "thumb": "km-thumb-viem-hong-amidan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកបំពង់ក និងរលាកអាមីដាល់"
+  },
+  "img/gdsk/poster-gout.jpg": {
+    "img": "km-poster-gout.webp",
+    "thumb": "km-thumb-gout.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺហ្គោត"
+  },
+  "img/gdsk/poster-tiem-chung-dung-lich.jpg": {
+    "img": "km-poster-tiem-chung-dung-lich.webp",
+    "thumb": "km-thumb-tiem-chung-dung-lich.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ចាក់វ៉ាក់សាំងឱ្យគ្រប់ និងតាមកាលវិភាគ"
+  },
+  "img/gdsk/poster-chuan-bi-mang-thai.jpg": {
+    "img": "km-poster-chuan-bi-mang-thai.webp",
+    "thumb": "km-thumb-chuan-bi-mang-thai.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការត្រៀមខ្លួនមុនមានផ្ទៃពោះ"
+  },
+  "img/gdsk/poster-nao-mo-cau.jpg": {
+    "img": "km-poster-nao-mo-cau.webp",
+    "thumb": "km-thumb-nao-mo-cau.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺបង្កដោយបាក់តេរីម៉េណាំងហ្គោកុក"
+  },
+  "img/gdsk/poster-thoai-hoa-khop-goi.jpg": {
+    "img": "km-poster-thoai-hoa-khop-goi.webp",
+    "thumb": "km-thumb-thoai-hoa-khop-goi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺសឹកសន្លាក់ជង្គង់"
+  },
+  "img/gdsk/poster-soi-tiet-nieu.jpg": {
+    "img": "km-poster-soi-tiet-nieu.webp",
+    "thumb": "km-thumb-soi-tiet-nieu.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ គ្រួសក្នុងផ្លូវទឹកនោម"
+  },
+  "img/gdsk/poster-thoat-vi-dia-dem.jpg": {
+    "img": "km-poster-thoat-vi-dia-dem.webp",
+    "thumb": "km-thumb-thoat-vi-dia-dem.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ លៀនថាសឆ្អឹងខ្នងផ្នែកចង្កេះ"
+  },
+  "img/gdsk/poster-sau-nho-rang.jpg": {
+    "img": "km-poster-sau-nho-rang.webp",
+    "thumb": "km-thumb-sau-nho-rang.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការថែទាំក្រោយដកធ្មេញ"
+  },
+  "img/gdsk/poster-viem-mui-xoang.jpg": {
+    "img": "km-poster-viem-mui-xoang.webp",
+    "thumb": "km-thumb-viem-mui-xoang.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកច្រមុះ និងប្រហោងឆ្អឹងជុំវិញច្រមុះ"
+  },
+  "img/gdsk/poster-liet-mat-ngoai-bien.jpg": {
+    "img": "km-poster-liet-mat-ngoai-bien.webp",
+    "thumb": "km-thumb-liet-mat-ngoai-bien.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ខ្វិនសាច់ដុំមុខ (សរសៃប្រសាទទី VII)"
+  },
+  "img/gdsk/poster-tang-kali-mau.jpg": {
+    "img": "km-poster-tang-kali-mau.webp",
+    "thumb": "km-thumb-tang-kali-mau.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ប៉ូតាស្យូមក្នុងឈាមខ្ពស់ចំពោះអ្នកជំងឺតម្រងនោម"
+  },
+  "img/gdsk/poster-ha-huyet-ap-khi-chay-than.jpg": {
+    "img": "km-poster-ha-huyet-ap-khi-chay-than.webp",
+    "thumb": "km-thumb-ha-huyet-ap-khi-chay-than.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សម្ពាធឈាមធ្លាក់ពេលលាងឈាម"
+  },
+  "img/gdsk/poster-ngua-o-nguoi-chay-than.jpg": {
+    "img": "km-poster-ngua-o-nguoi-chay-than.webp",
+    "thumb": "km-thumb-ngua-o-nguoi-chay-than.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រមាស់ស្បែកចំពោះអ្នកលាងឈាម"
+  },
+  "img/gdsk/poster-sa-sut-tri-tue-o-nguoi-cao-tuoi-nhan-biet-som.jpg": {
+    "img": "km-poster-sa-sut-tri-tue-o-nguoi-cao-tuoi-nhan-biet-som.webp",
+    "thumb": "km-thumb-sa-sut-tri-tue-o-nguoi-cao-tuoi-nhan-biet-som.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សម្គាល់ឆាប់៖ ជំងឺវង្វេងនៅមនុស្សចាស់"
+  },
+  "img/gdsk/poster-loang-xuong-phong-gay-xuong.jpg": {
+    "img": "km-poster-loang-xuong-phong-gay-xuong.webp",
+    "thumb": "km-thumb-loang-xuong-phong-gay-xuong.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺពុកឆ្អឹង៖ បង្ការការបាក់ឆ្អឹង"
+  },
+  "img/gdsk/poster-benh-tuyen-giap-buou-co-cuong-giap-suy-giap.jpg": {
+    "img": "km-poster-benh-tuyen-giap-buou-co-cuong-giap-suy-giap.webp",
+    "thumb": "km-thumb-benh-tuyen-giap-buou-co-cuong-giap-suy-giap.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺក្រពេញទីរ៉ូអ៊ីត៖ ពកក មុខងារខ្លាំង ឬខ្សោយ"
+  },
+  "img/gdsk/poster-ha-duong-huyet-nhan-biet-va-xu-tri.jpg": {
+    "img": "km-poster-ha-duong-huyet-nhan-biet-va-xu-tri.webp",
+    "thumb": "km-thumb-ha-duong-huyet-nhan-biet-va-xu-tri.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជាតិស្ករក្នុងឈាមទាប៖ សម្គាល់ និងដោះស្រាយ"
+  },
+  "img/gdsk/poster-suy-tim-theo-doi-tai-nha.jpg": {
+    "img": "km-poster-suy-tim-theo-doi-tai-nha.webp",
+    "thumb": "km-thumb-suy-tim-theo-doi-tai-nha.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺខ្សោយបេះដូង៖ តាមដាននៅផ្ទះ"
+  },
+  "img/gdsk/poster-roi-loan-mo-mau.jpg": {
+    "img": "km-poster-roi-loan-mo-mau.webp",
+    "thumb": "km-thumb-roi-loan-mo-mau.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ភាពមិនប្រក្រតីនៃជាតិខ្លាញ់ក្នុងឈាម"
+  },
+  "img/gdsk/poster-tam-soat-som-ung-thu-vu.jpg": {
+    "img": "km-poster-tam-soat-som-ung-thu-vu.webp",
+    "thumb": "km-thumb-tam-soat-som-ung-thu-vu.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពិនិត្យរកមហារីកសុដន់ឱ្យបានឆាប់"
+  },
+  "img/gdsk/poster-tam-soat-som-ung-thu-dai-truc-trang.jpg": {
+    "img": "km-poster-tam-soat-som-ung-thu-dai-truc-trang.webp",
+    "thumb": "km-thumb-tam-soat-som-ung-thu-dai-truc-trang.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពិនិត្យរកមហារីកពោះវៀនធំ និងពោះវៀនត្រង់ឱ្យបានឆាប់"
+  },
+  "img/gdsk/poster-phi-dai-tuyen-tien-liet.jpg": {
+    "img": "km-poster-phi-dai-tuyen-tien-liet.webp",
+    "thumb": "km-thumb-phi-dai-tuyen-tien-liet.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ក្រពេញប្រូស្តាតរីកធំ"
+  },
+  "img/gdsk/poster-viem-ruot-thua-dau-hieu-can-den-vien-ngay.jpg": {
+    "img": "km-poster-viem-ruot-thua-dau-hieu-can-den-vien-ngay.webp",
+    "thumb": "km-thumb-viem-ruot-thua-dau-hieu-can-den-vien-ngay.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកខ្នែងពោះវៀន៖ សញ្ញាដែលត្រូវទៅពេទ្យភ្លាមៗ"
+  },
+  "img/gdsk/poster-thoat-vi-ben.jpg": {
+    "img": "km-poster-thoat-vi-ben.webp",
+    "thumb": "km-thumb-thoat-vi-ben.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺក្លនលូននៅក្រលៀន"
+  },
+  "img/gdsk/poster-so-cuu-gay-xuong-bong-gan.jpg": {
+    "img": "km-poster-so-cuu-gay-xuong-bong-gan.webp",
+    "thumb": "km-thumb-so-cuu-gay-xuong-bong-gan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សង្គ្រោះបឋមពេលបាក់ឆ្អឹង ឬគ្រេចសន្លាក់"
+  },
+  "img/gdsk/poster-cham-soc-vet-thuong-nho-va-ngay-cat-chi.jpg": {
+    "img": "km-poster-cham-soc-vet-thuong-nho-va-ngay-cat-chi.webp",
+    "thumb": "km-thumb-cham-soc-vet-thuong-nho-va-ngay-cat-chi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថែទាំរបួសតូច និងចងចាំថ្ងៃកាត់ខ្សែដេរ"
+  },
+  "img/gdsk/poster-viem-phoi.jpg": {
+    "img": "km-poster-viem-phoi.webp",
+    "thumb": "km-thumb-viem-phoi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកសួត"
+  },
+  "img/gdsk/poster-tram-cam-lo-au-nhan-biet-va-tim-ho-tro.jpg": {
+    "img": "km-poster-tram-cam-lo-au-nhan-biet-va-tim-ho-tro.webp",
+    "thumb": "km-thumb-tram-cam-lo-au-nhan-biet-va-tim-ho-tro.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺធ្លាក់ទឹកចិត្ត និងការថប់បារម្ភ"
+  },
+  "img/gdsk/poster-mat-ngu-ngu-du-ngu-ngon.jpg": {
+    "img": "km-poster-mat-ngu-ngu-du-ngu-ngon.webp",
+    "thumb": "km-thumb-mat-ngu-ngu-du-ngu-ngon.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ គេងមិនលក់៖ គេងឱ្យគ្រប់ និងគេងឱ្យលក់ស្រួល"
+  },
+  "img/gdsk/poster-sot-o-tre-em-xu-tri-tai-nha.jpg": {
+    "img": "km-poster-sot-o-tre-em-xu-tri-tai-nha.webp",
+    "thumb": "km-thumb-sot-o-tre-em-xu-tri-tai-nha.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ កុមារក្តៅខ្លួន៖ ការថែទាំនៅផ្ទះ"
+  },
+  "img/gdsk/poster-tieu-chay-cap-o-tre-bu-nuoc-bang-ors.jpg": {
+    "img": "km-poster-tieu-chay-cap-o-tre-bu-nuoc-bang-ors.webp",
+    "thumb": "km-thumb-tieu-chay-cap-o-tre-bu-nuoc-bang-ors.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ កុមាររាគស្រួចស្រាវ៖ បំពេញជាតិទឹកដោយ ORS"
+  },
+  "img/gdsk/poster-nam-da.jpg": {
+    "img": "km-poster-nam-da.webp",
+    "thumb": "km-thumb-nam-da.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺផ្សិតស្បែក"
+  },
+  "img/gdsk/poster-viem-loet-da-day-trao-nguoc-da-day-thuc-quan.jpg": {
+    "img": "km-poster-viem-loet-da-day-trao-nguoc-da-day-thuc-quan.webp",
+    "thumb": "km-thumb-viem-loet-da-day-trao-nguoc-da-day-thuc-quan.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ដំបៅក្រពះ និងជំងឺច្រាលអាស៊ីតក្រពះ"
+  },
+  "img/gdsk/poster-mun-trung-ca.jpg": {
+    "img": "km-poster-mun-trung-ca.webp",
+    "thumb": "km-thumb-mun-trung-ca.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ មុន"
+  },
+  "img/gdsk/poster-zona-than-kinh-gioi-leo.jpg": {
+    "img": "km-poster-zona-than-kinh-gioi-leo.webp",
+    "thumb": "km-thumb-zona-than-kinh-gioi-leo.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរើម (Zona)"
+  },
+  "img/gdsk/poster-thua-can-beo-phi.jpg": {
+    "img": "km-poster-thua-can-beo-phi.webp",
+    "thumb": "km-thumb-thua-can-beo-phi.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ លើសទម្ងន់ និងធាត់"
+  },
+  "img/gdsk/poster-chuan-bi-do-chuc-nang-ho-hap-feno.jpg": {
+    "img": "km-poster-chuan-bi-do-chuc-nang-ho-hap-feno.webp",
+    "thumb": "km-thumb-chuan-bi-do-chuc-nang-ho-hap-feno.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមវាស់មុខងារដង្ហើម និង FeNO"
+  },
+  "img/gdsk/poster-chuan-bi-chup-ct-mri.jpg": {
+    "img": "km-poster-chuan-bi-chup-ct-mri.webp",
+    "thumb": "km-thumb-chuan-bi-chup-ct-mri.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមថត CT និង MRI"
+  },
+  "img/gdsk/poster-chuan-bi-do-dien-tim-holter.jpg": {
+    "img": "km-poster-chuan-bi-do-dien-tim-holter.webp",
+    "thumb": "km-thumb-chuan-bi-do-dien-tim-holter.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមវាស់អគ្គិសនីបេះដូង និងពាក់ Holter"
+  },
+  "img/gdsk/poster-chuan-bi-do-dien-nao-dien-co.jpg": {
+    "img": "km-poster-chuan-bi-do-dien-nao-dien-co.webp",
+    "thumb": "km-thumb-chuan-bi-do-dien-nao-dien-co.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមវាស់អគ្គិសនីខួរក្បាល និងសាច់ដុំ"
+  },
+  "img/gdsk/poster-chuan-bi-noi-soi-da-day-dai-trang.jpg": {
+    "img": "km-poster-chuan-bi-noi-soi-da-day-dai-trang.webp",
+    "thumb": "km-thumb-chuan-bi-noi-soi-da-day-dai-trang.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ត្រៀមឆ្លុះក្រពះ និងពោះវៀនធំ"
+  },
+  "img/gdsk/poster-hiem-muon-khi-nao-nen-di-kham.jpg": {
+    "img": "km-poster-hiem-muon-khi-nao-nen-di-kham.webp",
+    "thumb": "km-thumb-hiem-muon-khi-nao-nen-di-kham.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពិបាកមានកូន៖ ពេលណាគួរទៅពិនិត្យ?"
+  },
+  "img/gdsk/poster-tam-soat-ung-thu-co-tu-cung-pap-smear.jpg": {
+    "img": "km-poster-tam-soat-ung-thu-co-tu-cung-pap-smear.webp",
+    "thumb": "km-thumb-tam-soat-ung-thu-co-tu-cung-pap-smear.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពិនិត្យរកមហារីកមាត់ស្បូន (Pap smear)"
   }
 };
