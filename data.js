@@ -11715,8 +11715,8 @@ window.PULSE_DATA = {
    },
    "video": [
     {
-     "src": "video/khoa/tc.mp4?v=20261204voice1",
-     "poster": "video/khoa/tc.jpg?v=20261123j",
+     "src": "video/khoa/tc.mp4?v=20261204tccontact1",
+     "poster": "video/khoa/tc.jpg?v=20261204tccontact1",
      "caption": "Video giới thiệu Tổ Tiêm chủng (có lồng tiếng)"
     },
     {
