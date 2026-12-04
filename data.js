@@ -2126,7 +2126,7 @@ window.PULSE_DATA = {
   }
  ],
  "gdsk": {
-  "standaloneReels": [{"src": "video/gdsk/reel-phuong-cham-giao-tiep.mp4?v=20261204voice1", "poster": "video/gdsk/reel-phuong-cham-giao-tiep.jpg?v=20261204dongbo1", "caption": "Video: Phương châm giao tiếp – SBAR và AIDET", "unit": "dieu-duong", "homeCommunication": true}, {"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204dongbo1", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
+  "standaloneReels": [{"src": "video/gdsk/reel-phuong-cham-giao-tiep.mp4?v=20261204minhhoa1", "poster": "video/gdsk/reel-phuong-cham-giao-tiep.jpg?v=20261204minhhoa1", "caption": "Video: Phương châm giao tiếp – SBAR và AIDET", "unit": "dieu-duong", "homeCommunication": true}, {"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204dongbo1", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
   "groups": {
    "an": {
     "label": "An toàn người bệnh",
@@ -2397,7 +2397,7 @@ window.PULSE_DATA = {
       "Bộ Y tế. Thông tư số 31/2021/TT-BYT ngày 28/12/2021 quy định hoạt động điều dưỡng trong bệnh viện.",
       {
        "t": "AHRQ. Preventing Falls in Hospitals: A Toolkit for Improving Quality of Care.",
-       "url": "https://ahrq.gov/patient-safety/settings/hospital/fall-prevention/toolkit",
+       "url": "https://www.ahrq.gov/sites/default/files/publications/files/fallpxtoolkit.pdf",
        "org": "AHRQ"
       }
      ],
@@ -2820,6 +2820,12 @@ window.PULSE_DATA = {
      "Kiểm tra bàn chân mỗi ngày; đến bệnh viện khi có vết thương lâu lành."
     ],
     "slug": "dai-thao-duong",
+    "posterExtra": [
+     {
+      "img": "img/gdsk/poster-tiem-insulin-bang-but.jpg?v=20261204duyet1",
+      "caption": "Poster: Tiêm insulin dưới da bằng bút tiêm"
+     }
+    ],
     "khoa": "Khoa Nội tổng quát",
     "article": {
      "layout": "v2",
@@ -2988,7 +2994,10 @@ window.PULSE_DATA = {
        "t": "Acarbose 50 mg Tablets, tóm tắt đặc tính sản phẩm, mục 4.4–4.5",
        "url": "https://www.medicines.org.uk/emc/product/9999/smpc",
        "org": "EMC"
-      }
+      },
+      {"t": "American Diabetes Association. Standards of Care in Diabetes 2026, mục 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises.", "url": "https://doi.org/10.2337/dc26-S006", "org": "ADA"},
+      {"t": "American Diabetes Association. Standards of Care in Diabetes 2026, mục 9: Pharmacologic Approaches to Glycemic Treatment (phần kỹ thuật tiêm insulin).", "url": "https://doi.org/10.2337/dc26-S009", "org": "ADA"},
+      {"t": "NHS. How and when to take intermediate-acting insulin (nguồn minh họa kỹ thuật sử dụng bút cho insulin tác dụng trung bình).", "url": "https://www.nhs.uk/medicines/insulin/intermediate-acting-insulin/how-and-when-to-take-intermediate-acting-insulin/", "org": "NHS"}
      ],
      "credit": "Hình 1, 3, 4, 5 lấy từ thiết kế Canva poster Đái tháo đường típ 2. Hình 2, 6, 7 được tạo bằng AI và đối chiếu hướng dẫn CDC [1]–[3]; không phải ảnh người bệnh.",
      "heading": "Dùng thuốc đúng, ăn uống hợp lý, theo dõi đều để phòng biến chứng.",
@@ -3158,8 +3167,8 @@ window.PULSE_DATA = {
        "org": "WHO"
       },
       {
-       "t": "Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, bản cập nhật mới nhất.",
-       "url": "https://ginasthma.org",
+       "t": "Global Initiative for Asthma (GINA). Báo cáo và hướng dẫn về hen phế quản (tài liệu đọc thêm).",
+       "url": "https://ginasthma.org/reports/",
        "org": "Global Initiative for Asthma (GINA)"
       },
       "Bộ Y tế. Quyết định số 1851/QĐ-BYT năm 2020 ban hành Hướng dẫn chẩn đoán và điều trị hen phế quản người lớn và trẻ em từ 12 tuổi trở lên."
@@ -4241,6 +4250,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.MT.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-30",
      "lead": "Dành cho người bệnh vừa mổ mộng thịt (mộng mắt) và người chăm sóc.",
      "heading": "Sau mổ mộng thịt: chăm sóc đúng, tái khám đúng hẹn, hạn chế mọc lại",
@@ -4767,8 +4777,8 @@ window.PULSE_DATA = {
        "org": "WHO"
       },
       {
-       "t": "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for Prevention, Diagnosis and Management of COPD, bản cập nhật mới nhất.",
-       "url": "https://goldcopd.org",
+       "t": "Global Initiative for Chronic Obstructive Lung Disease (GOLD). Báo cáo và cẩm nang COPD 2027 (tài liệu đọc thêm).",
+       "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
        "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)"
       },
       "Bộ Y tế. Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính."
@@ -6246,13 +6256,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "RadiologyInfo.org (ACR/RSNA). Ultrasound - Abdomen; CT - Body: How should I prepare?",
-       "url": "https://radiologyinfo.org",
+       "t": "RadiologyInfo.org (ACR/RSNA). Abdominal Ultrasound Exam: How should I prepare?",
+       "url": "https://www.radiologyinfo.org/en/info/abdominus",
        "org": "RadiologyInfo"
       },
       {
-       "t": "American College of Radiology. ACR Manual on Contrast Media, bản cập nhật mới nhất.",
-       "url": "https://acr.org",
+       "t": "American College of Radiology. ACR Manual on Contrast Media.",
+       "url": "https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual",
        "org": "American College of Radiology"
       },
       "Bộ Khoa học và Công nghệ, Bộ Y tế. Thông tư liên tịch số 13/2014/TTLT-BKHCN-BYT ngày 09/6/2014 quy định về bảo đảm an toàn bức xạ trong y tế."
@@ -6658,6 +6668,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NMCT.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người có tăng huyết áp, đái tháo đường, mỡ máu cao, hút thuốc lá và người nhà.",
      "heading": "Đau ngực trên 15 phút: đi cấp cứu ngay, mỗi phút đều quý",
@@ -6770,6 +6781,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NTEP.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người dân, người nhà người bệnh tim mạch.",
      "heading": "Gặp người bất tỉnh, không thở: gọi người và ép tim ngay",
@@ -6894,6 +6906,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.RC.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người làm ruộng, làm vườn, người dân vùng nông thôn.",
      "heading": "Bị rắn cắn: giữ yên, bất động chi và đến viện ngay",
@@ -7006,6 +7019,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.PV.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người có tiền sử dị ứng thuốc, thức ăn, côn trùng đốt và người nhà.",
      "heading": "Phản vệ diễn tiến rất nhanh: nhận biết sớm, đến viện ngay",
@@ -7112,6 +7126,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NDTS.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho nông dân, người phun xịt thuốc bảo vệ thực vật và gia đình có trẻ nhỏ.",
      "heading": "Ngộ độc thuốc trừ sâu: đưa ra khỏi nơi nhiễm độc, đến viện ngay",
@@ -7218,6 +7233,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NDRT.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người dân, gia đình hay tổ chức tiệc, đám tiệc.",
      "heading": "Rượu không rõ nguồn gốc, thức ăn ôi thiu: phòng ngộ độc",
@@ -7329,6 +7345,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.HHA.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bệnh chạy thận nhân tạo chu kỳ và người nhà.",
      "heading": "Hạn chế tăng cân giữa hai lần chạy thận để tránh tụt huyết áp",
@@ -7435,6 +7452,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.KALI.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bệnh thận mạn, chạy thận nhân tạo và người nấu ăn trong gia đình.",
      "heading": "Ăn đúng để không tăng kali máu, bảo vệ tim",
@@ -7541,6 +7559,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NGUA.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bệnh chạy thận nhân tạo.",
      "heading": "Giảm ngứa da, giữ da lành khi chạy thận",
@@ -7647,6 +7666,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.QB.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho cha mẹ có con nhỏ, học sinh, người chưa tiêm vắc xin.",
      "heading": "Quai bị: nghỉ ngơi, cách ly, theo dõi biến chứng",
@@ -7753,6 +7773,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.TD.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho cha mẹ có con nhỏ, phụ nữ mang thai, người chưa mắc hoặc chưa tiêm vắc xin.",
      "heading": "Thủy đậu: giữ sạch da, không làm vỡ mụn nước",
@@ -7859,6 +7880,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.TVDD.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người đau lưng lan xuống chân, người lao động nặng, ngồi nhiều.",
      "heading": "Đau lưng lan chân: vận động đúng, tránh làm nặng thêm",
@@ -7965,6 +7987,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.LVII.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bị méo miệng, nhắm mắt không kín và người nhà.",
      "heading": "Liệt mặt: khám sớm, bảo vệ mắt và tập cơ mặt đúng",
@@ -8071,6 +8094,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.GOUT.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bị gout, acid uric máu cao.",
      "heading": "Gout: ăn uống hợp lý, uống thuốc đều để không tái phát",
@@ -8177,6 +8201,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.THK.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người trung niên, cao tuổi, người thừa cân bị đau gối.",
      "heading": "Đau gối do thoái hóa: tập luyện và giảm cân là quan trọng nhất",
@@ -8283,6 +8308,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.STN.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bị sỏi thận, sỏi niệu quản và người dễ tái phát sỏi.",
      "heading": "Sỏi tiết niệu: uống đủ nước, khám khi đau quặn hoặc sốt",
@@ -8389,6 +8415,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.RM.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người dân, cha mẹ có con nhỏ.",
      "heading": "Chải răng đúng, khám răng định kỳ để giữ răng chắc khỏe",
@@ -8495,6 +8522,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NR.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người vừa nhổ răng, tiểu phẫu răng khôn.",
      "heading": "Sau nhổ răng: cắn gạc đúng, giữ cục máu đông",
@@ -8601,6 +8629,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.VMX.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người hay nghẹt mũi, chảy mũi, đau nhức vùng mặt.",
      "heading": "Viêm mũi xoang: rửa mũi đúng, dùng thuốc theo đơn",
@@ -8707,6 +8736,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.VHA.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người lớn, trẻ em bị đau họng.",
      "heading": "Đau họng: chăm sóc tại nhà và biết khi nào cần khám",
@@ -8813,6 +8843,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.VDCD.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người bị chàm, cha mẹ có con bị viêm da cơ địa.",
      "heading": "Viêm da cơ địa: dưỡng ẩm hằng ngày, tránh yếu tố kích thích",
@@ -8919,6 +8950,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.CBMT.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho các cặp vợ chồng chuẩn bị có con, người mong con lâu chưa có thai.",
      "heading": "Chuẩn bị sức khỏe trước mang thai để mẹ khỏe, con khỏe",
@@ -9030,6 +9062,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.TCDL.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho cha mẹ có con nhỏ, phụ nữ chuẩn bị mang thai, người lớn tuổi.",
      "heading": "Tiêm chủng đủ mũi, đúng lịch để phòng bệnh nguy hiểm",
@@ -9153,6 +9186,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.NMC.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho cha mẹ có con nhỏ, học sinh, sinh viên, người sống tập trung đông người.",
      "heading": "Não mô cầu tiến triển rất nhanh: sốt kèm cứng gáy, ban tím là phải đi viện ngay",
@@ -9270,6 +9304,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.ATNB.BTT",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "lead": "Dành cho người bệnh và người nhà trong thời gian khám, điều trị tại bệnh viện. Người bệnh và người nhà là một mắt xích quan trọng giúp phát hiện sớm sai sót.",
      "heading": "An toàn người bệnh: 5 việc nhỏ người bệnh, người nhà cùng tham gia",
      "urgent": {
@@ -9412,6 +9447,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK01.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A2 (Lão khoa).",
      "heading": "Nhận biết thay đổi trong sinh hoạt",
@@ -9449,8 +9485,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Sa sút trí tuệ ở người cao tuổi: nhận biết sớm.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Signs and Symptoms of Dementia.",
+       "url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html",
        "org": "CDC"
       }
      ],
@@ -9485,6 +9521,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK02.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A2, B7 (Lão khoa; Chẩn đoán hình ảnh).",
      "heading": "Bảo vệ xương và giảm nguy cơ té ngã",
@@ -9530,8 +9567,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIAMS. Loãng xương: phòng gãy xương.",
-       "url": "https://niams.nih.gov/",
+       "t": "NIAMS. Loãng xương: chẩn đoán, điều trị và các bước cần thực hiện.",
+       "url": "https://www.niams.nih.gov/vi/health-topics/osteoporosis/diagnosis-treatment-and-steps-to-take",
        "org": "NIAMS"
       }
      ],
@@ -9558,6 +9595,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK03.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A3, A5 (Nội tiết).",
      "heading": "Dấu hiệu ở cổ và thay đổi toàn thân",
@@ -9631,6 +9669,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK04.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A3, A5 (Nội tiết).",
      "heading": "Biết cách xử trí khi đường huyết xuống thấp",
@@ -9676,8 +9715,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Hạ đường huyết: nhận biết và xử trí.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Treatment of Low Blood Sugar (Hypoglycemia).",
+       "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
        "org": "CDC"
       }
      ],
@@ -9704,6 +9743,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK05.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A6 (Tim mạch).",
      "heading": "Cân đều đặn và theo dõi khó thở",
@@ -9749,8 +9789,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "American Heart Association. Suy tim: theo dõi tại nhà.",
-       "url": "https://www.heart.org/",
+       "t": "American Heart Association. Managing Heart Failure Symptoms.",
+       "url": "https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure/managing-heart-failure-symptoms",
        "org": "American Heart Association"
       }
      ],
@@ -9777,6 +9817,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK06.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A6, A4 (Tim mạch; Tăng huyết áp).",
      "heading": "Xét nghiệm để biết mức mỡ máu",
@@ -9822,8 +9863,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Rối loạn mỡ máu.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. About Cholesterol.",
+       "url": "https://www.cdc.gov/cholesterol/about/",
        "org": "CDC"
       }
      ],
@@ -9850,6 +9891,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK07.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A7 (Ngoại ung bướu).",
      "heading": "Trao đổi về lịch chụp nhũ ảnh",
@@ -9928,6 +9970,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK08.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A7, B48 (Ngoại ung bướu; Nội soi tiêu hóa).",
      "heading": "Hỏi về xét nghiệm phân và nội soi",
@@ -9965,8 +10008,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "National Cancer Institute. Tầm soát sớm ung thư đại trực tràng.",
-       "url": "https://www.cancer.gov/",
+       "t": "National Cancer Institute. Screening Tests to Detect Colorectal Cancer and Polyps.",
+       "url": "https://www.cancer.gov/types/colorectal/screening-fact-sheet",
        "org": "National Cancer Institute"
       }
      ],
@@ -10001,6 +10044,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK09.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A8 (Ngoại niệu – nam khoa).",
      "heading": "Tiểu khó kéo dài nên được đánh giá",
@@ -10038,8 +10082,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Phì đại tuyến tiền liệt.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Enlarged Prostate (Benign Prostatic Hyperplasia).",
+       "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia",
        "org": "NIDDK"
       }
      ],
@@ -10074,6 +10118,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK10.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A9 (Ngoại tổng quát).",
      "heading": "Đau bụng tăng dần cần đi viện",
@@ -10111,8 +10156,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Viêm ruột thừa: dấu hiệu cần đến viện ngay.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Symptoms & Causes of Appendicitis.",
+       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis/symptoms-causes",
        "org": "NIDDK"
       }
      ],
@@ -10147,6 +10192,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK11.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A9 (Ngoại tổng quát).",
      "heading": "Khối phồng vùng bẹn cần được khám",
@@ -10184,8 +10230,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Thoát vị bẹn.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Inguinal Hernia.",
+       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/inguinal-hernia",
        "org": "NIDDK"
       }
      ],
@@ -10220,6 +10266,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK12.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A11 (Ngoại chấn thương).",
      "heading": "Giữ yên vùng chấn thương",
@@ -10298,6 +10345,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK13.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A13 (Buồng tiểu phẫu).",
      "heading": "Giữ vết thương sạch và nhớ lịch hẹn",
@@ -10335,8 +10383,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHS. Chăm sóc vết thương nhỏ và ngày cắt chỉ.",
-       "url": "https://www.nhs.uk/",
+       "t": "NHS. Cuts and grazes.",
+       "url": "https://www.nhs.uk/conditions/cuts-and-grazes/",
        "org": "NHS"
       }
      ],
@@ -10371,6 +10419,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK14.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A102 (Hô hấp).",
      "heading": "Nhận biết khó thở và dấu hiệu nặng",
@@ -10416,8 +10465,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Viêm phổi.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. About Pneumonia.",
+       "url": "https://www.cdc.gov/pneumonia/about/",
        "org": "CDC"
       }
      ],
@@ -10444,6 +10493,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK15.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A104 (Sức khỏe tâm thần).",
      "heading": "Nhận biết thay đổi và tìm người hỗ trợ",
@@ -10517,6 +10567,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK16.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A104 (Sức khỏe tâm thần).",
      "heading": "Tạo lịch ngủ đều đặn",
@@ -10562,8 +10613,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHLBI. Mất ngủ: ngủ đủ, ngủ ngon.",
-       "url": "https://nhlbi.nih.gov/",
+       "t": "NHLBI. Insomnia.",
+       "url": "https://www.nhlbi.nih.gov/health/insomnia",
        "org": "NHLBI"
       }
      ],
@@ -10590,6 +10641,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK17.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A111, A113 (Nhi).",
      "heading": "Đo nhiệt độ và quan sát tình trạng của trẻ",
@@ -10627,8 +10679,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHS. Sốt ở trẻ em: xử trí tại nhà.",
-       "url": "https://www.nhs.uk/",
+       "t": "NHS. High temperature (fever) in children.",
+       "url": "https://www.nhs.uk/conditions/fever-in-children/",
        "org": "NHS"
       }
      ],
@@ -10663,6 +10715,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK18.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A111, A113 (Nhi).",
      "heading": "Pha ORS đúng lượng nước ghi trên gói",
@@ -10700,8 +10753,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "WHO. Tiêu chảy cấp ở trẻ: bù nước bằng ORS.",
-       "url": "https://www.who.int/",
+       "t": "WHO. Diarrhoeal disease.",
+       "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease",
        "org": "WHO"
       }
      ],
@@ -10736,6 +10789,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK19.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A201 (Nội tiêu hóa).",
      "heading": "Theo dõi triệu chứng và dùng thuốc đúng toa",
@@ -10773,13 +10827,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Viêm loét dạ dày, trào ngược dạ dày – thực quản.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Peptic Ulcers (Stomach or Duodenal Ulcers).",
+       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/",
        "org": "NIDDK"
       },
       {
-       "t": "NIDDK. Viêm loét dạ dày, trào ngược dạ dày – thực quản.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Acid Reflux (GER & GERD) in Adults.",
+       "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/",
        "org": "NIDDK"
       }
      ],
@@ -10814,6 +10868,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK20.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A207, A209, A211 (Da liễu).",
      "heading": "Giữ da khô và dùng thuốc đúng hướng dẫn",
@@ -10859,8 +10914,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Nấm da.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Ringworm.",
+       "url": "https://www.cdc.gov/ringworm/index.html",
        "org": "CDC"
       }
      ],
@@ -10887,6 +10942,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK21.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A207, A209, A211 (Da liễu).",
      "heading": "Chăm sóc nhẹ nhàng và tránh nặn mụn",
@@ -10932,8 +10988,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "American Academy of Dermatology. Mụn trứng cá.",
-       "url": "https://www.aad.org/",
+       "t": "American Academy of Dermatology. Acne: Overview.",
+       "url": "https://www.aad.org/public/diseases/acne/really-acne/overview",
        "org": "American Academy of Dermatology"
       }
      ],
@@ -10960,6 +11016,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK22.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A207, A209, A211 (Da liễu).",
      "heading": "Đau rát và mụn nước một bên cơ thể",
@@ -10997,8 +11054,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Zona thần kinh (giời leo).",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. About Shingles (Herpes Zoster).",
+       "url": "https://www.cdc.gov/shingles/about/",
        "org": "CDC"
       }
      ],
@@ -11033,6 +11090,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK23.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A213 (Dinh dưỡng).",
      "heading": "Đặt mục tiêu phù hợp và theo dõi tiến độ",
@@ -11078,8 +11136,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "WHO. Thừa cân, béo phì.",
-       "url": "https://www.who.int/",
+       "t": "WHO. Obesity and overweight.",
+       "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
        "org": "WHO"
       }
      ],
@@ -11106,6 +11164,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK24.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B3 (Thăm dò chức năng hô hấp).",
      "heading": "Hỏi trước về thuốc hít và cách chuẩn bị",
@@ -11151,13 +11210,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "American Thoracic Society. Chuẩn bị đo chức năng hô hấp, FENO.",
-       "url": "https://site.thoracic.org/",
+       "t": "American Thoracic Society. Pulmonary Function Tests.",
+       "url": "https://site.thoracic.org/advocacy-patients/patient-resources/pulmonary-function-tests",
        "org": "American Thoracic Society"
       },
       {
-       "t": "George Eliot Hospital NHS. Chuẩn bị đo chức năng hô hấp, FENO.",
-       "url": "https://geh.nhs.uk/",
+       "t": "George Eliot Hospital NHS. Fractional Exhaled Nitric Oxide (FeNO).",
+       "url": "https://www.geh.nhs.uk/patients-and-visitors/patients/patient-leaflets/fractional-exhaled-nitric-oxide-feno",
        "org": "George Eliot Hospital NHS"
       }
      ],
@@ -11184,6 +11243,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK25.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B7 (Chẩn đoán hình ảnh).",
      "heading": "Kiểm tra an toàn trước khi vào phòng chụp",
@@ -11229,13 +11289,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "RadiologyInfo.org. Chuẩn bị chụp CT, MRI.",
-       "url": "https://www.radiologyinfo.org/",
+       "t": "RadiologyInfo.org (ACR/RSNA). CT of the Abdomen and Pelvis.",
+       "url": "https://www.radiologyinfo.org/en/info/abdominct",
        "org": "RadiologyInfo.org"
       },
       {
-       "t": "RadiologyInfo.org. Chuẩn bị chụp CT, MRI.",
-       "url": "https://www.radiologyinfo.org/",
+       "t": "RadiologyInfo.org (ACR/RSNA). Magnetic Resonance Imaging (MRI) of the Body.",
+       "url": "https://www.radiologyinfo.org/en/info/bodymr",
        "org": "RadiologyInfo.org"
       }
      ],
@@ -11262,6 +11322,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK26.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B17 (Thăm dò chức năng thần kinh).",
      "heading": "Chuẩn bị khác nhau cho điện não và điện cơ",
@@ -11307,13 +11368,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHS. Chuẩn bị đo điện não, điện cơ.",
-       "url": "https://www.nhs.uk/",
-       "org": "NHS"
+       "t": "Cambridge University Hospitals NHS. Routine EEG.",
+       "url": "https://www.cuh.nhs.uk/patient-information/routine-eeg/",
+       "org": "Cambridge University Hospitals NHS"
       },
       {
-       "t": "Cambridge University Hospitals NHS. Chuẩn bị đo điện não, điện cơ.",
-       "url": "https://cuh.nhs.uk/",
+       "t": "Cambridge University Hospitals NHS. Nerve conduction studies (NCS) and electromyography (EMG).",
+       "url": "https://www.cuh.nhs.uk/patient-information/nerve-conduction-studies-ncs-and-electromyography-emg/",
        "org": "Cambridge University Hospitals NHS"
       }
      ],
@@ -11340,6 +11401,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK27.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B24 (Điện tim).",
      "heading": "Chuẩn bị da sạch và ghi nhật ký triệu chứng",
@@ -11385,13 +11447,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHS. Chuẩn bị đo điện tim, Holter.",
-       "url": "https://www.nhs.uk/",
+       "t": "NHS. Electrocardiogram (ECG).",
+       "url": "https://www.nhs.uk/tests-and-treatments/electrocardiogram/",
        "org": "NHS"
       },
       {
-       "t": "University Health Network. Chuẩn bị đo điện tim, Holter.",
-       "url": "https://www.uhn.ca/",
+       "t": "University Health Network. About Holter Monitors.",
+       "url": "https://www.uhn.ca/PMCC/Labs_Tests/Holter_Monitor/Pages/about_us.aspx",
        "org": "University Health Network"
       }
      ],
@@ -11418,6 +11480,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK28.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B48 (Nội soi tiêu hóa).",
      "heading": "Theo đúng hướng dẫn nhịn ăn và làm sạch ruột",
@@ -11463,13 +11526,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Chuẩn bị nội soi dạ dày, đại tràng.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Upper GI Endoscopy.",
+       "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/upper-gi-endoscopy",
        "org": "NIDDK"
       },
       {
-       "t": "NIDDK. Chuẩn bị nội soi dạ dày, đại tràng.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Colonoscopy.",
+       "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/colonoscopy",
        "org": "NIDDK"
       }
      ],
@@ -11496,6 +11559,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK29.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B110 (Phụ khoa).",
      "heading": "Xét nghiệm định kỳ theo lịch được tư vấn",
@@ -11533,8 +11597,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Tầm soát ung thư cổ tử cung (Pap smear).",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Screening for Cervical Cancer.",
+       "url": "https://www.cdc.gov/cervical-cancer/screening/",
        "org": "CDC"
       }
      ],
@@ -11569,6 +11633,7 @@ window.PULSE_DATA = {
      "code": "TTGDSK.BK30.POSTER",
      "version": "01",
      "issued": false,
+     "approvedClinical": true,
      "checked": "2026-11-28",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám B112 (Hiếm muộn).",
      "heading": "Khám sớm hơn khi có yếu tố nguy cơ",
@@ -11614,8 +11679,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "ASRM. Hiếm muộn: khi nào nên đi khám.",
-       "url": "https://www.asrm.org/",
+       "t": "ASRM. Fertility evaluation of infertile women: a committee opinion (2026).",
+       "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026",
        "org": "ASRM"
       }
      ],

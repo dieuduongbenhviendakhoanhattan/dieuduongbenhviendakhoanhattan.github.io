@@ -1285,6 +1285,11 @@
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
     ]);
   }
+  function articleApproval(art) {
+    if (art.issued) return chooseCopy(" · Đã ký ban hành", " · Officially issued", " · បានចេញជាផ្លូវការ");
+    if (art.approvedClinical) return chooseCopy(" · Đã duyệt chuyên môn", " · Clinically reviewed", " · បានពិនិត្យ និងអនុម័តដោយអ្នកជំនាញ");
+    return "";
+  }
   function renderArticleV2(tp, art, g) {
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
@@ -1342,7 +1347,7 @@
       pageView.appendChild(el("section", { class: "page-section art-refs" }, [
         el("h2", { text: L("Nguồn và phiên bản", "Sources and version") }),
         det,
-        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.checked ? L(" · Ngày kiểm tra nguồn ", " · Sources checked ") + formatDate(art.checked) : "") + L(" · Đơn vị phụ trách: ", " · Responsible: ") + (art.unit || tr(tp.khoa) || "Phòng Điều dưỡng") + (art.issued ? L(" · Đã ký ban hành", " · Officially issued") : "") }),
+        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.checked ? L(" · Ngày kiểm tra nguồn ", " · Sources checked ") + formatDate(art.checked) : "") + L(" · Đơn vị phụ trách: ", " · Responsible: ") + (art.unit || tr(tp.khoa) || "Phòng Điều dưỡng") + articleApproval(art) }),
       ]));
     }
   }
@@ -1404,7 +1409,7 @@
       pageView.appendChild(el("section", { class: "page-section art-refs" }, [
         el("h2", { text: L("Tài liệu tham khảo", "References") }),
         el("ol", {}, art.refs.map(function (r) { return el("li", { text: r }); })),
-        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.approved ? L(" · Duyệt ngày ", " · Approved ") + formatDate(art.approved) : (art.issued ? L(" · Đã ký ban hành", " · Officially issued") : "")) }),
+        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.approved ? L(" · Duyệt ngày ", " · Approved ") + formatDate(art.approved) : articleApproval(art)) }),
       ]));
     }
     var also = unitsOfTopic(tp);
