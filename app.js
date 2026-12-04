@@ -425,6 +425,24 @@
       text: gdskUnitSlogans[code]
     });
   }
+  function unitStaffRows(code, rich) {
+    var fallback = DATA.unitFacts && DATA.unitFacts[code];
+    var all = rich && rich.facts ? rich.facts : [];
+    var exact = all.filter(function (f) { return /^Nhân (lực|sự)$/.test(f[0]) && f[1]; });
+    var details = all.filter(function (f) { return /^Nhân (lực|sự) /.test(f[0]) && f[1]; });
+    var staff = chooseCopy("Nhân lực", "Staffing", "បុគ្គលិក");
+    var rows = exact.length ? [[staff, tr(exact[0][1])]] : (fallback && fallback.nhanluc ? [[staff, tr(fallback.nhanluc)]] : []);
+    details.forEach(function (f) {
+      var label = f[0] === "Nhân lực chuyên khoa Mắt" ? chooseCopy(f[0], "Eye specialty staffing", "បុគ្គលិកផ្នែកភ្នែក") : tr(f[0]);
+      rows.push([label, tr(f[1])]);
+    });
+    return rows.length ? rows : [[staff, chooseCopy("Chưa có số liệu", "Figures not yet available", "មិនទាន់មានទិន្នន័យ")]];
+  }
+  function unitStaffSummary(code, rich) {
+    return el("dl", { class: "khoa-facts unit-staff-summary" }, [].concat.apply([], unitStaffRows(code, rich).map(function (r) {
+      return [el("dt", { text: r[0] }), el("dd", { text: r[1] })];
+    })));
+  }
   function gdskUnitExcluded(code) { return code === "qlcl" || code === "bhyt"; }
   function renderGdsk() {
     var box = $("gdsk-list"), tabs = $("gdsk-tabs");
@@ -476,6 +494,7 @@
           el("h3", {}, [el("a", { href: "#/khoa/" + code, text: tr(hit.u.name) })]),
           gdskUnitSlogan(code),
           unitLeadContacts(code, rich),
+          unitStaffSummary(code, rich),
           el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
           unitCareRoles(hit.u),
         ]));
@@ -941,7 +960,7 @@
   var PEND = function () { return L("Đang cập nhật", "Being updated"); };
   function stdFacts(code, grp, facts) {
     var X = (DATA.unitFacts && DATA.unitFacts[code]) || {};
-    var rest = facts.map(function (f) { return [tr(f[0]), tr(f[1])]; });
+    var rest = facts.filter(function (f) { return !/^Nhân (lực|sự)(?:$| )/.test(f[0]); }).map(function (f) { return [tr(f[0]), tr(f[1])]; });
     function take(re) { for (var i = 0; i < rest.length; i++) if (re.test(rest[i][0])) return rest.splice(i, 1)[0]; return null; }
     var out = [];
     var head = take(/trưởng|Trưởng/);
@@ -953,7 +972,7 @@
     }
     out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), X.vitri || PEND()]);
     if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), X.giuong || PEND()]);
-    var nl = take(/^Nhân (lực|sự)/); out.push(nl || [L("Nhân lực", "Staff"), X.nhanluc || PEND()]);
+    unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
     if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), DATA.phongkham.gio];
     out.push(hd || (X.hoatdong ? [X.hoatdong[0], X.hoatdong[1]] : [L("Hoạt động", "Hours"), PEND()]));
