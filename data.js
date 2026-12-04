@@ -12716,8 +12716,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/kham-benh.mp4?v=20261204voice1",
-    "poster": "video/khoa/kham-benh.jpg?v=20261204voice1",
+    "src": "video/khoa/kham-benh.mp4?v=20261204reelfix1",
+    "poster": "video/khoa/kham-benh.jpg?v=20261204reelfix1",
     "caption": "Video giới thiệu Khoa Khám bệnh (có lồng tiếng)"
    }
   },
@@ -14198,8 +14198,8 @@ window.PULSE_DATA = {
    }
   ],
   "ptgmhs": {
-   "src": "video/khoa/ptgmhs.mp4?v=20261204voice1",
-   "poster": "video/khoa/ptgmhs.jpg?v=20261128x",
+   "src": "video/khoa/ptgmhs.mp4?v=20261204reelfix1",
+   "poster": "video/khoa/ptgmhs.jpg?v=20261204reelfix1",
    "caption": "Video giới thiệu Khoa Phẫu thuật - Gây mê hồi sức (có lồng tiếng)"
   }
  },
