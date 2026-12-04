@@ -12794,7 +12794,7 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/kham-benh.mp4?v=20261204dongbo1",
+    "src": "reel-khoa-kham-benh-da-sua.mp4",
     "poster": "video/khoa/kham-benh.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Khám bệnh (có lồng tiếng)"
    }
