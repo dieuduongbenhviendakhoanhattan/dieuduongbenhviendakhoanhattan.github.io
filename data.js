@@ -14800,8 +14800,8 @@ window.PULSE_DATA = {
     "Điều dưỡng trưởng",
     "Phan Tuấn Khanh"
    ],
-   "nhanluc": "1 điều dưỡng (cử nhân), theo danh sách năm 2026",
-   "nhanlucI18n": {"en": "1 nurse (bachelor’s degree), 2026 roster", "km": "គិលានុបដ្ឋាក ១ នាក់ (កម្រិតបរិញ្ញាបត្រ) តាមបញ្ជីឆ្នាំ ២០២៦"}
+   "nhanluc": "4 người: 3 điều dưỡng và 1 dược sĩ. Trưởng khoa: 1 cử nhân điều dưỡng; Điều dưỡng trưởng: 1 điều dưỡng cao đẳng; Nhân viên: 1 điều dưỡng cao đẳng và 1 dược sĩ đại học.",
+   "nhanlucI18n": {"en": "4 staff: 3 nurses and 1 pharmacist. Department head: 1 nurse with a bachelor’s degree; Head nurse: 1 nurse with a college diploma; Staff: 1 nurse with a college diploma and 1 pharmacist with a university degree.", "km": "បុគ្គលិក ៤ នាក់៖ គិលានុបដ្ឋាក ៣ នាក់ និងឱសថការី ១ នាក់។ ប្រធានផ្នែក៖ គិលានុបដ្ឋាកកម្រិតបរិញ្ញាបត្រ ១ នាក់។ ប្រធានគិលានុបដ្ឋាក៖ គិលានុបដ្ឋាកកម្រិតឧត្តមសិក្សាខ្លី ១ នាក់។ បុគ្គលិក៖ គិលានុបដ្ឋាកកម្រិតឧត្តមសិក្សាខ្លី ១ នាក់ និងឱសថការីកម្រិតសាកលវិទ្យាល័យ ១ នាក់។"}
   },
   "tc": {
    "head": [
