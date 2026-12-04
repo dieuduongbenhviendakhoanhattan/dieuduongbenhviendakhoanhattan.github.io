@@ -971,7 +971,7 @@
     pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Truyền thông", "← Health communication") }));
     pageView.appendChild(el("div", { class: "unit-head" }, [
-      el("img", { class: "art-logo", src: "logo-nhattan.png", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
+      el("img", { class: "art-logo", src: "logo-nhattan.png?v=20261204brand1", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
       el("span", { class: "tag", style: "--c:#0b4f9c", text: tr(g.groupLabel) }),
     ]));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(u.name) }));
@@ -1092,25 +1092,52 @@
       var hit = unitByName(t.khoa) || (khoaFromSlug(khoaSlug(t.khoa || "")) === "Phòng Điều dưỡng" ? unitByCode("dieu-duong") : null);
       [].concat(t.video).forEach(function (vd) { add(vd, hit ? hit.u.page : null, t); });
     });
+    (DATA.gdsk.standaloneReels || []).forEach(function (vd) {
+      if (!vd || !vd.src) return;
+      add(vd, vd.unit, null);
+      map[key(vd.src)].isEducation = true;
+    });
     return order.map(function (k) { return map[k]; });
+  }
+  function chooseCopy(vi, en, km) {
+    return state.lang === "km" ? km : L(vi, en);
+  }
+  function returnToReelList() {
+    var h = $("reel-list-title");
+    if (!h) return;
+    h.focus({ preventScroll: true });
+    h.scrollIntoView({ block: "start" });
+  }
+  function reelChooseButton(cls) {
+    var b = el("button", { type: "button", class: cls, text: chooseCopy("Xem Reel khác", "Browse more reels", "មើលវីដេអូខ្លីផ្សេងទៀត") });
+    b.addEventListener("click", returnToReelList);
+    return b;
+  }
+  function chooserNav(reelPage) {
+    var label = chooseCopy("Chọn nội dung khác", "Browse more content", "ជ្រើសរើសមាតិកាផ្សេងទៀត");
+    var article = el("a", { class: "view-choices-link" + (reelPage ? "" : " view-choices-primary"), href: "#gdsk-section", text: chooseCopy("Xem bài khác", "Browse more articles", "មើលអត្ថបទផ្សេងទៀត") });
+    var reels = reelPage ? reelChooseButton("view-choices-link view-choices-primary") : el("a", { class: "view-choices-link", href: "#/reel", text: chooseCopy("Xem Reel khác", "Browse more reels", "មើលវីដេអូខ្លីផ្សេងទៀត") });
+    return el("nav", { class: "view-choices", "aria-label": label }, reelPage ? [reels, article] : [article, reels]);
   }
   function renderReelPage() {
     pageView.textContent = ""; pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#top", text: L("← Về trang chủ", "← Back to home") }));
-    pageView.appendChild(el("h1", { class: "page-title", text: "Reel" }));
+    pageView.appendChild(el("h1", { class: "page-title", id: "reel-list-title", tabindex: "-1", text: "Reel" }));
+    pageView.appendChild(chooserNav(true));
     var R = collectReels();
     pageView.appendChild(el("p", { class: "page-intro", text: L(R.length + " video ngắn giới thiệu khoa, bộ phận và giáo dục sức khỏe. Bấm tên khoa, bộ phận dưới mỗi video để xem trang của khoa, bộ phận đó.", R.length + " short videos. Tap the department name under each video to open its page.") }));
     function card(r) {
       var links = r.units.map(function (c) { var h = unitByCode(c); return el("a", { class: "reel-unit", href: "#/khoa/" + c, text: tr(h.u.name) + " →" }); });
       var fig = reelFigure(r.vd);
-      fig.appendChild(el("div", { class: "reel-links" }, links));
+      fig.appendChild(el("div", { class: "reel-links" }, links.concat([reelChooseButton("reel-unit reel-choose-button")])));
       return fig;
     }
-    var A = R.filter(function (r) { return !r.topics.length; }), B = R.filter(function (r) { return r.topics.length; });
+    var A = R.filter(function (r) { return !r.topics.length && !r.isEducation; }), B = R.filter(function (r) { return r.topics.length || r.isEducation; });
     [[L("Reel giới thiệu khoa, bộ phận", "Department intro reels"), A], [L("Reel giáo dục sức khỏe", "Health education reels"), B]].forEach(function (g) {
       if (!g[1].length) return;
       pageView.appendChild(el("section", { class: "page-section reel-sec" }, [el("h2", { text: g[0] + " (" + g[1].length + ")" }), el("div", { class: "reel-grid" }, g[1].map(card))]));
     });
+    pageView.appendChild(chooserNav(true));
     document.title = "Reel" + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
   function renderRichKhoa(k) {
@@ -1206,7 +1233,7 @@
   function renderArticleV2(tp, art, g) {
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
-      el("img", { class: "art-logo", src: "logo-nhattan.png", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
+      el("img", { class: "art-logo", src: "logo-nhattan.png?v=20261204brand1", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
       art.lead ? el("p", { class: "art-lead", text: art.lead }) : null,
       art.heading ? el("p", { class: "art-action", text: art.heading }) : null,
     ]));
@@ -1269,7 +1296,7 @@
     var g = DATA.gdsk.groups[tp.group];
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
-    pageView.appendChild(el("a", { class: "back-link", href: "#gdsk-section", text: L("← Góc giáo dục sức khỏe", "← Health education corner") }));
+    pageView.appendChild(chooserNav(false));
     pageView.appendChild(el("span", { class: "tag", style: "--c:" + g.color, text: tr(g.label) }));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(tp.title) }));
     var owner = unitByName(tp.khoa);
@@ -1343,6 +1370,7 @@
       el("p", { text: L("Quét mã để mở lại trang này trên điện thoại. Khoa có thể in mã này lên tờ bướm, poster.", "Scan to reopen this page on your phone. Wards can print this code on leaflets and posters.") }),
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
+    pageView.appendChild(chooserNav(false));
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 

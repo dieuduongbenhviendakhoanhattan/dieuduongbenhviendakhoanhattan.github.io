@@ -2120,6 +2120,7 @@ window.PULSE_DATA = {
   }
  ],
  "gdsk": {
+  "standaloneReels": [{"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204reel2", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204reel2", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
   "groups": {
    "an": {
     "label": "An toàn người bệnh",
@@ -4383,7 +4384,8 @@ window.PULSE_DATA = {
      ],
      "unit": "Khoa Liên chuyên khoa · Phòng Điều dưỡng"
     },
-    "icon": "eye"
+    "icon": "eye",
+    "video": {"src": "video/gdsk/reel-sau-mo-mong-thit.mp4?v=20261204reel2", "poster": "video/gdsk/reel-sau-mo-mong-thit.jpg?v=20261204reel2", "caption": "Video: Chăm sóc mắt sau mổ mộng thịt"}
    },
    {
     "group": "me",
@@ -6843,13 +6845,13 @@ window.PULSE_DATA = {
     "icon": "heart",
     "video": [
      {
-      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261123f",
-      "poster": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.jpg?v=20261123f",
+      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261204reel2",
+      "poster": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.jpg?v=20261204reel2",
       "caption": "Video: Sơ cứu ngừng tim ngoài cộng đồng"
      },
      {
-      "src": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4?v=20261123f",
-      "poster": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.jpg?v=20261123f",
+      "src": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4?v=20261204reel2",
+      "poster": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.jpg?v=20261204reel2",
       "caption": "Video: Cấp cứu ngừng tim trong bệnh viện (dành cho nhân viên y tế)"
      }
     ],

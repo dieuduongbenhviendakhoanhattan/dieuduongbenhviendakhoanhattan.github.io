@@ -1175,3 +1175,13 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
   background: linear-gradient(135deg, #1a4775, #195381);
   box-shadow: none;
 }
+
+/* Related content controls: article and Reel pages. */
+.view-choices { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 16px; }
+.view-choices-link { display:inline-flex; align-items:center; justify-content:center; min-height:44px; box-sizing:border-box; padding:8px 15px; border:1px solid #1b5da7; border-radius:10px; background:#fff; color:#164e84; font:inherit; font-weight:750; line-height:1.3; text-align:center; text-decoration:none; cursor:pointer; }
+.view-choices-primary { background:#174d85; color:#fff; }
+.view-choices-link:hover { text-decoration:underline; }
+.view-choices-link:focus-visible, .reel-choose-button:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+#reel-list-title { scroll-margin-top:130px; }
+.reel-choose-button { cursor:pointer; font-family:inherit; }
+@media (max-width:520px) { .view-choices-link { flex:1 1 135px; } }
