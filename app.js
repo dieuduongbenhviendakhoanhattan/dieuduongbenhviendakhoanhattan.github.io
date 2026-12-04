@@ -432,7 +432,7 @@
     var exact = all.filter(function (f) { return /^Nhân (lực|sự)$/.test(f[0]) && f[1]; });
     var details = all.filter(function (f) { return /^Nhân (lực|sự) /.test(f[0]) && f[1]; });
     var staff = chooseCopy("Nhân lực", "Staffing", "បុគ្គលិក");
-    var rows = exact.length ? [[staff, tr(exact[0][1])]] : (fallback && fallback.nhanluc ? [[staff, tr(fallback.nhanluc)]] : []);
+    var rows = exact.length ? [[staff, tr(exact[0][1])]] : (fallback && fallback.nhanluc ? [[staff, (fallback.nhanlucI18n && fallback.nhanlucI18n[state.lang]) || tr(fallback.nhanluc)]] : []);
     details.forEach(function (f) {
       var label = f[0] === "Nhân lực chuyên khoa Mắt" ? chooseCopy(f[0], "Eye specialty staffing", "បុគ្គលិកផ្នែកភ្នែក") : tr(f[0]);
       rows.push([label, tr(f[1])]);

@@ -14795,13 +14795,17 @@ window.PULSE_DATA = {
    "head": [
     "Điều dưỡng trưởng",
     "Phan Tuấn Khanh"
-   ]
+   ],
+   "nhanluc": "1 điều dưỡng (cử nhân), theo danh sách năm 2026",
+   "nhanlucI18n": {"en": "1 nurse (bachelor’s degree), 2026 roster", "km": "គិលានុបដ្ឋាក ១ នាក់ (កម្រិតបរិញ្ញាបត្រ) តាមបញ្ជីឆ្នាំ ២០២៦"}
   },
   "tc": {
    "head": [
     "Tổ trưởng",
     "CNĐD. Nguyễn Thị Diễm Phương"
-   ]
+   ],
+   "nhanluc": "2 điều dưỡng (cao đẳng), theo danh sách năm 2026",
+   "nhanlucI18n": {"en": "2 nurses (college diplomas), 2026 roster", "km": "គិលានុបដ្ឋាក ២ នាក់ (កម្រិតឧត្តមសិក្សាខ្លី) តាមបញ្ជីឆ្នាំ ២០២៦"}
   }
  }
 };
