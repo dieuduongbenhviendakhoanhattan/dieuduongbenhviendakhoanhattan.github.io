@@ -6657,7 +6657,7 @@ window.PULSE_DATA = {
     "group": "man",
     "title": "Nhồi máu cơ tim: nhận biết sớm",
     "points": [
-     "Đau ngực trên 15 phút không đỡ khi nghỉ: đi cấp cứu ngay.",
+     "Nghi nhồi máu cơ tim: gọi 115 ngay.",
      "Không tự lái xe, không chờ xem có tự hết không.",
      "Kiểm soát huyết áp, đường máu, mỡ máu và bỏ thuốc lá để phòng bệnh."
     ],
@@ -6671,17 +6671,17 @@ window.PULSE_DATA = {
      "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người có tăng huyết áp, đái tháo đường, mỡ máu cao, hút thuốc lá và người nhà.",
-     "heading": "Đau ngực trên 15 phút: đi cấp cứu ngay, mỗi phút đều quý",
+     "heading": "Nghi nhồi máu cơ tim: gọi 115 ngay",
      "urgent": {
       "h": "Đi cấp cứu ngay",
       "blocks": [
        {
-        "p": "Đau, thắt, đè nặng giữa ngực trên 15 phút, lan lên cổ, hàm, vai, tay trái; kèm vã mồ hôi, khó thở, buồn nôn, choáng. Ngồi nghỉ, không tự lái xe đi viện. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Nghi nhồi máu cơ tim: gọi 115 ngay. Dấu hiệu có thể là đau, thắt hoặc nặng giữa ngực, lan lên cổ, hàm, vai hoặc tay; có thể kèm vã mồ hôi, khó thở, buồn nôn hoặc choáng. Đau có thể hết rồi tái phát. Ngồi nghỉ, không tự lái xe đi viện."
        }
       ]
      },
      "remember": [
-      "Đau ngực trên 15 phút không đỡ khi nghỉ: đi cấp cứu ngay.",
+      "Nghi nhồi máu cơ tim: gọi 115 ngay.",
       "Không tự lái xe, không chờ xem có tự hết không.",
       "Kiểm soát huyết áp, đường máu, mỡ máu và bỏ thuốc lá để phòng bệnh."
      ],
@@ -6737,12 +6737,12 @@ window.PULSE_DATA = {
      ],
      "quiz": [
       {
-       "q": "Đau ngực 20 phút, nghỉ không đỡ, nên làm gì?",
-       "a": "Đi cấp cứu ngay, không tự lái xe, không chờ tự hết."
+       "q": "Khi nghi nhồi máu cơ tim, nên làm gì?",
+       "a": "Gọi 115 ngay, không tự lái xe và không chờ triệu chứng tự hết."
       },
       {
        "q": "Người đái tháo đường có thể không đau ngực nhiều không?",
-       "a": "Có. Mệt, khó thở, vã mồ hôi cũng có thể là dấu hiệu, cần đi khám ngay."
+       "a": "Có. Mệt bất thường, khó thở, vã mồ hôi cũng có thể là dấu hiệu. Nếu nghi nhồi máu cơ tim, gọi 115 ngay."
       }
      ],
      "refs": [
@@ -6750,6 +6750,16 @@ window.PULSE_DATA = {
        "t": "NHS. Heart attack.",
        "url": "https://www.nhs.uk/conditions/heart-attack/",
        "org": "NHS"
+      },
+      {
+       "t": "American Heart Association. Heart Attack, Stroke and Cardiac Arrest Symptoms.",
+       "url": "https://www.heart.org/en/about-us/heart-attack-and-stroke-symptoms",
+       "org": "AHA"
+      },
+      {
+       "t": "Thông báo đầu số cấp cứu 115 trên địa bàn tỉnh An Giang.",
+       "url": "https://tracuu-tanan.angiang.gov.vn/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-giang",
+       "org": "UBND Xã Tân An"
       }
      ],
      "unit": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc · Phòng Điều dưỡng"
@@ -7008,7 +7018,7 @@ window.PULSE_DATA = {
     "group": "an",
     "title": "Phản vệ: dị ứng nặng, xử trí khẩn",
     "points": [
-     "Nổi mề đay kèm khó thở, choáng: đến viện ngay.",
+     "Nghi phản vệ: gọi 115 ngay, không để người bệnh đứng hoặc đi lại.",
      "Luôn khai báo tiền sử dị ứng với nhân viên y tế trước khi dùng thuốc.",
      "Người đã từng phản vệ: giữ thẻ ghi dị nguyên, tránh tiếp xúc lại."
     ],
@@ -7022,17 +7032,17 @@ window.PULSE_DATA = {
      "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho người có tiền sử dị ứng thuốc, thức ăn, côn trùng đốt và người nhà.",
-     "heading": "Phản vệ diễn tiến rất nhanh: nhận biết sớm, đến viện ngay",
+     "heading": "Nghi phản vệ: gọi 115 ngay",
      "urgent": {
       "h": "Đến viện ngay",
       "blocks": [
        {
-        "p": "Sau khi dùng thuốc, ăn thức ăn lạ hoặc bị ong đốt mà nổi mề đay lan nhanh, sưng môi, mắt, khó thở, khò khè, choáng, tụt huyết áp, đau bụng nôn ói. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Sau khi dùng thuốc, ăn thức ăn hoặc bị ong đốt, nếu khó thở, khò khè, sưng môi hoặc lưỡi, choáng hay ngất, hãy nghĩ đến phản vệ và gọi 115 ngay. Có thể kèm mề đay, đau bụng hoặc nôn; đừng chờ nổi mề đay mới gọi cấp cứu."
        }
       ]
      },
      "remember": [
-      "Nổi mề đay kèm khó thở, choáng: đến viện ngay.",
+      "Nghi phản vệ: gọi 115 ngay, không để người bệnh đứng hoặc đi lại.",
       "Luôn khai báo tiền sử dị ứng với nhân viên y tế trước khi dùng thuốc.",
       "Người đã từng phản vệ: giữ thẻ ghi dị nguyên, tránh tiếp xúc lại."
      ],
@@ -7051,8 +7061,8 @@ window.PULSE_DATA = {
         {
          "items": [
           "Ngừng ngay thuốc hoặc thức ăn nghi gây dị ứng.",
-          "Đặt người bệnh nằm, kê chân cao; khó thở thì ngồi.",
-          "Người đã được kê bút tiêm adrenalin thì tiêm ngay theo hướng dẫn và vẫn phải đến viện.",
+          "Để người bệnh nằm. Nếu khó thở, có thể cho ngồi với hai chân duỗi. Không để người bệnh đứng hoặc đi lại, kể cả khi đã đỡ.",
+          "Nếu có bút tiêm adrenalin đã được kê, dùng ngay theo hướng dẫn. Vẫn cần cấp cứu ngay cả khi đã đỡ.",
           "Sau khi điều trị: ghi rõ tên thuốc, thức ăn gây dị ứng vào thẻ, sổ khám bệnh."
          ],
          "ordered": false
@@ -7101,6 +7111,11 @@ window.PULSE_DATA = {
        "t": "NHS. Anaphylaxis.",
        "url": "https://www.nhs.uk/conditions/anaphylaxis/",
        "org": "NHS"
+      },
+      {
+       "t": "Resuscitation Council UK. First Aid Guidelines 2025.",
+       "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines",
+       "org": "RCUK"
       }
      ],
      "unit": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc · Phòng Điều dưỡng"
@@ -7115,8 +7130,8 @@ window.PULSE_DATA = {
     "group": "an",
     "title": "Ngộ độc thuốc trừ sâu",
     "points": [
-     "Đưa người bệnh ra nơi thoáng, cởi bỏ quần áo dính thuốc.",
-     "Không cố gây nôn khi người bệnh lơ mơ; đến viện ngay, mang theo bao bì thuốc.",
+     "Chỉ đưa người bệnh ra nơi thoáng khi an toàn cho người cứu; cởi bỏ quần áo dính thuốc.",
+     "Không tự gây nôn, kể cả khi người bệnh còn tỉnh. Làm theo hướng dẫn của nhân viên cấp cứu hoặc chống độc.",
      "Cất giữ thuốc trừ sâu ở nơi khóa kín, xa tầm tay trẻ em."
     ],
     "slug": "ngo-doc-thuoc-tru-sau",
@@ -7139,8 +7154,8 @@ window.PULSE_DATA = {
       ]
      },
      "remember": [
-      "Đưa người bệnh ra nơi thoáng, cởi bỏ quần áo dính thuốc.",
-      "Không cố gây nôn khi người bệnh lơ mơ; đến viện ngay, mang theo bao bì thuốc.",
+      "Chỉ đưa người bệnh ra nơi thoáng khi an toàn cho người cứu; cởi bỏ quần áo dính thuốc.",
+      "Không tự gây nôn, kể cả khi người bệnh còn tỉnh. Làm theo hướng dẫn của nhân viên cấp cứu hoặc chống độc.",
       "Cất giữ thuốc trừ sâu ở nơi khóa kín, xa tầm tay trẻ em."
      ],
      "sections": [
@@ -7157,7 +7172,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Người cứu cần đeo găng hoặc túi nilon khi chạm vào người bệnh dính thuốc.",
+          "Người cứu cần tránh tiếp xúc với thuốc, dùng găng và đồ bảo hộ phù hợp. Không vào khu vực còn hơi thuốc nếu không có bảo hộ phù hợp.",
           "Tắm, rửa da bằng xà phòng và nhiều nước; rửa mắt bằng nước sạch nếu thuốc văng vào mắt.",
           "Người bất tỉnh còn thở: đặt nằm nghiêng an toàn.",
           "Phun thuốc: mặc đồ bảo hộ, đeo khẩu trang, găng tay; không ăn uống, hút thuốc khi phun."
@@ -7208,6 +7223,11 @@ window.PULSE_DATA = {
        "t": "NHS. Poisoning.",
        "url": "https://www.nhs.uk/conditions/poisoning/",
        "org": "NHS"
+      },
+      {
+       "t": "US EPA. First Aid in Case of Pesticide Exposure.",
+       "url": "https://www.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure",
+       "org": "US EPA"
       }
      ],
      "unit": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc · Phòng Điều dưỡng"
@@ -7976,7 +7996,7 @@ window.PULSE_DATA = {
     "group": "man",
     "title": "Liệt mặt ngoại biên (liệt dây VII)",
     "points": [
-     "Khám sớm trong 72 giờ đầu để được điều trị phù hợp.",
+     "Nếu bác sĩ xác định liệt Bell, điều trị có hiệu quả hơn khi bắt đầu trong 72 giờ đầu. Không chờ đến mốc này mới đi khám.",
      "Bảo vệ mắt: nhỏ nước mắt nhân tạo, đeo kính, che mắt khi ngủ.",
      "Tập cơ mặt trước gương theo hướng dẫn."
     ],
@@ -7995,12 +8015,12 @@ window.PULSE_DATA = {
       "h": "Đi cấp cứu ngay",
       "blocks": [
        {
-        "p": "Méo miệng kèm yếu tay chân, nói khó, nhìn mờ, chóng mặt, đau đầu dữ dội: có thể là đột quỵ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Méo miệng đột ngột có thể là dấu hiệu đột quỵ: gọi 115 ngay, kể cả khi chưa thấy yếu tay hoặc nói khó. Không chờ triệu chứng tự hết."
        }
       ]
      },
      "remember": [
-      "Khám sớm trong 72 giờ đầu để được điều trị phù hợp.",
+      "Nếu bác sĩ xác định liệt Bell, điều trị có hiệu quả hơn khi bắt đầu trong 72 giờ đầu. Không chờ đến mốc này mới đi khám.",
       "Bảo vệ mắt: nhỏ nước mắt nhân tạo, đeo kính, che mắt khi ngủ.",
       "Tập cơ mặt trước gương theo hướng dẫn."
      ],
@@ -8009,7 +8029,7 @@ window.PULSE_DATA = {
        "h": "Hiểu đúng về liệt mặt ngoại biên (liệt dây VII)",
        "blocks": [
         {
-         "p": "Liệt mặt ngoại biên do dây thần kinh số VII bị viêm, chèn ép; hay gặp sau nhiễm lạnh, nhiễm virus. Một bên mặt yếu: miệng méo, mắt nhắm không kín, uống nước bị trào. Đa số hồi phục trong vài tuần đến vài tháng. [1]"
+         "p": "Liệt mặt ngoại biên liên quan đến dây thần kinh mặt (dây VII) và có nhiều nguyên nhân. Khi chưa xác định được nguyên nhân sau thăm khám, bác sĩ có thể chẩn đoán liệt Bell. Một bên mặt yếu: miệng méo, mắt nhắm không kín, uống nước bị trào. Đa số người bị liệt Bell hồi phục trong vài tuần đến vài tháng. [1]"
         }
        ]
       },
@@ -8045,7 +8065,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Méo miệng kèm yếu tay chân, nói khó (nghi đột quỵ).",
+          "Méo miệng đột ngột, có hoặc không kèm yếu tay chân hoặc nói khó: gọi 115 ngay.",
           "Mắt đỏ, đau, nhìn mờ.",
           "Không cải thiện sau 3 tuần."
          ],
@@ -8618,7 +8638,7 @@ window.PULSE_DATA = {
     "group": "ck",
     "title": "Viêm mũi xoang",
     "points": [
-     "Rửa mũi bằng nước muối sinh lý đúng cách.",
+     "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
      "Không tự dùng thuốc xịt co mạch quá 3 đến 5 ngày.",
      "Tránh khói thuốc, bụi; đeo khẩu trang."
     ],
@@ -8642,7 +8662,7 @@ window.PULSE_DATA = {
       ]
      },
      "remember": [
-      "Rửa mũi bằng nước muối sinh lý đúng cách.",
+      "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
       "Không tự dùng thuốc xịt co mạch quá 3 đến 5 ngày.",
       "Tránh khói thuốc, bụi; đeo khẩu trang."
      ],
@@ -8660,8 +8680,8 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Rửa mũi bằng nước muối sinh lý, cúi đầu, để nước chảy ra bên kia; xì mũi nhẹ từng bên.",
-          "Uống đủ nước, xông hơi nước ấm.",
+          "Rửa mũi bằng nước muối sinh lý vô trùng, cúi đầu để nước chảy ra bên kia; xì mũi nhẹ từng bên. Không dùng nước máy trực tiếp để pha nước rửa mũi.",
+          "Uống đủ nước.",
           "Kê cao đầu khi ngủ.",
           "Người có dị ứng: tránh tác nhân gây dị ứng, dùng thuốc theo đơn."
          ],
@@ -8711,6 +8731,11 @@ window.PULSE_DATA = {
        "t": "NHS. Sinusitis (sinus infection).",
        "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/",
        "org": "NHS"
+      },
+      {
+       "t": "CDC. How to Safely Rinse Sinuses.",
+       "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+       "org": "CDC"
       }
      ],
      "unit": "Khoa Liên chuyên khoa · Phòng Điều dưỡng"
