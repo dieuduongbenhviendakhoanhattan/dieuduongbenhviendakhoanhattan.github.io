@@ -3282,8 +3282,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "WHO. Stroke, Cerebrovascular accident.",
-       "url": "https://emro.who.int/health-topics/stroke-cerebrovascular-accident",
+       "t": "WHO. Stroke (fact sheet).",
+       "url": "https://www.who.int/news-room/fact-sheets/detail/stroke",
        "org": "WHO"
       },
       {
@@ -3926,8 +3926,8 @@ window.PULSE_DATA = {
       },
       "Bộ Y tế. Quyết định số 4128/QĐ-BYT ngày 29/7/2016 ban hành Hướng dẫn quốc gia về các dịch vụ chăm sóc sức khỏe sinh sản.",
       {
-       "t": "UNICEF. Breastfeeding.",
-       "url": "https://unicef.org/nutrition/breastfeeding",
+       "t": "UNICEF. Early childhood nutrition.",
+       "url": "https://www.unicef.org/nutrition/early-childhood-nutrition",
        "org": "UNICEF"
       }
      ],
@@ -6378,9 +6378,9 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "WHO. Antibiotic resistance (fact sheet).",
-       "url": "https://who.int/news-room/fact-sheets/detail/antibiotic-resistance",
-       "org": "WHO"
+       "t": "CDC. Healthy Habits: Antibiotic Do’s and Don’ts.",
+       "url": "https://www.cdc.gov/antibiotic-use/about/index.html",
+       "org": "CDC"
       },
       {
        "t": "WHO. Antimicrobial resistance (fact sheet).",
@@ -9633,8 +9633,8 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NIDDK. Bệnh tuyến giáp: bướu cổ, cường giáp, suy giáp.",
-       "url": "https://niddk.nih.gov/",
+       "t": "NIDDK. Thyroid Tests.",
+       "url": "https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid",
        "org": "NIDDK"
       }
      ],
@@ -9937,13 +9937,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "CDC. Tầm soát sớm ung thư vú.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Screening for Breast Cancer.",
+       "url": "https://www.cdc.gov/breast-cancer/screening/",
        "org": "CDC"
       },
       {
-       "t": "CDC. Tầm soát sớm ung thư vú.",
-       "url": "https://www.cdc.gov/",
+       "t": "CDC. Mammograms.",
+       "url": "https://www.cdc.gov/breast-cancer/about/mammograms.html",
        "org": "CDC"
       }
      ],
@@ -10304,13 +10304,13 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "NHS. Sơ cứu gãy xương, bong gân.",
-       "url": "https://www.nhs.uk/",
+       "t": "NHS. Broken arm or wrist.",
+       "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/",
        "org": "NHS"
       },
       {
-       "t": "NHS. Sơ cứu gãy xương, bong gân.",
-       "url": "https://www.nhs.uk/",
+       "t": "NHS. Sprains and strains.",
+       "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
        "org": "NHS"
       }
      ],
