@@ -11715,9 +11715,9 @@ window.PULSE_DATA = {
    },
    "video": [
     {
-     "src": "video/khoa/tc.mp4?v=20261123j",
+     "src": "video/khoa/tc.mp4?v=20261204voice1",
      "poster": "video/khoa/tc.jpg?v=20261123j",
-     "caption": "Video giới thiệu Tổ Tiêm chủng (khoảng 22 giây, dựng từ ảnh của khoa)"
+     "caption": "Video giới thiệu Tổ Tiêm chủng (có lồng tiếng)"
     },
     {
      "src": "video/gdsk/reel-an-toan-tiem-chung.mp4?v=20261204reel1",
@@ -11846,9 +11846,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/tnt.mp4?v=20261123n",
+    "src": "video/khoa/tnt.mp4?v=20261204voice1",
     "poster": "video/khoa/tnt.jpg?v=20261123n",
-    "caption": "Video giới thiệu Bộ phận Thận nhân tạo (khoảng 1 phút)"
+    "caption": "Video giới thiệu Bộ phận Thận nhân tạo (có lồng tiếng)"
    }
   },
   "yhct": {
@@ -12068,9 +12068,9 @@ window.PULSE_DATA = {
     "Mong quý bà con vui lòng hợp tác, thực hiện nội quy này. Trân trọng cảm ơn."
    ],
    "video": {
-    "src": "video/khoa/cap-cuu.mp4?v=20261123j",
+    "src": "video/khoa/cap-cuu.mp4?v=20261204voice1",
     "poster": "video/khoa/cap-cuu.jpg?v=20261123j",
-    "caption": "Video giới thiệu Khoa Cấp cứu – HSTC – Chống độc (khoảng 28 giây, dựng từ ảnh của khoa)"
+    "caption": "Video giới thiệu Khoa Cấp cứu - HSTC - Chống độc (có lồng tiếng)"
    }
   },
   "noi-tq": {
@@ -12184,9 +12184,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/noi-tq.mp4?v=20261123n",
+    "src": "video/khoa/noi-tq.mp4?v=20261204voice1",
     "poster": "video/khoa/noi-tq.jpg?v=20261123n",
-    "caption": "Video giới thiệu Khoa Nội tổng quát (khoảng 1 phút)"
+    "caption": "Video giới thiệu Khoa Nội Tổng quát (có lồng tiếng)"
    }
   },
   "noi-th": {
@@ -12266,9 +12266,9 @@ window.PULSE_DATA = {
    ],
    "message": "Sức khỏe của người bệnh là sự quan tâm và trách nhiệm của chúng tôi. Rất mong người bệnh và thân nhân phối hợp, tuân thủ hướng dẫn điều trị để phục hồi tốt nhất.",
    "video": {
-    "src": "video/khoa/noi-th.mp4?v=20261123n",
+    "src": "video/khoa/noi-th.mp4?v=20261204voice1",
     "poster": "video/khoa/noi-th.jpg?v=20261123n",
-    "caption": "Video giới thiệu Khoa Nội tiêu hóa (khoảng 1 phút)"
+    "caption": "Video giới thiệu Khoa Nội Tiêu hóa (có lồng tiếng)"
    },
    "photos": [
     [
@@ -12403,9 +12403,9 @@ window.PULSE_DATA = {
    ],
    "video": [
     {
-     "src": "video/khoa/nhi.mp4?v=20261123n",
+     "src": "video/khoa/nhi.mp4?v=20261204voice1",
      "poster": "video/khoa/nhi.jpg?v=20261123n",
-     "caption": "Video giới thiệu Khoa Nhi (khoảng 1 phút)"
+     "caption": "Video giới thiệu Khoa Nhi (có lồng tiếng)"
     },
     {
      "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261204reel1",
@@ -12529,9 +12529,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/phu-san.mp4?v=20261123j",
-    "poster": "video/khoa/phu-san.jpg?v=20261123j",
-    "caption": "Video giới thiệu Khoa Phụ sản (khoảng 36 giây, dựng từ ảnh của khoa)"
+    "src": "video/khoa/phu-san.mp4?v=20261204voice1",
+    "poster": "video/khoa/phu-san.jpg?v=20261204voice1",
+    "caption": "Video giới thiệu Khoa Phụ sản (có lồng tiếng)"
    }
   },
   "cdha": {
@@ -12640,9 +12640,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/cdha.mp4?v=20261123n",
+    "src": "video/khoa/cdha.mp4?v=20261204voice1",
     "poster": "video/khoa/cdha.jpg?v=20261123n",
-    "caption": "Video giới thiệu Khoa Chẩn đoán hình ảnh - Thăm dò chức năng (khoảng 1 phút)"
+    "caption": "Video giới thiệu Khoa Chẩn đoán hình ảnh - Thăm dò chức năng (có lồng tiếng)"
    }
   },
   "kham-benh": {
@@ -12716,9 +12716,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/kham-benh.mp4?v=20261123g",
-    "poster": "video/khoa/kham-benh.jpg?v=20261123g",
-    "caption": "Video giới thiệu Khoa Khám bệnh (36 giây; hình từ video của khoa, đã che mặt người bệnh)"
+    "src": "video/khoa/kham-benh.mp4?v=20261204voice1",
+    "poster": "video/khoa/kham-benh.jpg?v=20261204voice1",
+    "caption": "Video giới thiệu Khoa Khám bệnh (có lồng tiếng)"
    }
   },
   "lien-ck": {
@@ -12801,9 +12801,9 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/lien-ck-mat.mp4",
+    "src": "video/khoa/lien-ck-mat.mp4?v=20261204voice1",
     "poster": "video/khoa/lien-ck-mat.jpg",
-    "caption": "Video giới thiệu buồng khám Mắt (43 giây; hình từ video của khoa, đã che mặt người bệnh)"
+    "caption": "Video giới thiệu buồng khám Mắt (có lồng tiếng)"
    }
   },
   "truyen-nhiem": {
@@ -12871,9 +12871,9 @@ window.PULSE_DATA = {
    "message": "Phòng chống bệnh lây, chung tay trách nhiệm.",
    "video": [
     {
-     "src": "video/khoa/truyen-nhiem.mp4?v=20261125l",
+     "src": "video/khoa/truyen-nhiem.mp4?v=20261204voice1",
      "poster": "video/khoa/truyen-nhiem.jpg?v=20261125l",
-     "caption": "Video giới thiệu Khoa Truyền nhiễm (khoảng 1 phút)"
+     "caption": "Video giới thiệu Khoa Truyền nhiễm (có lồng tiếng)"
     },
     {
      "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
@@ -14178,6 +14178,8 @@ window.PULSE_DATA = {
   ]
  },
  "unitVideo": {
+  "ngoai-tq": {"src": "video/khoa/ngoai-tq.mp4?v=20261204voice1", "poster": "video/khoa/ngoai-tq.jpg?v=20261204voice1", "caption": "Video giới thiệu Khoa Ngoại Tổng quát (có lồng tiếng)"},
+  "ngoai-ct": {"src": "video/khoa/ngoai-ct.mp4?v=20261204voice1", "poster": "video/khoa/ngoai-ct.jpg?v=20261204voice1", "caption": "Video giới thiệu Khoa Ngoại Chấn thương (có lồng tiếng)"},
   "dieu-duong": {
    "src": "video/gdsk/reel-an-toan-nguoi-benh.mp4?v=20261204reel1",
    "poster": "video/gdsk/reel-an-toan-nguoi-benh.jpg?v=20261123f",
@@ -14196,9 +14198,9 @@ window.PULSE_DATA = {
    }
   ],
   "ptgmhs": {
-   "src": "video/khoa/ptgmhs.mp4?v=20261128x",
+   "src": "video/khoa/ptgmhs.mp4?v=20261204voice1",
    "poster": "video/khoa/ptgmhs.jpg?v=20261128x",
-   "caption": "Video giới thiệu Khoa Phẫu thuật - Gây mê hồi sức (35 giây, có lồng tiếng)"
+   "caption": "Video giới thiệu Khoa Phẫu thuật - Gây mê hồi sức (có lồng tiếng)"
   }
  },
  "buongkham": {
