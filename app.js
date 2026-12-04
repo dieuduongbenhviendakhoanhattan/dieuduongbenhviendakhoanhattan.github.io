@@ -765,7 +765,7 @@
   });
 
   // Sub-pages (#/about, #/guides, #/privacy, #/terms)
-  var PAGE_RE = /^#\/(about|guides|privacy|terms|nguoibenh|daotao|hoidap|tuyendung)$/;
+  var PAGE_RE = /^#\/(about|guides|privacy|terms|nguoibenh|daotao|hoidap|tuyendung|cai-tien-chat-luong|nghien-cuu-khoa-hoc)$/;
   var GDSK_RE = /^#\/gdsk\/([a-z0-9-]+)$/;
   var TOPIC_RE = /^#\/topic\/([a-z]+)$/;
   var KHOA_RE = /^#\/khoa\/([a-z0-9-]+)$/;
@@ -1453,7 +1453,16 @@
   }
 
   function renderPage(name) {
+    var focus = {
+      "cai-tien-chat-luong": { from: "guides", title: { vi: "Cải tiến chất lượng", en: "Quality improvement", km: "ការកែលម្អគុណភាព" }, keep: ["Cải tiến chất lượng", "Kết quả"] },
+      "nghien-cuu-khoa-hoc": { from: "daotao", title: { vi: "Nghiên cứu khoa học", en: "Scientific research", km: "ការស្រាវជ្រាវវិទ្យាសាស្ត្រ" }, keep: ["Nghiên cứu khoa học"] }
+    }[name];
     var page = DATA.pages[name];
+    if (focus) {
+      page = { title: focus.title, sections: DATA.pages[focus.from].sections.filter(function (s) {
+        return focus.keep.some(function (label) { return s.h.vi === label || s.h.vi.indexOf(label + " năm ") === 0; });
+      }) };
+    }
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#top", text: t("backHome") }));
@@ -1475,6 +1484,11 @@
       }
       pageView.appendChild(block);
     });
+    if (focus) pageView.appendChild(el("p", { class: "page-updated" }, [el("a", {
+      class: "back-link", href: "#/" + focus.from,
+      text: state.lang === "km" ? (focus.from === "guides" ? "មើលសកម្មភាពគុណភាពទាំងអស់" : "មើលការបណ្តុះបណ្តាល និងការស្រាវជ្រាវទាំងអស់") :
+        (focus.from === "guides" ? L("Xem toàn bộ hoạt động chất lượng", "View all quality activities") : L("Xem trang Đào tạo và nghiên cứu", "View the training and research page"))
+    })]));
     document.title = page.title[state.lang] + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
