@@ -2120,7 +2120,7 @@ window.PULSE_DATA = {
   }
  ],
  "gdsk": {
-  "standaloneReels": [{"src": "video/gdsk/reel-phuong-cham-giao-tiep.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phuong-cham-giao-tiep.jpg?v=20261204dongbo1", "caption": "Video: Phương châm giao tiếp – SBAR và AIDET", "unit": "dieu-duong", "homeCommunication": true}, {"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204dongbo1", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
+  "standaloneReels": [{"src": "video/gdsk/reel-phuong-cham-giao-tiep.mp4?v=20261204voice1", "poster": "video/gdsk/reel-phuong-cham-giao-tiep.jpg?v=20261204dongbo1", "caption": "Video: Phương châm giao tiếp – SBAR và AIDET", "unit": "dieu-duong", "homeCommunication": true}, {"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204dongbo1", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
   "groups": {
    "an": {
     "label": "An toàn người bệnh",

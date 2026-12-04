@@ -500,6 +500,8 @@
           el("p", { text: tr((rich && rich.intro) || hit.u.desc) }),
           unitCareRoles(hit.u),
         ]));
+        var videos = unitReelSection(code, "h3");
+        if (videos) info.appendChild(videos);
       }
     }
     box.textContent = "";
@@ -947,10 +949,16 @@
   function renderKhoaPage(key) {
     var hit = unitByCode(key);
     var k = DATA.khoa && DATA.khoa[key];
-    if (!k) { renderUnitPage(hit); var uv = DATA.unitVideo && DATA.unitVideo[key]; if (uv) pageView.appendChild(el("section", { class: "page-section" }, [el("h2", { text: L("Video truyền thông", "Videos") })].concat([].concat(uv).map(reelFigure)))); unitExtras(hit, key); return; }
+    if (!k) {
+      renderUnitPage(hit);
+      var videos = unitReelSection(key, "h2");
+      if (videos) pageView.appendChild(videos);
+      unitExtras(hit, key);
+      return;
+    }
     currentKhoa = key; renderRichKhoa(k);
     if (key === "kham-benh" && DATA.phongkham) {
-      var vsec = pageView.querySelector(".reel") ? pageView.querySelector(".reel").parentNode : null;
+      var vsec = pageView.querySelector(".unit-reels");
       var ref = vsec ? vsec.nextSibling : null;
       pageView.insertBefore(pkGuide(), ref); pageView.insertBefore(pkList(), ref); if (DATA.buongkham) pageView.insertBefore(bkList(), ref);
     }
@@ -1121,6 +1129,17 @@
     });
     return order.map(function (k) { return map[k]; });
   }
+  // One catalog for the Reel hub and each unit. Shared articles do not
+  // change the owning unit of their videos.
+  function unitReelSection(code, headingTag) {
+    if (!code || gdskUnitExcluded(code)) return null;
+    var reels = collectReels().filter(function (r) { return r.units.indexOf(code) >= 0; });
+    if (!reels.length) return null;
+    return el("section", { class: "page-section reel-sec unit-reels", "data-unit": code }, [
+      el(headingTag, { text: chooseCopy("Reel của đơn vị", "Reels from this unit", "វីដេអូខ្លីរបស់ផ្នែកនេះ") }),
+      el("div", { class: "reel-grid" }, reels.map(function (r) { return reelFigure(r.vd); }))
+    ]);
+  }
   function chooseCopy(vi, en, km) {
     return state.lang === "km" ? km : L(vi, en);
   }
@@ -1176,7 +1195,8 @@
         el("figcaption", { text: tr(k.photos[0][1]) }),
       ]));
     }
-    if (k.video) pageView.appendChild(el("section", { class: "page-section" }, [el("h2", { text: L("Video giới thiệu", "Intro video") })].concat([].concat(k.video).map(reelFigure))));
+    var videos = unitReelSection(k.page || currentKhoa, "h2");
+    if (videos) pageView.appendChild(videos);
     var kh = unitByCode(k.page || currentKhoa); pageView.appendChild(factsSection(stdFacts(k.page || currentKhoa, kh && kh.g ? tr(kh.g.groupLabel) : "", k.facts)));
     k.sections.forEach(function (s) {
       pageView.appendChild(el("section", { class: "page-section" }, [
