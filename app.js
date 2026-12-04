@@ -201,7 +201,10 @@
     var n = latestNews();
     $("hot-title").textContent = n ? n.title[state.lang] : "";
     var link = $("hot-link");
-    if (n && n.url) { link.setAttribute("href", n.url); link.setAttribute("target", "_blank"); link.setAttribute("rel", "noopener noreferrer"); }
+    var url = (n && n.url) || "#news-section";
+    link.setAttribute("href", url);
+    if (/^https:\/\//.test(url)) { link.setAttribute("target", "_blank"); link.setAttribute("rel", "noopener noreferrer"); }
+    else { link.removeAttribute("target"); link.removeAttribute("rel"); }
   }
 
   function money(v) {
@@ -257,6 +260,7 @@
     return rows;
   }
   function plain(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().trim(); }
+  function newsTitleKey(s) { return plain(s).replace(/[^a-z0-9]+/g, " ").trim(); }
   function sheetDate(s) {
     s = String(s || "").trim();
     var m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s);
@@ -277,15 +281,23 @@
       .then(function (txt) {
         var rows = parseCSV(txt).slice(1), catByLabel = {}, addN = [], addT = [];
         Object.keys(DATA.categories).forEach(function (k) { catByLabel[plain(DATA.categories[k].label.vi)] = k; });
-        var seen = {}; DATA.news.forEach(function (n) { seen[plain(n.title.vi)] = 1; });
-        rows.forEach(function (r) {
+        var arch = DATA.newsArchive || {}, seen = Object.create(null), seenNotices = Object.create(null);
+        DATA.news.concat(arch.news || []).forEach(function (n) { seen[newsTitleKey(n.title.vi)] = 1; });
+        (DATA.notices || []).concat(arch.notices || []).forEach(function (n) { seenNotices[newsTitleKey(n.text.vi)] = 1; });
+        rows.sort(function (a, b) { return sheetDate(b[0]).localeCompare(sheetDate(a[0])); }).forEach(function (r) {
           if (plain(r[6]) !== "da duyet") return;
-          var date = sheetDate(r[0]), title = String(r[3] || "").trim();
-          if (!date || !title) return;
-          if (plain(r[1]) === "thong bao") { addT.push({ date: date, text: { vi: title, en: title } }); return; }
-          if (seen[plain(title)]) return;
+          var date = sheetDate(r[0]), title = String(r[3] || "").trim(), key = newsTitleKey(title);
+          if (!date || !key) return;
+          if (plain(r[1]) === "thong bao") {
+            if (seenNotices[key]) return;
+            seenNotices[key] = 1;
+            addT.push({ date: date, text: { vi: title, en: EN[title] || title, km: KM[title] || title } });
+            return;
+          }
+          if (seen[key]) return;
+          seen[key] = 1;
           var sum = String(r[4] || "").trim();
-          addN.push({ category: catByLabel[plain(r[2])] || "HOATDONG", title: { vi: title, en: title }, summary: { vi: sum, en: sum }, url: safeUrl(r[5]), date: date });
+          addN.push({ category: catByLabel[plain(r[2])] || "HOATDONG", title: { vi: title, en: EN[title] || title, km: KM[title] || title }, summary: { vi: sum, en: EN[sum] || sum, km: KM[sum] || sum }, url: safeUrl(r[5]), date: date });
         });
         if (!addN.length && !addT.length) return;
         var byDate = function (a, b) { return (b.date || "").localeCompare(a.date || ""); };

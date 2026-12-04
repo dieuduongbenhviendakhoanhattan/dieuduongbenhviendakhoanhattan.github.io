@@ -53,19 +53,6 @@ window.PULSE_DATA = {
  },
  "news": [
   {
-   "category": "SUCKHOE",
-   "title": {
-    "vi": "Đăng 33 bài truyền thông giáo dục sức khỏe cho 19 khoa, bộ phận",
-    "en": "33 health education articles published for all 19 departments"
-   },
-   "summary": {
-    "vi": "Góc truyền thông có bài đầy đủ cho mọi khoa, bộ phận: từ rửa tay, phòng té ngã, tăng huyết áp đến chăm sóc FAV, bó bột, theo dõi trẻ sau tiêm. Chọn khoa để xem bài.",
-    "en": "The health education corner now has full articles for every department, from hand hygiene and fall prevention to fistula care, cast care and post-vaccination monitoring. Pick a department to browse."
-   },
-   "url": "#gdsk-section",
-   "date": "2026-11-14"
-  },
-  {
    "category": "HOATDONG",
    "title": {
     "en": "Thêm trang Hỏi đáp và Hướng dẫn người bệnh",
@@ -77,70 +64,6 @@ window.PULSE_DATA = {
    },
    "url": "#/hoidap",
    "date": "2026-11-13"
-  },
-  {
-   "category": "HOATDONG",
-   "title": {
-    "en": "Thêm trang Đào tạo và nghiên cứu khoa học",
-    "vi": "Thêm trang Đào tạo và nghiên cứu khoa học"
-   },
-   "summary": {
-    "en": "Tổng hợp các lớp tập huấn, kiểm tra tay nghề năm 2026, đề tài nghiên cứu khoa học đang thực hiện và sáng kiến cải tiến của điều dưỡng.",
-    "vi": "Tổng hợp các lớp tập huấn, kiểm tra tay nghề năm 2026, đề tài nghiên cứu khoa học đang thực hiện và sáng kiến cải tiến của điều dưỡng."
-   },
-   "url": "#/daotao",
-   "date": "2026-11-13"
-  },
-  {
-   "category": "HOATDONG",
-   "title": {
-    "en": "Ra mắt trang giới thiệu Tổ Tiêm chủng",
-    "vi": "Ra mắt trang giới thiệu Tổ Tiêm chủng"
-   },
-   "summary": {
-    "en": "Trang giới thiệu Tổ Tiêm chủng: quy trình tư vấn, khám sàng lọc, tiêm và theo dõi sau tiêm, lời dặn chăm sóc trẻ sau tiêm và hình ảnh khu tiếp đón, phòng tiêm, khu vui chơi cho trẻ.",
-    "vi": "Trang giới thiệu Tổ Tiêm chủng: quy trình tư vấn, khám sàng lọc, tiêm và theo dõi sau tiêm, lời dặn chăm sóc trẻ sau tiêm và hình ảnh khu tiếp đón, phòng tiêm, khu vui chơi cho trẻ."
-   },
-   "url": "#/khoa/tc",
-   "date": "2026-11-12"
-  },
-  {
-   "category": "HOATDONG",
-   "title": {
-    "en": "Ra mắt trang giới thiệu Bộ phận Thận nhân tạo",
-    "vi": "Ra mắt trang giới thiệu Bộ phận Thận nhân tạo"
-   },
-   "summary": {
-    "en": "Bộ phận Thận nhân tạo có trang riêng: lọc máu chu kỳ HD, HDF Online, lọc máu cấp cứu, chăm sóc FAV và catheter, tư vấn dinh dưỡng, kiểm soát dịch cho người bệnh chạy thận, kèm 9 hình ảnh hoạt động.",
-    "vi": "Bộ phận Thận nhân tạo có trang riêng: lọc máu chu kỳ HD, HDF Online, lọc máu cấp cứu, chăm sóc FAV và catheter, tư vấn dinh dưỡng, kiểm soát dịch cho người bệnh chạy thận, kèm 9 hình ảnh hoạt động."
-   },
-   "url": "#/khoa/tnt",
-   "date": "2026-11-12"
-  },
-  {
-   "category": "HOATDONG",
-   "title": {
-    "en": "Ra mắt trang giới thiệu Khoa Y học cổ truyền – Phục hồi chức năng",
-    "vi": "Ra mắt trang giới thiệu Khoa Y học cổ truyền – Phục hồi chức năng"
-   },
-   "summary": {
-    "en": "Khoa YHCT – PHCN là khoa đầu tiên có trang riêng trên web Điều dưỡng: chức năng, kỹ thuật nổi bật như sóng xung kích, laser công suất cao, điện châm, kéo giãn cột sống, hoạt động tư vấn phục hồi chức năng và 11 hình ảnh hoạt động.",
-    "vi": "Khoa YHCT – PHCN là khoa đầu tiên có trang riêng trên web Điều dưỡng: chức năng, kỹ thuật nổi bật như sóng xung kích, laser công suất cao, điện châm, kéo giãn cột sống, hoạt động tư vấn phục hồi chức năng và 11 hình ảnh hoạt động."
-   },
-   "url": "#/khoa/yhct",
-   "date": "2026-11-12"
-  },
-  {
-   "category": "SUCKHOE",
-   "title": {
-    "en": "Góc GDSK bổ sung chủ đề Hen phế quản",
-    "vi": "Góc GDSK bổ sung chủ đề Hen phế quản"
-   },
-   "summary": {
-    "en": "Phòng Điều dưỡng biên soạn bài truyền thông giáo dục sức khỏe về hen phế quản: tránh yếu tố gây cơn hen, phân biệt thuốc cắt cơn và thuốc dự phòng, cách dùng bình xịt đúng và dấu hiệu cơn hen nặng cần đến bệnh viện ngay. Góc GDSK hiện có 13 chủ đề.",
-    "vi": "Phòng Điều dưỡng biên soạn bài truyền thông giáo dục sức khỏe về hen phế quản: tránh yếu tố gây cơn hen, phân biệt thuốc cắt cơn và thuốc dự phòng, cách dùng bình xịt đúng và dấu hiệu cơn hen nặng cần đến bệnh viện ngay. Góc GDSK hiện có 13 chủ đề."
-   },
-   "date": "2026-11-12"
   },
   {
    "category": "CHATLUONG",
@@ -157,18 +80,6 @@ window.PULSE_DATA = {
   {
    "category": "DAOTAO",
    "title": {
-    "en": "Kết quả thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026",
-    "vi": "Kết quả thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026"
-   },
-   "summary": {
-    "en": "64 điều dưỡng, hộ sinh có điểm thi thực hành, điểm trung bình 85,0/100: 24 người xếp loại Giỏi, 25 Khá, 9 Đạt. Điểm lý thuyết đang chờ Hội đồng duyệt đáp án để chấm chính thức.",
-    "vi": "64 điều dưỡng, hộ sinh có điểm thi thực hành, điểm trung bình 85,0/100: 24 người xếp loại Giỏi, 25 Khá, 9 Đạt. Điểm lý thuyết đang chờ Hội đồng duyệt đáp án để chấm chính thức."
-   },
-   "date": "2026-11-07"
-  },
-  {
-   "category": "DAOTAO",
-   "title": {
     "en": "Tập huấn kỹ năng giao tiếp, ứng xử trong môi trường số",
     "vi": "Tập huấn kỹ năng giao tiếp, ứng xử trong môi trường số"
    },
@@ -177,30 +88,6 @@ window.PULSE_DATA = {
     "vi": "Lớp tập huấn theo Kế hoạch số 303/KH-BVNT; Phòng Điều dưỡng tham gia trợ giảng."
    },
    "date": "2026-11-04"
-  },
-  {
-   "category": "DAOTAO",
-   "title": {
-    "en": "Thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026",
-    "vi": "Thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026"
-   },
-   "summary": {
-    "en": "66 điều dưỡng, hộ sinh của 14 khoa, bộ phận dự thi thực hành trên mô hình, có giám khảo chấm theo bảng kiểm.",
-    "vi": "66 điều dưỡng, hộ sinh của 14 khoa, bộ phận dự thi thực hành trên mô hình, có giám khảo chấm theo bảng kiểm."
-   },
-   "date": "2026-10-28"
-  },
-  {
-   "category": "DAOTAO",
-   "title": {
-    "en": "Thi lý thuyết tay nghề điều dưỡng, hộ sinh",
-    "vi": "Thi lý thuyết tay nghề điều dưỡng, hộ sinh"
-   },
-   "summary": {
-    "en": "Bài thi trắc nghiệm 100 câu về quy trình kỹ thuật, chăm sóc người bệnh và kiểm soát nhiễm khuẩn.",
-    "vi": "Bài thi trắc nghiệm 100 câu về quy trình kỹ thuật, chăm sóc người bệnh và kiểm soát nhiễm khuẩn."
-   },
-   "date": "2026-10-22"
   },
   {
    "category": "DAOTAO",
@@ -239,39 +126,6 @@ window.PULSE_DATA = {
    "date": "2026-07-01"
   },
   {
-   "category": "CHATLUONG",
-   "title": {
-    "en": "Kết quả tự đánh giá năm 2025 nhóm tiêu chí điều dưỡng",
-    "vi": "Kết quả tự đánh giá năm 2025 nhóm tiêu chí điều dưỡng"
-   },
-   "summary": {
-    "en": "Tiêu chí C6.1 và C6.3 đạt mức 4; tiêu chí C6.2 duy trì mức 4.",
-    "vi": "Tiêu chí C6.1 và C6.3 đạt mức 4; tiêu chí C6.2 duy trì mức 4."
-   }
-  },
-  {
-   "category": "HOATDONG",
-   "title": {
-    "en": "Bàn giao người bệnh theo mô hình ISBAR",
-    "vi": "Bàn giao người bệnh theo mô hình ISBAR"
-   },
-   "summary": {
-    "en": "Điều dưỡng bàn giao theo 5 bước: Nhận diện, Tình trạng, Bệnh sử, Đánh giá, Đề xuất, giúp thông tin không bị bỏ sót khi đổi ca.",
-    "vi": "Điều dưỡng bàn giao theo 5 bước: Nhận diện, Tình trạng, Bệnh sử, Đánh giá, Đề xuất, giúp thông tin không bị bỏ sót khi đổi ca."
-   }
-  },
-  {
-   "category": "SUCKHOE",
-   "title": {
-    "en": "Vệ sinh tay đúng cách để phòng lây nhiễm",
-    "vi": "Vệ sinh tay đúng cách để phòng lây nhiễm"
-   },
-   "summary": {
-    "en": "Rửa tay với xà phòng và nước sạch hoặc chà tay bằng dung dịch sát khuẩn nhanh theo đủ 6 bước, nhất là trước khi ăn và sau khi đi vệ sinh.",
-    "vi": "Rửa tay với xà phòng và nước sạch hoặc chà tay bằng dung dịch sát khuẩn nhanh theo đủ 6 bước, nhất là trước khi ăn và sau khi đi vệ sinh."
-   }
-  },
-  {
    "category": "SUCKHOE",
    "title": {
     "en": "Khi nằm viện, người bệnh và người nhà nên hỏi điều dưỡng những gì?",
@@ -283,6 +137,172 @@ window.PULSE_DATA = {
    }
   }
  ],
+ "newsArchive": {
+  "news": [
+   {
+    "category": "SUCKHOE",
+    "title": {
+     "vi": "Đăng 33 bài truyền thông giáo dục sức khỏe cho 19 khoa, bộ phận",
+     "en": "33 health education articles published for all 19 departments"
+    },
+    "summary": {
+     "vi": "Góc truyền thông có bài đầy đủ cho mọi khoa, bộ phận: từ rửa tay, phòng té ngã, tăng huyết áp đến chăm sóc FAV, bó bột, theo dõi trẻ sau tiêm. Chọn khoa để xem bài.",
+     "en": "The health education corner now has full articles for every department, from hand hygiene and fall prevention to fistula care, cast care and post-vaccination monitoring. Pick a department to browse."
+    },
+    "url": "#gdsk-section",
+    "date": "2026-11-14"
+   },
+   {
+    "category": "HOATDONG",
+    "title": {
+     "en": "Thêm trang Đào tạo và nghiên cứu khoa học",
+     "vi": "Thêm trang Đào tạo và nghiên cứu khoa học"
+    },
+    "summary": {
+     "en": "Tổng hợp các lớp tập huấn, kiểm tra tay nghề năm 2026, đề tài nghiên cứu khoa học đang thực hiện và sáng kiến cải tiến của điều dưỡng.",
+     "vi": "Tổng hợp các lớp tập huấn, kiểm tra tay nghề năm 2026, đề tài nghiên cứu khoa học đang thực hiện và sáng kiến cải tiến của điều dưỡng."
+    },
+    "url": "#/daotao",
+    "date": "2026-11-13"
+   },
+   {
+    "category": "HOATDONG",
+    "title": {
+     "en": "Ra mắt trang giới thiệu Tổ Tiêm chủng",
+     "vi": "Ra mắt trang giới thiệu Tổ Tiêm chủng"
+    },
+    "summary": {
+     "en": "Trang giới thiệu Tổ Tiêm chủng: quy trình tư vấn, khám sàng lọc, tiêm và theo dõi sau tiêm, lời dặn chăm sóc trẻ sau tiêm và hình ảnh khu tiếp đón, phòng tiêm, khu vui chơi cho trẻ.",
+     "vi": "Trang giới thiệu Tổ Tiêm chủng: quy trình tư vấn, khám sàng lọc, tiêm và theo dõi sau tiêm, lời dặn chăm sóc trẻ sau tiêm và hình ảnh khu tiếp đón, phòng tiêm, khu vui chơi cho trẻ."
+    },
+    "url": "#/khoa/tc",
+    "date": "2026-11-12"
+   },
+   {
+    "category": "HOATDONG",
+    "title": {
+     "en": "Ra mắt trang giới thiệu Bộ phận Thận nhân tạo",
+     "vi": "Ra mắt trang giới thiệu Bộ phận Thận nhân tạo"
+    },
+    "summary": {
+     "en": "Bộ phận Thận nhân tạo có trang riêng: lọc máu chu kỳ HD, HDF Online, lọc máu cấp cứu, chăm sóc FAV và catheter, tư vấn dinh dưỡng, kiểm soát dịch cho người bệnh chạy thận, kèm 9 hình ảnh hoạt động.",
+     "vi": "Bộ phận Thận nhân tạo có trang riêng: lọc máu chu kỳ HD, HDF Online, lọc máu cấp cứu, chăm sóc FAV và catheter, tư vấn dinh dưỡng, kiểm soát dịch cho người bệnh chạy thận, kèm 9 hình ảnh hoạt động."
+    },
+    "url": "#/khoa/tnt",
+    "date": "2026-11-12"
+   },
+   {
+    "category": "HOATDONG",
+    "title": {
+     "en": "Ra mắt trang giới thiệu Khoa Y học cổ truyền – Phục hồi chức năng",
+     "vi": "Ra mắt trang giới thiệu Khoa Y học cổ truyền – Phục hồi chức năng"
+    },
+    "summary": {
+     "en": "Khoa YHCT – PHCN là khoa đầu tiên có trang riêng trên web Điều dưỡng: chức năng, kỹ thuật nổi bật như sóng xung kích, laser công suất cao, điện châm, kéo giãn cột sống, hoạt động tư vấn phục hồi chức năng và 11 hình ảnh hoạt động.",
+     "vi": "Khoa YHCT – PHCN là khoa đầu tiên có trang riêng trên web Điều dưỡng: chức năng, kỹ thuật nổi bật như sóng xung kích, laser công suất cao, điện châm, kéo giãn cột sống, hoạt động tư vấn phục hồi chức năng và 11 hình ảnh hoạt động."
+    },
+    "url": "#/khoa/yhct",
+    "date": "2026-11-12"
+   },
+   {
+    "category": "SUCKHOE",
+    "title": {
+     "en": "Góc GDSK bổ sung chủ đề Hen phế quản",
+     "vi": "Góc GDSK bổ sung chủ đề Hen phế quản"
+    },
+    "summary": {
+     "en": "Phòng Điều dưỡng biên soạn bài truyền thông giáo dục sức khỏe về hen phế quản: tránh yếu tố gây cơn hen, phân biệt thuốc cắt cơn và thuốc dự phòng, cách dùng bình xịt đúng và dấu hiệu cơn hen nặng cần đến bệnh viện ngay. Góc GDSK hiện có 13 chủ đề.",
+     "vi": "Phòng Điều dưỡng biên soạn bài truyền thông giáo dục sức khỏe về hen phế quản: tránh yếu tố gây cơn hen, phân biệt thuốc cắt cơn và thuốc dự phòng, cách dùng bình xịt đúng và dấu hiệu cơn hen nặng cần đến bệnh viện ngay. Góc GDSK hiện có 13 chủ đề."
+    },
+    "date": "2026-11-12"
+   },
+   {
+    "category": "DAOTAO",
+    "title": {
+     "en": "Kết quả thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026",
+     "vi": "Kết quả thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026"
+    },
+    "summary": {
+     "en": "64 điều dưỡng, hộ sinh có điểm thi thực hành, điểm trung bình 85,0/100: 24 người xếp loại Giỏi, 25 Khá, 9 Đạt. Điểm lý thuyết đang chờ Hội đồng duyệt đáp án để chấm chính thức.",
+     "vi": "64 điều dưỡng, hộ sinh có điểm thi thực hành, điểm trung bình 85,0/100: 24 người xếp loại Giỏi, 25 Khá, 9 Đạt. Điểm lý thuyết đang chờ Hội đồng duyệt đáp án để chấm chính thức."
+    },
+    "date": "2026-11-07"
+   },
+   {
+    "category": "DAOTAO",
+    "title": {
+     "en": "Thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026",
+     "vi": "Thi tay nghề thực hành điều dưỡng, hộ sinh năm 2026"
+    },
+    "summary": {
+     "en": "66 điều dưỡng, hộ sinh của 14 khoa, bộ phận dự thi thực hành trên mô hình, có giám khảo chấm theo bảng kiểm.",
+     "vi": "66 điều dưỡng, hộ sinh của 14 khoa, bộ phận dự thi thực hành trên mô hình, có giám khảo chấm theo bảng kiểm."
+    },
+    "date": "2026-10-28"
+   },
+   {
+    "category": "DAOTAO",
+    "title": {
+     "en": "Thi lý thuyết tay nghề điều dưỡng, hộ sinh",
+     "vi": "Thi lý thuyết tay nghề điều dưỡng, hộ sinh"
+    },
+    "summary": {
+     "en": "Bài thi trắc nghiệm 100 câu về quy trình kỹ thuật, chăm sóc người bệnh và kiểm soát nhiễm khuẩn.",
+     "vi": "Bài thi trắc nghiệm 100 câu về quy trình kỹ thuật, chăm sóc người bệnh và kiểm soát nhiễm khuẩn."
+    },
+    "date": "2026-10-22"
+   },
+   {
+    "category": "CHATLUONG",
+    "title": {
+     "en": "Kết quả tự đánh giá năm 2025 nhóm tiêu chí điều dưỡng",
+     "vi": "Kết quả tự đánh giá năm 2025 nhóm tiêu chí điều dưỡng"
+    },
+    "summary": {
+     "en": "Tiêu chí C6.1 và C6.3 đạt mức 4; tiêu chí C6.2 duy trì mức 4.",
+     "vi": "Tiêu chí C6.1 và C6.3 đạt mức 4; tiêu chí C6.2 duy trì mức 4."
+    }
+   },
+   {
+    "category": "HOATDONG",
+    "title": {
+     "en": "Bàn giao người bệnh theo mô hình ISBAR",
+     "vi": "Bàn giao người bệnh theo mô hình ISBAR"
+    },
+    "summary": {
+     "en": "Điều dưỡng bàn giao theo 5 bước: Nhận diện, Tình trạng, Bệnh sử, Đánh giá, Đề xuất, giúp thông tin không bị bỏ sót khi đổi ca.",
+     "vi": "Điều dưỡng bàn giao theo 5 bước: Nhận diện, Tình trạng, Bệnh sử, Đánh giá, Đề xuất, giúp thông tin không bị bỏ sót khi đổi ca."
+    }
+   },
+   {
+    "category": "SUCKHOE",
+    "title": {
+     "en": "Vệ sinh tay đúng cách để phòng lây nhiễm",
+     "vi": "Vệ sinh tay đúng cách để phòng lây nhiễm"
+    },
+    "summary": {
+     "en": "Rửa tay với xà phòng và nước sạch hoặc chà tay bằng dung dịch sát khuẩn nhanh theo đủ 6 bước, nhất là trước khi ăn và sau khi đi vệ sinh.",
+     "vi": "Rửa tay với xà phòng và nước sạch hoặc chà tay bằng dung dịch sát khuẩn nhanh theo đủ 6 bước, nhất là trước khi ăn và sau khi đi vệ sinh."
+    }
+   }
+  ],
+  "notices": [
+   {
+    "date": "2026-11-07",
+    "text": {
+     "en": "Đã hoàn thành thi tay nghề thực hành; điểm lý thuyết sẽ công bố sau khi Hội đồng duyệt đáp án.",
+     "vi": "Đã hoàn thành thi tay nghề thực hành; điểm lý thuyết sẽ công bố sau khi Hội đồng duyệt đáp án."
+    }
+   },
+   {
+    "date": "2026-11-02",
+    "text": {
+     "en": "Tập huấn giao tiếp, ứng xử trong môi trường số ngày 04/11/2026.",
+     "vi": "Tập huấn giao tiếp, ứng xử trong môi trường số ngày 04/11/2026."
+    }
+   }
+  ]
+ },
  "tools": [
   {
    "id": "quytrinh",
@@ -421,20 +441,6 @@ window.PULSE_DATA = {
   }
  ],
  "notices": [
-  {
-   "date": "2026-11-07",
-   "text": {
-    "en": "Đã hoàn thành thi tay nghề thực hành; điểm lý thuyết sẽ công bố sau khi Hội đồng duyệt đáp án.",
-    "vi": "Đã hoàn thành thi tay nghề thực hành; điểm lý thuyết sẽ công bố sau khi Hội đồng duyệt đáp án."
-   }
-  },
-  {
-   "date": "2026-11-02",
-   "text": {
-    "en": "Tập huấn giao tiếp, ứng xử trong môi trường số ngày 04/11/2026.",
-    "vi": "Tập huấn giao tiếp, ứng xử trong môi trường số ngày 04/11/2026."
-   }
-  },
   {
    "date": "2026-11-02",
    "text": {
