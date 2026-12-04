@@ -103,9 +103,10 @@
       <div class="hero-card">
         <img src="logo-nhattan.png?v=20261204brand1" alt="Logo Bệnh viện Đa khoa Nhật Tân" data-en-alt="Nhat Tan General Hospital logo" width="300" height="93">
         <ul class="hero-stats">
-          <li><strong>245</strong><span class="nw" data-en="beds">giường bệnh</span></li>
-          <li><strong id="dept-count">19</strong><span data-en="departments,<br><span class=&quot;nw&quot;>units</span>">khoa,<br><span class="nw">bộ phận</span></span></li>
-          <li><strong>217</strong><span data-en="<span class=&quot;nw&quot;>nurses,</span> <span class=&quot;nw&quot;>midwives,</span> <span class=&quot;nw&quot;>med. techs</span>"><span class="nw">điều dưỡng,</span> <span class="nw">hộ sinh, KTY</span></span></li>
+          <li><strong>245</strong><span data-en="hospital beds" data-km="គ្រែពេទ្យ">giường bệnh</span></li>
+          <li><strong id="dept-count">19</strong><span data-en="departments and units" data-km="ផ្នែក និងអង្គភាព">khoa, bộ phận</span></li>
+          <li><strong>217</strong><span data-en="nurses, midwives and medical technologists" data-km="គិលានុបដ្ឋាក ឆ្មប និងអ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ">điều dưỡng, hộ sinh, kỹ thuật y</span>
+          <span data-en="First 9 months of 2026" data-km="៩ ខែដំបូង ឆ្នាំ ២០២៦">9 tháng đầu năm 2026</span></li>
         </ul>
       </div>
     </div>
@@ -127,10 +128,6 @@
       <a class="quick-item" href="#roles-section" style="--c:#a855f7">
         <span class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
         <span class="quick-text"><span class="quick-name" data-i18n="q2Title">Find a tool</span><span class="quick-sub" data-i18n="q2Sub">Hand-picked AI tools</span></span>
-      </a>
-      <a class="quick-item" href="#price-section" style="--c:#fbbf24">
-        <span class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-        <span class="quick-text"><span class="quick-name" data-i18n="q3Title">Compare prices</span><span class="quick-sub" data-i18n="q3Sub">API price per model</span></span>
       </a>
       <a class="quick-item" href="#/privacy" style="--c:#f472b6">
         <span class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span>
@@ -240,26 +237,6 @@
     <p id="tools-empty" class="empty small" hidden data-i18n="noTools">No tools match your search.</p>
   </section>
 
-  <section id="price-section" class="container block" aria-labelledby="price-heading">
-    <div class="section-head">
-      <span class="kicker" data-en="STAFFING">NHÂN LỰC</span>
-      <h2 id="price-heading" data-i18n="priceHeading">AI model API prices</h2>
-    </div>
-    <p class="block-note" id="price-note"></p>
-    <div class="price-wrap">
-      <table class="price-table">
-        <thead><tr>
-          <th scope="col" data-i18n="priceModel">Model</th>
-          <th scope="col" class="col-maker" data-i18n="priceMaker">Company</th>
-          <th scope="col" class="num" data-i18n="priceIn">Input</th>
-          <th scope="col" class="num" data-i18n="priceOut">Output</th>
-          <th scope="col" data-i18n="priceNoteCol">Notes</th>
-        </tr></thead>
-        <tbody id="price-body"></tbody>
-      </table>
-    </div>
-  </section>
-
   <div class="container content-grid">
     <section id="news-section" class="news" aria-labelledby="news-heading">
       <div class="section-head">
@@ -358,6 +335,6 @@
 <script src="i18n-km.js?v=20261203km1"></script>
 <script src="gdsk-km.js?v=20261203km9"></script>
 <script src="poster-km.js?v=20261204poster12"></script>
-<script src="app.js?v=20261204staff1"></script>
+<script src="app.js?v=20261204staff2"></script>
 </body>
 </html>

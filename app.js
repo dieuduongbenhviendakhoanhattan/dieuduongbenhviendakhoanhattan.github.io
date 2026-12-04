@@ -100,7 +100,7 @@
     document.querySelectorAll("[data-en]").forEach(function (n) {
       if (n.dataset.vi == null) n.dataset.vi = n.innerHTML;
       var en = n.getAttribute("data-en");
-      n.innerHTML = state.lang === "en" ? en : (state.lang === "km" ? (KMS[en] || n.dataset.vi) : n.dataset.vi);
+      n.innerHTML = state.lang === "en" ? en : (state.lang === "km" ? (n.getAttribute("data-km") || KMS[en] || n.dataset.vi) : n.dataset.vi);
     });
     ["aria-label", "alt", "placeholder"].forEach(function (a) {
       document.querySelectorAll("[data-en-" + a + "]").forEach(function (n) {
@@ -212,6 +212,7 @@
 
   function renderPricing() {
     var body = $("price-body");
+    if (!body) return;
     body.textContent = "";
     (DATA.pricing || []).forEach(function (r) {
       var src = r.url ? el("a", { href: r.url, target: "_blank", rel: "noopener noreferrer", class: "price-src", text: t("priceSource") }) : null;
