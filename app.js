@@ -415,7 +415,8 @@
     "ngoai-ct": "Phục hồi chấn thương - Tăng cường hạnh phúc",
     "cdha": "Kỹ thuật tân tiến - chính xác, kịp thời.",
     "yhct": "Trí Tuệ Mồ Hôi - Phục Hồi Sức Khoẻ",
-    "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn"
+    "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn",
+    "dinh-duong": "Dinh dưỡng hợp lý, nâng cao điều trị"
   };
   function gdskUnitSlogan(code) {
     if (!Object.prototype.hasOwnProperty.call(gdskUnitSlogans, code)) return null;
@@ -1085,6 +1086,7 @@
     var v = el("video", { controls: "", playsinline: "", preload: "none", poster: vd.poster || "", src: vd.src });
     v.setAttribute("aria-label", tr(vd.caption));
     var kids = [v, el("figcaption", { text: tr(vd.caption) })];
+    if (vd.homeCommunication) kids.push(el("a", { class: "reel-read-btn", href: "#comm-section", text: chooseCopy("Xem phương châm giao tiếp →", "See communication principles →", "មើលគោលការណ៍ទំនាក់ទំនង →") }));
     var tps = reelTopics(vd, skip);
     if (tps.length) kids.push(el("div", { class: "reel-read" }, tps.map(function (t) { return el("a", { class: "reel-read-btn", href: "#/gdsk/" + t.slug, text: L("Đọc tiếp bài: ", "Read the article: ") + tr(t.title) + " →" }); })));
     return el("figure", { class: "reel" }, kids);
@@ -1167,6 +1169,7 @@
     pageView.appendChild(el("span", { class: "tag", style: "--c:#0b4f9c", text: L("Trang khoa", "Department page") }));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(k.name) }));
     pageView.appendChild(el("p", { class: "page-intro", text: tr(k.intro) }));
+    if ((k.page || currentKhoa) === "dinh-duong") pageView.appendChild(gdskUnitSlogan("dinh-duong"));
     if (k.photos && k.photos[0]) {
       pageView.appendChild(el("figure", { class: "khoa-hero" }, [
         el("img", { src: k.photos[0][0], alt: tr(k.photos[0][1]), loading: "eager" }),

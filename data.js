@@ -2120,7 +2120,7 @@ window.PULSE_DATA = {
   }
  ],
  "gdsk": {
-  "standaloneReels": [{"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204reel2", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204reel2", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
+  "standaloneReels": [{"src": "video/gdsk/reel-phuong-cham-giao-tiep.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phuong-cham-giao-tiep.jpg?v=20261204dongbo1", "caption": "Video: Phương châm giao tiếp – SBAR và AIDET", "unit": "dieu-duong", "homeCommunication": true}, {"src": "video/gdsk/reel-hoc-di-vat-tre-em.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-hoc-di-vat-tre-em.jpg?v=20261204dongbo1", "caption": "Video: Hóc dị vật ở trẻ em", "unit": "nhi"}],
   "groups": {
    "an": {
     "label": "An toàn người bệnh",
@@ -2279,7 +2279,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-rua-tay-dung-cach.jpg",
      "caption": "Poster Rửa tay đúng cách"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-rua-tay-dung-cach.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-rua-tay-dung-cach.jpg?v=20261204dongbo1", "caption": "Video: Rửa tay đúng cách"}
    },
    {
     "group": "an",
@@ -2400,7 +2401,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-phong-te-nga-khi-nam-vien.jpg",
      "caption": "Poster Phòng té ngã khi nằm viện"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-phong-te-nga-khi-nam-vien.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
    },
    {
     "group": "an",
@@ -2532,7 +2534,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-dung-thuoc-an-toan.jpg",
      "caption": "Poster Dùng thuốc an toàn"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-dung-thuoc-an-toan.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-dung-thuoc-an-toan.jpg?v=20261204dongbo1", "caption": "Video: Dùng thuốc an toàn"}
    },
    {
     "group": "an",
@@ -2661,7 +2664,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-phong-loet-ti-de.jpg",
      "caption": "Poster Phòng loét tì đè"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
    },
    {
     "group": "man",
@@ -2797,7 +2801,7 @@ window.PULSE_DATA = {
     },
     "video": {
      "src": "video/gdsk/reel-giam-muoi.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-giam-muoi.jpg?v=20261129a",
+     "poster": "video/gdsk/reel-giam-muoi.jpg?v=20261204dongbo1",
      "caption": "Video: Bữa ăn hôm nay, bớt mặn một chút (20 giây, giảm muối dưới 5 g mỗi ngày; hình minh họa AI; nguồn WHO)"
     }
    },
@@ -3405,7 +3409,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-dinh-duong-cho-nguoi-benh.jpg",
      "caption": "Poster Dinh dưỡng cho người bệnh"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.jpg?v=20261204dongbo1", "caption": "Video: Dinh dưỡng cho người bệnh"}
    },
    {
     "group": "tn",
@@ -4210,8 +4215,8 @@ window.PULSE_DATA = {
      "caption": "Poster Đục thủy tinh thể"
     },
     "video": {
-     "src": "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.jpg?v=20261204reel1",
+     "src": "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.mp4?v=20261204dongbo1",
+     "poster": "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.jpg?v=20261204dongbo1",
      "caption": "Video: Chăm sóc mắt sau mổ đục thủy tinh thể (khoảng 1 phút)"
     }
    },
@@ -4385,7 +4390,8 @@ window.PULSE_DATA = {
      "unit": "Khoa Liên chuyên khoa · Phòng Điều dưỡng"
     },
     "icon": "eye",
-    "video": {"src": "video/gdsk/reel-sau-mo-mong-thit.mp4?v=20261204reel2", "poster": "video/gdsk/reel-sau-mo-mong-thit.jpg?v=20261204reel2", "caption": "Video: Chăm sóc mắt sau mổ mộng thịt"}
+    "video": {"src": "video/gdsk/reel-sau-mo-mong-thit.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-sau-mo-mong-thit.jpg?v=20261204dongbo1", "caption": "Video: Chăm sóc mắt sau mổ mộng thịt"},
+    "poster": {"img": "img/gdsk/poster-mong-thit.jpg", "caption": "Poster chăm sóc sau mổ mộng thịt"}
    },
    {
     "group": "me",
@@ -5014,12 +5020,12 @@ window.PULSE_DATA = {
     "video": [
      {
       "src": "video/gdsk/reel-cum-mua.mp4?v=20261204reel1",
-      "poster": "video/gdsk/reel-cum-mua.jpg?v=20261123f",
+      "poster": "video/gdsk/reel-cum-mua.jpg?v=20261204dongbo1",
       "caption": "Video: Cúm mùa, nhận biết sớm và phòng lây"
      },
      {
       "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261204reel1",
-      "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261123f",
+      "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261204dongbo1",
       "caption": "Video: RSV và cúm ở trẻ khi giao mùa"
      }
     ]
@@ -5261,7 +5267,8 @@ window.PULSE_DATA = {
     "poster": {
      "img": "img/gdsk/poster-cac-buoc-di-kham-benh.jpg",
      "caption": "Poster Các bước đi khám bệnh"
-    }
+    },
+    "video": {"src": "video/gdsk/reel-cac-buoc-di-kham-benh.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-cac-buoc-di-kham-benh.jpg?v=20261204dongbo1", "caption": "Video: Các bước đi khám bệnh"}
    },
    {
     "group": "ck",
@@ -6626,7 +6633,7 @@ window.PULSE_DATA = {
     },
     "video": {
      "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
      "caption": "Video: Theo dõi 30 phút sau tiêm"
     }
    },
@@ -6845,13 +6852,13 @@ window.PULSE_DATA = {
     "icon": "heart",
     "video": [
      {
-      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261204reel2",
-      "poster": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.jpg?v=20261204reel2",
+      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261204dongbo1",
+      "poster": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.jpg?v=20261204dongbo1",
       "caption": "Video: Sơ cứu ngừng tim ngoài cộng đồng"
      },
      {
-      "src": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4?v=20261204reel2",
-      "poster": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.jpg?v=20261204reel2",
+      "src": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4?v=20261204dongbo1",
+      "poster": "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.jpg?v=20261204dongbo1",
       "caption": "Video: Cấp cứu ngừng tim trong bệnh viện (dành cho nhân viên y tế)"
      }
     ],
@@ -9111,12 +9118,12 @@ window.PULSE_DATA = {
     "video": [
      {
       "src": "video/gdsk/reel-an-toan-tiem-chung.mp4?v=20261204reel1",
-      "poster": "video/gdsk/reel-an-toan-tiem-chung.jpg?v=20261123f",
+      "poster": "video/gdsk/reel-an-toan-tiem-chung.jpg?v=20261204dongbo1",
       "caption": "Video: An toàn tiêm chủng và giờ mở cửa"
      },
      {
       "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
-      "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261123f",
+      "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
       "caption": "Video: Theo dõi 30 phút sau tiêm"
      }
     ],
@@ -9228,7 +9235,7 @@ window.PULSE_DATA = {
     "icon": "bug",
     "video": {
      "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
      "caption": "Video: Bệnh não mô cầu, dấu hiệu cần đi cấp cứu"
     },
     "poster": {
@@ -9249,7 +9256,7 @@ window.PULSE_DATA = {
     "icon": "shield",
     "video": {
      "src": "video/gdsk/reel-an-toan-nguoi-benh.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-an-toan-nguoi-benh.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-an-toan-nguoi-benh.jpg?v=20261204dongbo1",
      "caption": "Video: An toàn người bệnh, 5 hành động nhỏ"
     },
     "article": {
@@ -11721,12 +11728,12 @@ window.PULSE_DATA = {
     },
     {
      "src": "video/gdsk/reel-an-toan-tiem-chung.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-an-toan-tiem-chung.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-an-toan-tiem-chung.jpg?v=20261204dongbo1",
      "caption": "Video: An toàn tiêm chủng và giờ mở cửa"
     },
     {
      "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
      "caption": "Video: Theo dõi 30 phút sau tiêm"
     }
    ]
@@ -11846,8 +11853,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/tnt.mp4?v=20261204voice1",
-    "poster": "video/khoa/tnt.jpg?v=20261123n",
+    "src": "video/khoa/tnt.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/tnt.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Bộ phận Thận nhân tạo (có lồng tiếng)"
    }
   },
@@ -11969,8 +11976,8 @@ window.PULSE_DATA = {
     "Mong quý người bệnh và thân nhân thực hiện tốt nội quy, chúc quý người bệnh sớm phục hồi sức khỏe."
    ],
    "video": {
-    "src": "video/khoa/yhct.mp4?v=20261204reel1",
-    "poster": "video/khoa/yhct.jpg?v=20261204reel1",
+    "src": "video/khoa/yhct.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/yhct.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Y học cổ truyền - Phục hồi chức năng (khoảng 1 phút)"
    }
   },
@@ -12068,8 +12075,8 @@ window.PULSE_DATA = {
     "Mong quý bà con vui lòng hợp tác, thực hiện nội quy này. Trân trọng cảm ơn."
    ],
    "video": {
-    "src": "video/khoa/cap-cuu.mp4?v=20261204voice1",
-    "poster": "video/khoa/cap-cuu.jpg?v=20261123j",
+    "src": "video/khoa/cap-cuu.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/cap-cuu.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Cấp cứu - HSTC - Chống độc (có lồng tiếng)"
    }
   },
@@ -12184,8 +12191,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/noi-tq.mp4?v=20261204voice1",
-    "poster": "video/khoa/noi-tq.jpg?v=20261123n",
+    "src": "video/khoa/noi-tq.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/noi-tq.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Nội Tổng quát (có lồng tiếng)"
    }
   },
@@ -12266,8 +12273,8 @@ window.PULSE_DATA = {
    ],
    "message": "Sức khỏe của người bệnh là sự quan tâm và trách nhiệm của chúng tôi. Rất mong người bệnh và thân nhân phối hợp, tuân thủ hướng dẫn điều trị để phục hồi tốt nhất.",
    "video": {
-    "src": "video/khoa/noi-th.mp4?v=20261204voice1",
-    "poster": "video/khoa/noi-th.jpg?v=20261123n",
+    "src": "video/khoa/noi-th.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/noi-th.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Nội Tiêu hóa (có lồng tiếng)"
    },
    "photos": [
@@ -12403,13 +12410,13 @@ window.PULSE_DATA = {
    ],
    "video": [
     {
-     "src": "video/khoa/nhi.mp4?v=20261204voice1",
-     "poster": "video/khoa/nhi.jpg?v=20261123n",
+     "src": "video/khoa/nhi.mp4?v=20261204dongbo1",
+     "poster": "video/khoa/nhi.jpg?v=20261204dongbo1",
      "caption": "Video giới thiệu Khoa Nhi (có lồng tiếng)"
     },
     {
      "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261204dongbo1",
      "caption": "Video: RSV và cúm ở trẻ khi giao mùa"
     }
    ]
@@ -12529,8 +12536,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/phu-san.mp4?v=20261204voice1",
-    "poster": "video/khoa/phu-san.jpg?v=20261204voice1",
+    "src": "video/khoa/phu-san.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/phu-san.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Phụ sản (có lồng tiếng)"
    }
   },
@@ -12640,8 +12647,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/cdha.mp4?v=20261204voice1",
-    "poster": "video/khoa/cdha.jpg?v=20261123n",
+    "src": "video/khoa/cdha.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/cdha.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Chẩn đoán hình ảnh - Thăm dò chức năng (có lồng tiếng)"
    }
   },
@@ -12716,8 +12723,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/kham-benh.mp4?v=20261204reelfix1",
-    "poster": "video/khoa/kham-benh.jpg?v=20261204reelfix1",
+    "src": "video/khoa/kham-benh.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/kham-benh.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Khám bệnh (có lồng tiếng)"
    }
   },
@@ -12801,8 +12808,8 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/lien-ck-mat.mp4?v=20261204voice1",
-    "poster": "video/khoa/lien-ck-mat.jpg",
+    "src": "video/khoa/lien-ck-mat.mp4?v=20261204dongbo1",
+    "poster": "video/khoa/lien-ck-mat.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu buồng khám Mắt (có lồng tiếng)"
    }
   },
@@ -12871,18 +12878,18 @@ window.PULSE_DATA = {
    "message": "Phòng chống bệnh lây, chung tay trách nhiệm.",
    "video": [
     {
-     "src": "video/khoa/truyen-nhiem.mp4?v=20261204voice1",
-     "poster": "video/khoa/truyen-nhiem.jpg?v=20261125l",
+     "src": "video/khoa/truyen-nhiem.mp4?v=20261204dongbo1",
+     "poster": "video/khoa/truyen-nhiem.jpg?v=20261204dongbo1",
      "caption": "Video giới thiệu Khoa Truyền nhiễm (có lồng tiếng)"
     },
     {
      "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
      "caption": "Video: Bệnh não mô cầu"
     },
     {
      "src": "video/gdsk/reel-cum-mua.mp4?v=20261204reel1",
-     "poster": "video/gdsk/reel-cum-mua.jpg?v=20261123f",
+     "poster": "video/gdsk/reel-cum-mua.jpg?v=20261204dongbo1",
      "caption": "Video: Cúm mùa"
     }
    ],
@@ -14178,28 +14185,28 @@ window.PULSE_DATA = {
   ]
  },
  "unitVideo": {
-  "ngoai-tq": {"src": "video/khoa/ngoai-tq.mp4?v=20261204voice1", "poster": "video/khoa/ngoai-tq.jpg?v=20261204voice1", "caption": "Video giới thiệu Khoa Ngoại Tổng quát (có lồng tiếng)"},
-  "ngoai-ct": {"src": "video/khoa/ngoai-ct.mp4?v=20261204voice1", "poster": "video/khoa/ngoai-ct.jpg?v=20261204voice1", "caption": "Video giới thiệu Khoa Ngoại Chấn thương (có lồng tiếng)"},
+  "ngoai-tq": {"src": "video/khoa/ngoai-tq.mp4?v=20261204dongbo1", "poster": "video/khoa/ngoai-tq.jpg?v=20261204dongbo1", "caption": "Video giới thiệu Khoa Ngoại Tổng quát (có lồng tiếng)"},
+  "ngoai-ct": {"src": "video/khoa/ngoai-ct.mp4?v=20261204dongbo1", "poster": "video/khoa/ngoai-ct.jpg?v=20261204dongbo1", "caption": "Video giới thiệu Khoa Ngoại Chấn thương (có lồng tiếng)"},
   "dieu-duong": {
    "src": "video/gdsk/reel-an-toan-nguoi-benh.mp4?v=20261204reel1",
-   "poster": "video/gdsk/reel-an-toan-nguoi-benh.jpg?v=20261123f",
+   "poster": "video/gdsk/reel-an-toan-nguoi-benh.jpg?v=20261204dongbo1",
    "caption": "Video: An toàn người bệnh, 5 hành động nhỏ"
   },
   "truyen-nhiem": [
    {
     "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
-    "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261123f",
+    "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
     "caption": "Video: Bệnh não mô cầu"
    },
    {
     "src": "video/gdsk/reel-cum-mua.mp4?v=20261204reel1",
-    "poster": "video/gdsk/reel-cum-mua.jpg?v=20261123f",
+    "poster": "video/gdsk/reel-cum-mua.jpg?v=20261204dongbo1",
     "caption": "Video: Cúm mùa"
    }
   ],
   "ptgmhs": {
-   "src": "video/khoa/ptgmhs.mp4?v=20261204reelfix1",
-   "poster": "video/khoa/ptgmhs.jpg?v=20261204reelfix1",
+   "src": "video/khoa/ptgmhs.mp4?v=20261204dongbo1",
+   "poster": "video/khoa/ptgmhs.jpg?v=20261204dongbo1",
    "caption": "Video giới thiệu Khoa Phẫu thuật - Gây mê hồi sức (có lồng tiếng)"
   }
  },
