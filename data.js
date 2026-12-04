@@ -2280,7 +2280,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-rua-tay-dung-cach.jpg",
      "caption": "Poster Rửa tay đúng cách"
     },
-    "video": {"src": "video/gdsk/reel-rua-tay-dung-cach.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-rua-tay-dung-cach.jpg?v=20261204dongbo1", "caption": "Video: Rửa tay đúng cách"}
+    "video": {"src": "video/gdsk/reel-rua-tay-dung-cach.mp4?v=20261204giong1", "poster": "video/gdsk/reel-rua-tay-dung-cach.jpg?v=20261204dongbo1", "caption": "Video: Rửa tay đúng cách"}
    },
    {
     "group": "an",
@@ -2402,7 +2402,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-phong-te-nga-khi-nam-vien.jpg",
      "caption": "Poster Phòng té ngã khi nằm viện"
     },
-    "video": {"src": "video/gdsk/reel-phong-te-nga-khi-nam-vien.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
+    "video": {"src": "video/gdsk/reel-phong-te-nga-khi-nam-vien.mp4?v=20261204giong1", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
    },
    {
     "group": "an",
@@ -2535,7 +2535,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-dung-thuoc-an-toan.jpg",
      "caption": "Poster Dùng thuốc an toàn"
     },
-    "video": {"src": "video/gdsk/reel-dung-thuoc-an-toan.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-dung-thuoc-an-toan.jpg?v=20261204dongbo1", "caption": "Video: Dùng thuốc an toàn"}
+    "video": {"src": "video/gdsk/reel-dung-thuoc-an-toan.mp4?v=20261204giong1", "poster": "video/gdsk/reel-dung-thuoc-an-toan.jpg?v=20261204dongbo1", "caption": "Video: Dùng thuốc an toàn"}
    },
    {
     "group": "an",
@@ -2665,7 +2665,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-phong-loet-ti-de.jpg",
      "caption": "Poster Phòng loét tì đè"
     },
-    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
+    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261204giong1", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
    },
    {
     "group": "man",
@@ -3410,7 +3410,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-dinh-duong-cho-nguoi-benh.jpg",
      "caption": "Poster Dinh dưỡng cho người bệnh"
     },
-    "video": {"src": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.jpg?v=20261204dongbo1", "caption": "Video: Dinh dưỡng cho người bệnh"}
+    "video": {"src": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4?v=20261204giong1", "poster": "video/gdsk/reel-dinh-duong-cho-nguoi-benh.jpg?v=20261204dongbo1", "caption": "Video: Dinh dưỡng cho người bệnh"}
    },
    {
     "group": "tn",
@@ -5268,7 +5268,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-cac-buoc-di-kham-benh.jpg",
      "caption": "Poster Các bước đi khám bệnh"
     },
-    "video": {"src": "video/gdsk/reel-cac-buoc-di-kham-benh.mp4?v=20261204dongbo1", "poster": "video/gdsk/reel-cac-buoc-di-kham-benh.jpg?v=20261204dongbo1", "caption": "Video: Các bước đi khám bệnh"}
+    "video": {"src": "video/gdsk/reel-cac-buoc-di-kham-benh.mp4?v=20261204giong1", "poster": "video/gdsk/reel-cac-buoc-di-kham-benh.jpg?v=20261204dongbo1", "caption": "Video: Các bước đi khám bệnh"}
    },
    {
     "group": "ck",
