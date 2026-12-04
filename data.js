@@ -14789,7 +14789,9 @@ window.PULSE_DATA = {
    "head": [
     "Người phụ trách",
     "BS. Lý Hồng Nguyệt"
-   ]
+   ],
+   "nhanluc": "1 bác sĩ",
+   "nhanlucI18n": {"en": "1 physician", "km": "វេជ្ជបណ្ឌិត ១ នាក់"}
   },
   "ksnk": {
    "head": [
