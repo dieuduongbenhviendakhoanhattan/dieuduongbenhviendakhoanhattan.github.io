@@ -1003,7 +1003,7 @@
       out.push([labels ? (state.lang === "km" ? labels[1] : L(chTitle, labels[0])) : chTitle, X.clinicalHead[1]]);
     }
     var loc = X.vitri;
-    if (loc && typeof loc === "object") loc = loc[state.lang] || loc.vi;
+    if (loc && typeof loc === "object") loc = loc["label-" + state.lang] || loc["label-vi"];
     out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), loc || PEND()]);
     if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), X.giuong || PEND()]);
     unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
