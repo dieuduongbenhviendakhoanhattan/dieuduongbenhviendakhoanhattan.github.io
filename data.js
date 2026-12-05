@@ -2339,7 +2339,7 @@ window.PULSE_DATA = {
     "group": "an",
     "title": "Phòng té ngã khi nằm viện",
     "points": [
-     "Bấm chuông gọi điều dưỡng khi cần ra khỏi giường mà chưa đi vững.",
+     "Nếu chưa đi vững, không tự rời giường. Nhờ người nhà gọi điều dưỡng giúp.",
      "Ngồi ở mép giường 1 đến 2 phút trước khi đứng; mang dép chống trượt.",
      "Bị ngã: không vội đỡ dậy, báo ngay nhân viên y tế."
     ],
@@ -2361,7 +2361,7 @@ window.PULSE_DATA = {
       ]
      },
      "remember": [
-      "Bấm chuông gọi điều dưỡng khi cần ra khỏi giường mà chưa đi vững.",
+      "Nếu chưa đi vững, không tự rời giường. Nhờ người nhà gọi điều dưỡng giúp.",
       "Ngồi ở mép giường 1 đến 2 phút trước khi đứng; mang dép chống trượt.",
       "Bị ngã: không vội đỡ dậy, báo ngay nhân viên y tế."
      ],
@@ -2396,7 +2396,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Bấm chuông gọi khi cần đi vệ sinh hoặc ra khỏi giường mà chưa tự đi vững; để chuông và vật dụng cần thiết trong tầm tay.",
+          "Buồng bệnh từ 2 giường trở lên có một điện thoại nội bộ dùng chung, không đặt ở đầu giường. Khi chưa đi vững, không tự rời giường để lấy điện thoại hoặc đi vệ sinh. Nhờ người nhà hoặc người ở gần gọi điều dưỡng theo số khoa hướng dẫn và chờ người hỗ trợ. Để các vật dụng cần thiết trong tầm tay.",
           "Thay đổi tư thế từ từ: nằm, rồi ngồi dậy ở mép giường 1 đến 2 phút, thấy không chóng mặt mới đứng lên.",
           "Mang dép vừa chân, đế chống trượt; mặc quần áo vừa, không quá dài.",
           "Kéo thanh chắn giường khi nằm nếu được hướng dẫn; giữ giường ở vị trí thấp và khóa bánh xe.",
@@ -2451,11 +2451,7 @@ window.PULSE_DATA = {
      "unit": "Phòng Điều dưỡng"
     },
     "icon": "walk",
-    "poster": {
-     "img": "img/gdsk/poster-phong-te-nga-khi-nam-vien.jpg",
-     "caption": "Poster Phòng té ngã khi nằm viện"
-    },
-    "video": {"src": "video/gdsk/reel-phong-te-nga-khi-nam-vien.mp4?v=20261204giong1", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
+    "video": {"src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
    },
    {
     "group": "an",
@@ -9361,7 +9357,7 @@ window.PULSE_DATA = {
     "points": [
      "Khi được hỏi, nói rõ họ tên và năm sinh; đeo vòng nhận dạng suốt thời gian nằm viện.",
      "Báo ngay cho điều dưỡng khi thấy thuốc lạ, khác thường lệ hoặc thấy người bệnh có dấu hiệu bất thường.",
-     "Bấm chuông gọi khi cần ra khỏi giường mà chưa đi vững."
+     "Nếu chưa đi vững, không tự rời giường. Nhờ người nhà gọi điều dưỡng giúp."
     ],
     "slug": "an-toan-nguoi-benh",
     "khoa": "Phòng Điều dưỡng",
@@ -9383,14 +9379,14 @@ window.PULSE_DATA = {
       "h": "Khi thấy điều bất thường",
       "blocks": [
        {
-        "p": "Báo ngay điều dưỡng, bác sĩ đang chăm sóc hoặc bấm chuông gọi khi người bệnh khó thở, lơ mơ, đau tăng, chảy máu, nổi mẩn ngứa sau dùng thuốc, hoặc khi thấy thuốc, dịch truyền không đúng như đã được dặn. Khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Báo ngay điều dưỡng hoặc bác sĩ đang chăm sóc khi người bệnh khó thở, lơ mơ, đau tăng, chảy máu, nổi mẩn ngứa sau dùng thuốc, hoặc khi thấy thuốc, dịch truyền không đúng như đã được dặn. Khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
      "remember": [
       "Khi được hỏi, nói rõ họ tên và năm sinh; đeo vòng nhận dạng suốt thời gian nằm viện.",
       "Báo ngay cho điều dưỡng khi thấy thuốc lạ, khác thường lệ hoặc thấy người bệnh có dấu hiệu bất thường.",
-      "Bấm chuông gọi khi cần ra khỏi giường mà chưa đi vững."
+      "Nếu chưa đi vững, không tự rời giường. Nhờ người nhà gọi điều dưỡng giúp."
      ],
      "sections": [
       {
@@ -9432,7 +9428,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Bấm chuông gọi khi cần đi vệ sinh hoặc ra khỏi giường mà chưa tự đi vững.",
+          "Khi chưa đi vững, không tự rời giường. Buồng bệnh từ 2 giường trở lên có một điện thoại nội bộ dùng chung, không đặt ở đầu giường. Nếu cần, nhờ người nhà hoặc người ở gần gọi điều dưỡng theo số khoa hướng dẫn.",
           "Ngồi ở mép giường 1 đến 2 phút trước khi đứng; mang dép chống trượt.",
           "Không để người bệnh có nguy cơ cao ở một mình; khi phải đi vắng, báo cho điều dưỡng."
          ],
