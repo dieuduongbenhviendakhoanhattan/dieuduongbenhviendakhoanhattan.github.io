@@ -55,6 +55,53 @@ window.PULSE_DATA = {
   {
    "category": "HOATDONG",
    "title": {
+    "vi": "Hội đồng người bệnh: họp hằng tháng tại bệnh viện, hằng tuần tại khoa",
+    "en": "Patient Council: monthly hospital meetings and weekly department meetings"
+   },
+   "summary": {
+    "vi": "Hội đồng người bệnh cấp bệnh viện họp 1 lần mỗi tháng; cấp khoa họp 1 lần mỗi tuần. Đây là dịp để người bệnh và người nhà góp ý về việc chăm sóc và phục vụ.",
+    "en": "The Patient Council meets once a month at hospital level and once a week at department level. Patients and families can share feedback on care and services."
+   },
+   "url": "#/hoidap"
+  },
+  {
+   "category": "CHATLUONG",
+   "title": {
+    "vi": "Phòng ngừa té ngã: trọng tâm cải tiến chăm sóc năm 2026",
+    "en": "Fall prevention: a priority for improving care in 2026"
+   },
+   "summary": {
+    "vi": "Phòng ngừa té ngã là một đề án cải tiến chất lượng trong kế hoạch điều dưỡng năm 2026. Người bệnh và người nhà có thể xem hướng dẫn phòng té ngã khi nằm viện trong Góc truyền thông.",
+    "en": "Fall prevention is a quality improvement project in the 2026 nursing plan. Patients and families can find guidance on preventing falls during a hospital stay in the Health Education section."
+   },
+   "url": "#/gdsk/phong-te-nga-khi-nam-vien"
+  },
+  {
+   "category": "SUCKHOE",
+   "title": {
+    "vi": "Kế hoạch cập nhật tài liệu giáo dục sức khỏe năm 2026",
+    "en": "Plan to update patient education materials in 2026"
+   },
+   "summary": {
+    "vi": "Kế hoạch điều dưỡng năm 2026 đưa việc cập nhật tài liệu giáo dục sức khỏe vào nhóm nhiệm vụ trọng tâm. Người bệnh và người nhà có thể chọn khoa hoặc chủ đề trong Góc truyền thông để tìm nội dung phù hợp.",
+    "en": "Updating health education materials is a priority in the 2026 nursing plan. Patients and families can browse by department or topic in the Health Education section."
+   },
+   "url": "#gdsk-section"
+  },
+  {
+   "category": "DAOTAO",
+   "title": {
+    "vi": "Sinh hoạt khoa học điều dưỡng: bốn chủ đề trong kế hoạch 2026",
+    "en": "Nursing education: four topics in the 2026 plan"
+   },
+   "summary": {
+    "vi": "Kế hoạch sinh hoạt khoa học theo quý gồm: an toàn dùng thuốc; chăm sóc loét bàn chân do đái tháo đường và loét tì đè; chăm sóc vết thương nhiễm khuẩn; nhận định và xử trí sơ cấp cứu. Đây là các chủ đề trong kế hoạch, không phải lịch tập huấn đã xác nhận.",
+    "en": "The plan lists four quarterly topics: medication safety; care for diabetic foot ulcers and pressure injuries; care for infected wounds; and assessment and first aid in emergencies. These are planned topics, not confirmed training dates."
+   }
+  },
+  {
+   "category": "HOATDONG",
+   "title": {
     "en": "Thêm trang Hỏi đáp và Hướng dẫn người bệnh",
     "vi": "Thêm trang Hỏi đáp và Hướng dẫn người bệnh"
    },

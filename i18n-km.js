@@ -505,3 +505,17 @@ Object.assign(window.PULSE_KM, {
   "Tập huấn giao tiếp, ứng xử trong môi trường số ngày 04/11/2026.": "បណ្តុះបណ្តាលអំពីទំនាក់ទំនង និងឥរិយាបថក្នុងបរិស្ថានឌីជីថល ថ្ងៃទី ០៤ ខែវិច្ឆិកា ឆ្នាំ ២០២៦។",
   "Góp ý về công tác chăm sóc: gửi hộp thư góp ý tại khoa, Hội đồng người bệnh hoặc liên hệ Phòng Điều dưỡng.": "មតិយោបល់អំពីការថែទាំ៖ ដាក់ក្នុងប្រអប់មតិយោបល់នៅផ្នែក ផ្ញើទៅក្រុមប្រឹក្សាអ្នកជំងឺ ឬទាក់ទងការិយាល័យគិលានុបដ្ឋាក។"
 });
+
+Object.assign(window.PULSE_KM, {
+  "Hội đồng người bệnh: họp hằng tháng tại bệnh viện, hằng tuần tại khoa": "ក្រុមប្រឹក្សាអ្នកជំងឺ៖ ប្រជុំរៀងរាល់ខែនៅថ្នាក់មន្ទីរពេទ្យ និងរៀងរាល់សប្តាហ៍នៅតាមផ្នែក",
+  "Hội đồng người bệnh cấp bệnh viện họp 1 lần mỗi tháng; cấp khoa họp 1 lần mỗi tuần. Đây là dịp để người bệnh và người nhà góp ý về việc chăm sóc và phục vụ.": "ក្រុមប្រឹក្សាអ្នកជំងឺប្រជុំម្តងក្នុងមួយខែនៅថ្នាក់មន្ទីរពេទ្យ និងម្តងក្នុងមួយសប្តាហ៍នៅតាមផ្នែក។ អ្នកជំងឺ និងក្រុមគ្រួសារអាចផ្តល់មតិអំពីការថែទាំ និងសេវាកម្ម។"
+});
+
+Object.assign(window.PULSE_KM,{
+  "Phòng ngừa té ngã: trọng tâm cải tiến chăm sóc năm 2026": "ការបង្ការការដួល៖ អាទិភាពនៃការកែលម្អការថែទាំឆ្នាំ 2026",
+  "Phòng ngừa té ngã là một đề án cải tiến chất lượng trong kế hoạch điều dưỡng năm 2026. Người bệnh và người nhà có thể xem hướng dẫn phòng té ngã khi nằm viện trong Góc truyền thông.": "ការបង្ការការដួលជាគម្រោងកែលម្អគុណភាពមួយក្នុងផែនការគិលានុបដ្ឋាកឆ្នាំ 2026។ អ្នកជំងឺ និងក្រុមគ្រួសារអាចមើលការណែនាំអំពីការបង្ការការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ ក្នុងផ្នែកអប់រំសុខភាព។",
+  "Kế hoạch cập nhật tài liệu giáo dục sức khỏe năm 2026": "ផែនការធ្វើបច្ចុប្បន្នភាពឯកសារអប់រំសុខភាពឆ្នាំ 2026",
+  "Kế hoạch điều dưỡng năm 2026 đưa việc cập nhật tài liệu giáo dục sức khỏe vào nhóm nhiệm vụ trọng tâm. Người bệnh và người nhà có thể chọn khoa hoặc chủ đề trong Góc truyền thông để tìm nội dung phù hợp.": "ការធ្វើបច្ចុប្បន្នភាពឯកសារអប់រំសុខភាពជាការងារអាទិភាពក្នុងផែនការគិលានុបដ្ឋាកឆ្នាំ 2026។ អ្នកជំងឺ និងក្រុមគ្រួសារអាចស្វែងរកតាមផ្នែក ឬប្រធានបទក្នុងផ្នែកអប់រំសុខភាព។",
+  "Sinh hoạt khoa học điều dưỡng: bốn chủ đề trong kế hoạch 2026": "ការសិក្សាវិទ្យាសាស្ត្រគិលានុបដ្ឋាក៖ ប្រធានបទចំនួនបួនក្នុងផែនការឆ្នាំ 2026",
+  "Kế hoạch sinh hoạt khoa học theo quý gồm: an toàn dùng thuốc; chăm sóc loét bàn chân do đái tháo đường và loét tì đè; chăm sóc vết thương nhiễm khuẩn; nhận định và xử trí sơ cấp cứu. Đây là các chủ đề trong kế hoạch, không phải lịch tập huấn đã xác nhận.": "ផែនការតាមត្រីមាសមានប្រធានបទចំនួនបួន៖ សុវត្ថិភាពនៃការប្រើថ្នាំ ការថែទាំដំបៅជើងដោយសារជំងឺទឹកនោមផ្អែម និងដំបៅដោយសម្ពាធ ការថែទាំរបួសឆ្លងមេរោគ និងការវាយតម្លៃនិងសង្គ្រោះបឋម។ ទាំងនេះជាប្រធានបទក្នុងផែនការ មិនមែនជាកាលបរិច្ឆេទបណ្តុះបណ្តាលដែលបានបញ្ជាក់ទេ។"
+});
