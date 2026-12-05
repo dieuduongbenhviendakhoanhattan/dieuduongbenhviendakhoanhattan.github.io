@@ -1302,7 +1302,7 @@
     if (art.approvedClinical) return chooseCopy(" · Đã duyệt chuyên môn", " · Clinically reviewed", " · បានពិនិត្យ និងអនុម័តដោយអ្នកជំនាញ");
     return "";
   }
-  function renderArticleV2(tp, art, g) {
+  function renderArticleV2(tp, art, g, knowledge) {
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
       el("img", { class: "art-logo", src: "logo-nhattan.png?v=20261204brand1", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
@@ -1316,6 +1316,7 @@
       u.appendChild(el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: L("Gọi bệnh viện 24/24", "Call the hospital 24/7") }), el("strong", { text: "0296 3562 357" })]));
       pageView.appendChild(u);
     }
+    if (knowledge) pageView.append(knowledge.pre, knowledge.content);
     if (art.remember && art.remember.length) {
       var r = el("section", { class: "art-remember" }, [el("h2", { text: art.rememberTitle || L("3 điều cần nhớ hôm nay", "3 things to remember today") }),
         el("ul", {}, art.remember.map(function (k) { var li = el("li"); li.innerHTML = gIcon("star", 18); li.appendChild(document.createTextNode(k)); return li; }))]);
@@ -1331,7 +1332,8 @@
       el("h2", { text: L("Poster tóm tắt", "Summary poster") }),
       articlePoster(tp.poster)
     ].concat((tp.posterExtra || []).map(articlePoster))));
-    if (art.quiz && art.quiz.length) {
+    if (knowledge) pageView.appendChild(knowledge.post);
+    if (!knowledge && art.quiz && art.quiz.length) {
       var q = el("section", { class: "page-section art-quiz" }, [el("h2", { text: L("Tự kiểm tra: bạn đã nhớ chưa?", "Self-check: do you remember?") }),
         el("p", { class: "art-quiz-hint", text: L("Bấm vào từng câu hỏi để xem đáp án.", "Tap each question to see the answer.") })]);
       art.quiz.forEach(function (it) { q.appendChild(el("details", {}, [el("summary", { text: it.q }), telify(el("p"), it.a)])); });
@@ -1390,9 +1392,11 @@
     if (state.lang === "km" && art && !kmArt) {
       pageView.appendChild(el("p", { class: "art-pending", lang: "km", text: KM["Bản tiếng Khmer đầy đủ của bài này chưa có. Nội dung bên dưới bằng tiếng Việt. Nếu cần hỗ trợ, xin hỏi điều dưỡng hoặc gọi 0296 3562 357."] }));
     }
+    var knowledge = state.lang === "vi" && typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug) : null;
     if (art && art.layout === "v2") {
-      renderArticleV2(tp, art, g);
+      renderArticleV2(tp, art, g, knowledge);
     } else if (art) {
+      if (knowledge) pageView.append(knowledge.pre, knowledge.content);
       var hero = el("div", { class: "art-hero", style: "--c:" + g.color }, [el("div", { class: "art-hero-ico" }), el("p", { class: "art-heading", text: art.heading || tr(tp.title) })]);
       hero.firstChild.innerHTML = gIcon(tp.icon, 56);
       pageView.appendChild(hero);
@@ -1413,12 +1417,14 @@
       if (art.key) pageView.appendChild(el("div", { class: "art-key" }, [el("strong", { text: L("Thông điệp cần nhớ", "Key message") }),
         el("ul", { class: "art-key-list" }, art.key.split(" · ").map(function (k) { var li = el("li"); li.innerHTML = gIcon("star", 18); li.appendChild(document.createTextNode(k.replace(/\.$/, ""))); return li; }))]));
     } else {
+      if (knowledge) pageView.append(knowledge.pre, knowledge.content);
       pageView.appendChild(el("section", { class: "page-section" }, [
         el("h2", { text: L("Điều cần biết", "Key points") }),
         el("ul", {}, tp.points.map(function (s) { return el("li", { text: tr(s) }); })),
       ]));
       pageView.appendChild(el("p", { class: "art-pending", text: L("Bài truyền thông đầy đủ của chủ đề này đang được biên soạn theo cấu trúc chung và sẽ đăng sau khi bác sĩ duyệt.", "The full article for this topic is being prepared and will be published after medical review.") }));
     }
+    if (knowledge && (!art || art.layout !== "v2")) pageView.appendChild(knowledge.post);
     if (tp.files && tp.files.length) {
       pageView.appendChild(el("section", { class: "page-section" }, [
         el("h2", { text: L("Tài liệu tải về", "Downloads") }),
@@ -1656,3 +1662,4 @@
   renderAll();
   loadSheetNews();
 })();
+
