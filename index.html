@@ -12,6 +12,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css?v=20261205photocorner2">
+<style>
+#roles-list .seg-tabs { display:flex; flex-wrap:wrap; gap:.5rem; }
+#roles-list .role-story { margin-top:.75rem; border-inline-start:4px solid #1762a6; }
+.role-story-head { display:flex; align-items:center; gap:.65rem; margin-bottom:.55rem; }
+.role-story-head h3 { margin:0; }
+.role-story-icon { flex:none; display:grid; place-items:center; border-radius:50%; background:#e9f4ff; width:2.4rem; height:2.4rem; font-size:1.25rem; }
+.role-story > a { display:inline-block; margin-top:.6rem; }
+</style>
 </head>
 <body>
 
@@ -224,9 +232,9 @@
   </section>
   <section id="roles-section" class="container block" aria-labelledby="roles-heading">
     <div class="section-head">
-      <span class="kicker" data-en="ACTIVITIES">HOẠT ĐỘNG</span>
-      <h2 id="roles-heading" data-en="What our nurses, midwives and medical technologists do">Hoạt động của điều dưỡng, hộ sinh, kỹ thuật y</h2>
+      <h2 id="roles-heading" data-en="Who helps you at the hospital?" data-km="តើនរណាជួយអ្នកនៅមន្ទីរពេទ្យ?">Ai hỗ trợ bạn ở bệnh viện?</h2>
     </div>
+    <p data-en="Choose a group to see how they help care for you." data-km="ជ្រើសរើសក្រុមដើម្បីដឹងពីរបៀបដែលពួកគេជួយថែទាំអ្នក។">Chọn từng nhóm để xem họ hỗ trợ bạn như thế nào.</p>
     <div id="roles-list" class="roles-one"></div>
   </section>
 
@@ -337,6 +345,6 @@
 <script src="gdsk-km.js?v=20261205km22a"></script>
 <script src="poster-km.js?v=20261204poster12"></script>
 <script src="gdsk-en-urgent.js?v=20261205a"></script>
-<script src="app.js?v=20261205vitri2"></script>
+<script src="app.js?v=20261205roles1"></script>
 </body>
 </html>

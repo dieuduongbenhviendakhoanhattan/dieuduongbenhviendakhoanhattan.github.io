@@ -566,39 +566,39 @@
     if (more) { more.hidden = list.length <= base || !!state.query || !!gdskQ; more.textContent = gdskAll ? L("Thu gọn", "Show less") : L("Xem thêm " + (list.length - base) + " chủ đề", "Show " + (list.length - base) + " more topics"); }
   }
 
-  var roleKey = null;
-  function renderRoles() {
+  var roleKey = "dd";
+  var roleCards = [["dd", "🩺", ["Điều dưỡng", "Nursing", "គិលានុបដ្ឋាក"], ["Ai giúp tôi trong thời gian nằm viện?", "Who helps me during my hospital stay?", "តើនរណាជួយខ្ញុំពេលសម្រាកនៅមន្ទីរពេទ្យ?"], [["Đánh giá nhu cầu, lập kế hoạch chăm sóc và theo dõi diễn biến của người bệnh.", "Assess care needs, plan nursing care and monitor the patient's condition.", "វាយតម្លៃតម្រូវការថែទាំ រៀបចំផែនការថែទាំ និងតាមដានស្ថានភាពអ្នកជំងឺ។"], ["Thực hiện y lệnh trong phạm vi chuyên môn và báo bác sĩ khi có dấu hiệu bất thường.", "Carry out medical orders within their scope of practice and report changes to the doctor.", "អនុវត្តវេជ្ជបញ្ជាក្នុងដែនសមត្ថកិច្ច និងជូនដំណឹងដល់វេជ្ជបណ្ឌិតពេលមានសញ្ញាមិនប្រក្រតី។"], ["Hướng dẫn người bệnh và gia đình cách tự chăm sóc trước khi ra viện.", "Show patients and families how to manage care at home before discharge.", "ណែនាំអ្នកជំងឺ និងក្រុមគ្រួសារអំពីការថែទាំនៅផ្ទះមុនចេញពីមន្ទីរពេទ្យ។"]]], ["hs", "👶", ["Hộ sinh", "Midwifery", "ឆ្មប"], ["Ai đồng hành với mẹ và bé khi sinh?", "Who supports mother and baby around birth?", "តើនរណាជួយម្តាយ និងទារកពេលសម្រាល?"], [["Theo dõi thai phụ khi chuyển dạ, nhận biết dấu hiệu bất thường và phối hợp với bác sĩ.", "Monitor women in labor, recognize warning signs and work with doctors.", "តាមដានស្ត្រីពេលឈឺពោះសម្រាល សម្គាល់សញ្ញាមិនប្រក្រតី និងសហការជាមួយវេជ្ជបណ្ឌិត។"], ["Chăm sóc mẹ và trẻ sơ sinh trong và sau sinh, theo phạm vi chuyên môn.", "Care for mothers and newborns during and after birth, within their scope of practice.", "ថែទាំម្តាយ និងទារកទើបនឹងកើតក្នុងពេល និងក្រោយសម្រាល តាមដែនសមត្ថកិច្ច។"], ["Hỗ trợ cho trẻ bú mẹ và hướng dẫn gia đình chăm sóc trẻ sơ sinh.", "Support breastfeeding and show families how to care for their newborn.", "ជួយដល់ការបំបៅដោះម្តាយ និងណែនាំគ្រួសារអំពីការថែទាំទារកទើបនឹងកើត។"]]], ["kty", "🔬", ["Kỹ thuật y", "Medical technologists", "អ្នកបច្ចេកទេសវេជ្ជសាស្ត្រ"], ["Ai giúp tôi chuẩn bị khi làm xét nghiệm hay chụp phim?", "Who helps me prepare for a test or scan?", "តើនរណាជួយខ្ញុំត្រៀមមុនធ្វើតេស្ត ឬថតរូបវេជ្ជសាស្ត្រ?"], [["Hướng dẫn người bệnh chuẩn bị và thực hiện kỹ thuật theo chỉ định, tùy chuyên ngành.", "Help patients prepare and perform ordered procedures in their specialty.", "ណែនាំអ្នកជំងឺឱ្យត្រៀមខ្លួន និងអនុវត្តបច្ចេកទេសតាមការណែនាំរបស់វេជ្ជបណ្ឌិត និងតាមជំនាញ។"], ["Thực hiện công việc chuyên ngành như xét nghiệm, chẩn đoán hình ảnh, thăm dò chức năng hoặc phục hồi chức năng.", "Work in specialties such as laboratory testing, medical imaging, functional testing or rehabilitation.", "បំពេញការងារតាមជំនាញ ដូចជា តេស្តមន្ទីរពិសោធន៍ ការថតរូបវេជ្ជសាស្ត្រ ការធ្វើតេស្តមុខងារ ឬការស្តារនីតិសម្បទា។"], ["Kiểm tra chất lượng kỹ thuật và sử dụng thiết bị an toàn.", "Check technical quality and operate equipment safely.", "ត្រួតពិនិត្យគុណភាពបច្ចេកទេស និងប្រើឧបករណ៍ដោយសុវត្ថិភាព។"]]], ["phong", "📋", ["Phòng Điều dưỡng", "Nursing Department", "ផ្នែកគិលានុបដ្ឋាក"], ["Ai tổ chức và theo dõi công tác điều dưỡng toàn viện?", "Who coordinates nursing care across the hospital?", "តើនរណាសម្របសម្រួលការថែទាំទូទាំងមន្ទីរពេទ្យ?"], [["Tham mưu và phối hợp với các khoa xây dựng kế hoạch, quy trình chăm sóc và bố trí nhân lực.", "Advise hospital leaders and work with units on care plans, procedures and staffing.", "ផ្តល់យោបល់ដល់ថ្នាក់ដឹកនាំ និងសហការជាមួយផ្នែកនានា ដើម្បីរៀបចំផែនការ នីតិវិធីថែទាំ និងបុគ្គលិក។"], ["Hướng dẫn, giám sát thực hành chăm sóc; phối hợp đào tạo và đánh giá năng lực.", "Guide and monitor care practices, and coordinate training and competency assessment.", "ណែនាំ និងតាមដានការអនុវត្តការថែទាំ ព្រមទាំងសម្របសម្រួលការបណ្តុះបណ្តាល និងវាយតម្លៃសមត្ថភាព។"], ["Phối hợp cải tiến chất lượng, nghiên cứu khoa học điều dưỡng và giáo dục sức khỏe.", "Support quality improvement, nursing research and health education.", "សហការកែលម្អគុណភាព ស្រាវជ្រាវផ្នែកគិលានុបដ្ឋាក និងអប់រំសុខភាព។"]]], ["chung", "🤝", ["Hoạt động chung", "Working together", "ការងាររួម"], ["Các nhóm phối hợp thế nào để chăm sóc an toàn?", "How do the teams work together to keep patients safe?", "តើក្រុមទាំងនេះសហការគ្នាយ៉ាងដូចម្តេចដើម្បីថែទាំដោយសុវត្ថិភាព?"], [["Xác nhận đúng người bệnh và tuân thủ vệ sinh tay, kiểm soát nhiễm khuẩn.", "Confirm patient identity and follow hand hygiene and infection prevention practices.", "ផ្ទៀងផ្ទាត់អត្តសញ្ញាណអ្នកជំងឺ និងអនុវត្តអនាម័យដៃ និងការបង្ការការឆ្លង។"], ["Bàn giao thông tin rõ ràng khi đổi ca hoặc chuyển khoa; báo cáo nguy cơ và sự cố theo quy định.", "Share clear information at shift handover or transfer, and report safety risks and incidents as required.", "ប្រគល់ព័ត៌មានឱ្យច្បាស់ពេលប្តូរវេន ឬផ្ទេរផ្នែក និងរាយការណ៍ហានិភ័យ និងហេតុការណ៍តាមបទប្បញ្ញត្តិ។"], ["Giải thích việc chăm sóc, lắng nghe phản hồi và cùng cải tiến chất lượng.", "Explain care, listen to feedback and work together to improve quality.", "ពន្យល់ពីការថែទាំ ស្តាប់មតិយោបល់ និងសហការកែលម្អគុណភាព។"]]]];
+  function renderRoles(focusTab) {
     var box = $("roles-list");
-    if (!box || !DATA.roles) return;
+    if (!box) return;
     box.textContent = "";
-    if (!roleKey) roleKey = DATA.roles[0].key;
+    var lang = { vi: 0, en: 1, km: 2 }[state.lang] || 0;
     var searching = !!state.query;
-    var tabs = el("div", { class: "tabs seg-tabs", role: "group", "aria-label": L("Chức danh", "Job title") });
-    DATA.roles.forEach(function (r) {
-      var b = el("button", { class: "tab", type: "button", style: "--c:#0b4f9c", "aria-pressed": String(!searching && roleKey === r.key), text: tr(r.label) });
-      b.addEventListener("click", function () { roleKey = r.key; renderRoles(); });
+    var tabs = el("div", { class: "tabs seg-tabs", role: "group",
+      "aria-label": ["Chọn nhóm nhiệm vụ", "Choose a role", "ជ្រើសរើសតួនាទី"][lang] });
+    roleCards.forEach(function (r) {
+      var b = el("button", { class: "tab", type: "button", style: "--c:#0b4f9c",
+        "aria-pressed": String(!searching && roleKey === r[0]), text: r[2][lang] });
+      b.addEventListener("click", function () { roleKey = r[0]; renderRoles(true); });
       tabs.appendChild(b);
     });
     box.appendChild(tabs);
-    DATA.roles.forEach(function (r) {
-      if (!searching && r.key !== roleKey) return;
-      var items = r.items.filter(function (it) { return matches(state.query, [tr(r.label), tr(it)]); });
-      if (!items.length) return;
-      var N = 3, cut = !searching && !rolesAll && items.length > N + 1;
-      var shown = cut ? items.slice(0, N) : items;
-      var card = el("div", { class: "role-card role-" + r.key }, [
-        searching ? el("h3", { class: "role-title", text: tr(r.label) }) : null,
-        el("ul", { class: "role-items" }, shown.map(function (it) { return el("li", { text: tr(it) }); })),
-      ]);
-      if (!searching && items.length > N + 1) {
-        var mb = el("button", { class: "sec-toggle role-more", type: "button", "aria-expanded": String(!!rolesAll), text: rolesAll ? L("Thu gọn", "Collapse") : L("Xem thêm " + (items.length - N) + " hoạt động", "Show " + (items.length - N) + " more") });
-        mb.addEventListener("click", function () { rolesAll = !rolesAll; renderRoles(); var t = $("roles-section"); if (!rolesAll && t) t.scrollIntoView({ block: "start" }); });
-        card.appendChild(mb);
-      }
+    roleCards.forEach(function (r) {
+      var items = r[4].map(function (i) { return i[lang]; });
+      if (searching ? !matches(state.query, [r[2][lang], r[3][lang]].concat(items)) : r[0] !== roleKey) return;
+      var icon = el("span", { class: "role-story-icon", "aria-hidden": "true", text: r[1] });
+      var header = el("div", { class: "role-story-head" }, [icon, el("h3", { class: "role-title", text: r[3][lang] })]);
+      var card = el("div", { class: "role-card role-story" }, [header,
+        el("ul", { class: "role-items" }, items.map(function (it) { return el("li", { text: it }); }))]);
+      if (r[0] === "phong") card.appendChild(el("a", { class: "link-accent", href: "#/khoa/dieu-duong",
+        text: ["Xem Phòng Điều dưỡng →", "Visit the Nursing Department →", "មើលផ្នែកគិលានុបដ្ឋាក →"][lang] }));
       box.appendChild(card);
     });
+    if (focusTab === true) {
+      var active = tabs.querySelector('[aria-pressed="true"]');
+      if (active) active.focus({ preventScroll: true });
+    }
   }
-  var rolesAll = false;
 
   var deptGroup = null;
   function renderDepts() {
