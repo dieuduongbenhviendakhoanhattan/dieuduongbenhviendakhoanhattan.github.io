@@ -14791,6 +14791,7 @@ window.PULSE_DATA = {
  },
  "unitFacts": {
   "dieu-duong": {
+   "vitri": {"vi":"Khu hành chánh - lầu 3","en":"Administrative area - 3rd floor","km":"ផ្នែករដ្ឋបាល - ជាន់ទី ៣"},
    "head": [
     "Trưởng phòng",
     "CKIĐD. Võ Hồng Thái"

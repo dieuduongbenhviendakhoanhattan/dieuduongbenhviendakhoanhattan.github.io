@@ -1002,7 +1002,9 @@
       var chTitle = X.clinicalHead[0], labels = unitLeadTitles[chTitle];
       out.push([labels ? (state.lang === "km" ? labels[1] : L(chTitle, labels[0])) : chTitle, X.clinicalHead[1]]);
     }
-    out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), X.vitri || PEND()]);
+    var loc = X.vitri;
+    if (loc && typeof loc === "object") loc = loc[state.lang] || loc.vi;
+    out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), loc || PEND()]);
     if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), X.giuong || PEND()]);
     unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
