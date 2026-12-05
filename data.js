@@ -2450,6 +2450,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Phòng Điều dưỡng"
     },
+    "poster": {"img": "poster-phong-te-nga-dien-thoai-noi-bo.webp", "caption": "Phòng té ngã khi nằm viện: hướng dẫn gọi điều dưỡng bằng điện thoại nội bộ"},
     "icon": "walk",
     "video": {"src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
    },
