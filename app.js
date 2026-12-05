@@ -107,7 +107,16 @@
         var k = "vi" + a.replace("-", "");
         if (n.dataset[k] == null) n.dataset[k] = n.getAttribute(a);
         var ea = n.getAttribute("data-en-" + a);
-        n.setAttribute(a, state.lang === "en" ? ea : (state.lang === "km" ? (KMS[ea] || n.dataset[k]) : n.dataset[k]));
+        n.setAttribute(a, state.lang === "en" ? ea : (state.lang === "km" ? (n.getAttribute("data-km-" + a) || KMS[ea] || n.dataset[k]) : n.dataset[k]));
+      });
+    });
+    // Switch both artwork and its printable A4 file when Khmer is selected.
+    ["src", "href"].forEach(function (key) {
+      document.querySelectorAll("[data-comm-km-" + key + "]").forEach(function (n) {
+        var base = "data-comm-base-" + key;
+        if (!n.hasAttribute(base)) n.setAttribute(base, n.getAttribute(key));
+        var next = n.getAttribute(state.lang === "km" ? "data-comm-km-" + key : base);
+        if (next !== n.getAttribute(key)) n.setAttribute(key, next);
       });
     });
     var lb = $("lang-btn");
