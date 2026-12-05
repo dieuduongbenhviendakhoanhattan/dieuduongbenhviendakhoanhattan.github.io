@@ -757,9 +757,10 @@
   var studioLink = $("studio-link");
   if (CONFIG.studioUrl) { studioLink.setAttribute("href", CONFIG.studioUrl); studioLink.hidden = false; }
 
-  // "View all" resets filters
+  // Open the full list as well as resetting filters.
   $("view-all").addEventListener("click", function () {
     state.category = "ALL";
+    newsAll = true;
     if (!panel.hidden) setSearch(false);
     renderTabs(); renderNews(); renderTools();
   });
@@ -1367,6 +1368,14 @@
     var art = tp.article;
     var kmArt = window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug];
     if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
+    if (state.lang === "en" && art) {
+      var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
+      var hasEnUrgent = !!(ens && art.urgent && ens[0] === JSON.stringify(art.urgent));
+      pageView.appendChild(el("p", { class: "art-pending", lang: "en", text: hasEnUrgent ?
+        "Partial English translation: the emergency advice below is in English. The full article and some resources remain in Vietnamese." :
+        "This article is not fully translated into English. The main text and any untranslated emergency advice are in Vietnamese. If you need help understanding it, ask your care team." }));
+      if (hasEnUrgent) art = Object.assign({}, art, { urgent: ens[1] });
+    }
     if (state.lang === "km" && art && !kmArt) {
       pageView.appendChild(el("p", { class: "art-pending", lang: "km", text: KM["Bản tiếng Khmer đầy đủ của bài này chưa có. Nội dung bên dưới bằng tiếng Việt. Nếu cần hỗ trợ, xin hỏi điều dưỡng hoặc gọi 0296 3562 357."] }));
     }
@@ -1484,6 +1493,25 @@
       }
       pageView.appendChild(block);
     });
+    if (focus) {
+      var quality = name === "cai-tien-chat-luong";
+      var heading = quality ? chooseCopy("Cách đọc kết quả", "How to read the results", "របៀបអានលទ្ធផល") :
+        chooseCopy("Theo dõi công bố", "Publication status", "តាមដានស្ថានភាពបោះពុម្ពផ្សាយ");
+      var detail = quality ? chooseCopy(
+        "Mức đạt ở trên là kết quả tự đánh giá năm 2025, không phải số liệu trước–sau của từng đề án. Kết quả từng đề án sẽ nêu chỉ số, kỳ đo và số liệu trước–sau khi có báo cáo được phép công bố.",
+        "The scores above are from the 2025 self-assessment, not before-and-after project results. Project results will include measures, reporting periods and before-and-after data when cleared for publication.",
+        "ពិន្ទុខាងលើបានមកពីការវាយតម្លៃដោយខ្លួនឯងឆ្នាំ 2025 មិនមែនជាលទ្ធផលមុននិងក្រោយនៃគម្រោងនីមួយៗទេ។ លទ្ធផលគម្រោងនឹងបង្ហាញសូចនាករ រយៈពេលវាស់វែង និងទិន្នន័យមុននិងក្រោយ នៅពេលអនុញ្ញាតឱ្យបោះពុម្ពផ្សាយ។") :
+        chooseCopy(
+        "Hai đề tài trên đang trình Hội đồng Khoa học kỹ thuật. Tóm tắt và kết quả sẽ được bổ sung sau khi nghiệm thu và được phép công bố.",
+        "Both studies above are under review by the Scientific and Technical Council. Summaries and findings will be added after formal acceptance and clearance for publication.",
+        "ការសិក្សាទាំងពីរខាងលើកំពុងដាក់ជូនក្រុមប្រឹក្សាវិទ្យាសាស្ត្រ និងបច្ចេកទេសពិនិត្យ។ សេចក្តីសង្ខេប និងលទ្ធផលនឹងត្រូវបានបន្ថែម ក្រោយការទទួលស្គាល់ជាផ្លូវការ និងការអនុញ្ញាតឱ្យបោះពុម្ពផ្សាយ។");
+      pageView.appendChild(el("section", { class: "page-section" }, [
+        el("h2", { text: heading }), el("p", { text: detail }),
+        el("a", { class: "back-link", href: quality ? "#/nghien-cuu-khoa-hoc" : "#/cai-tien-chat-luong",
+          text: quality ? chooseCopy("Xem Nghiên cứu khoa học", "See Scientific research", "មើលការស្រាវជ្រាវវិទ្យាសាស្ត្រ") :
+            chooseCopy("Xem Cải tiến chất lượng", "See Quality improvement", "មើលការកែលម្អគុណភាព") })
+      ]));
+    }
     if (focus) pageView.appendChild(el("p", { class: "page-updated" }, [el("a", {
       class: "back-link", href: "#/" + focus.from,
       text: state.lang === "km" ? (focus.from === "guides" ? "មើលសកម្មភាពគុណភាពទាំងអស់" : "មើលការបណ្តុះបណ្តាល និងការស្រាវជ្រាវទាំងអស់") :
