@@ -450,3 +450,8 @@ window.PULSE_POSTERS_KM = {
     "caption": "ផ្ទាំងសង្ខេប៖ ពិនិត្យរកមហារីកមាត់ស្បូន (Pap smear)"
   }
 };
+window.PULSE_POSTERS_KM["poster-phong-te-nga-dien-thoai-noi-bo.webp"] = {
+  img: "km-poster-phong-te-nga-dien-thoai-noi-bo.webp",
+  thumb: "km-thumb-phong-te-nga-dien-thoai-noi-bo.webp",
+  caption: "ផ្ទាំងសង្ខេប៖ ការពារការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ"
+};

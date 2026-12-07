@@ -434,7 +434,7 @@
     "cap-cuu": "nhanh chóng kịp thời - tận lực tận tâm",
     "truyen-nhiem": "Phòng Chống bệnh lây - chung tay trách nhiệm",
     "ngoai-ct": "Phục hồi chấn thương - Tăng cường hạnh phúc",
-    "cdha": "Kỹ thuật tân tiến - chính xác, kịp thời.",
+    "cdha": "Kỹ thuật tiên tiến - chính xác - kịp thời",
     "yhct": "Trí Tuệ Mồ Hôi - Phục Hồi Sức Khoẻ",
     "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn",
     "dinh-duong": "Dinh dưỡng hợp lý, nâng cao điều trị"
@@ -801,6 +801,7 @@
   var homeView = $("home-view"), pageView = $("page-view");
 
   function currentPage() {
+    if (location.hash === "#/nguoibenh/chuan-bi") return "nguoibenh";
     var m = PAGE_RE.exec(location.hash);
     if (m) return m[1];
     var tm = TOPIC_RE.exec(location.hash);
@@ -1205,6 +1206,59 @@
     pageView.appendChild(chooserNav(true));
     document.title = "Reel" + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
+  function renderImagingRoles() {
+    var roles = [
+      [
+        "Kỹ thuật viên siêu âm",
+        "Chuẩn bị người bệnh, vận hành máy siêu âm theo chỉ định và phối hợp với bác sĩ ghi nhận hình ảnh phục vụ chẩn đoán.",
+        "Ultrasound technologist",
+        "Prepares patients, operates ultrasound equipment as ordered and works with the doctor to capture images for diagnosis.",
+        "អ្នកបច្ចេកទេសអ៊ុលត្រាសោន",
+        "រៀបចំអ្នកជំងឺ ប្រើម៉ាស៊ីនអ៊ុលត្រាសោនតាមវេជ្ជបញ្ជា និងសហការជាមួយវេជ្ជបណ្ឌិតក្នុងការថតរូបភាពសម្រាប់ការធ្វើរោគវិនិច្ឆ័យ។"
+      ],
+      [
+        "Kỹ thuật viên y hình ảnh",
+        "Chuẩn bị người bệnh, vận hành thiết bị X-quang, CT, MRI và các thiết bị chẩn đoán hình ảnh theo phân công. Tuân thủ yêu cầu an toàn bức xạ khi áp dụng và hỗ trợ bác sĩ trong quá trình thực hiện.",
+        "Medical imaging technologist",
+        "Prepares patients and operates X-ray, CT, MRI and other imaging equipment as assigned. Follows radiation safety requirements where applicable and assists the doctor during imaging.",
+        "អ្នកបច្ចេកទេសរូបភាពវេជ្ជសាស្ត្រ",
+        "រៀបចំអ្នកជំងឺ និងប្រើឧបករណ៍ថតកាំរស្មីអ៊ិច CT MRI និងឧបករណ៍ថតរូបភាពផ្សេងទៀតតាមការចាត់តាំង។ អនុវត្តវិធានសុវត្ថិភាពវិទ្យុសកម្មនៅពេលពាក់ព័ន្ធ និងជួយវេជ្ជបណ្ឌិតក្នុងពេលថត។"
+      ],
+      [
+        "Kỹ thuật viên nội soi tiêu hóa",
+        "Chuẩn bị người bệnh, dụng cụ và hệ thống nội soi theo chỉ định; hỗ trợ bác sĩ trong quá trình nội soi, theo dõi người bệnh và xử lý dụng cụ theo quy định.",
+        "Gastrointestinal endoscopy technician",
+        "Prepares the patient, instruments and endoscopy system as directed; assists the doctor during endoscopy, monitors the patient and reprocesses instruments according to procedure.",
+        "អ្នកបច្ចេកទេសឆ្លុះប្រព័ន្ធរំលាយអាហារ",
+        "រៀបចំអ្នកជំងឺ ឧបករណ៍ និងប្រព័ន្ធឆ្លុះតាមការណែនាំ ជួយវេជ្ជបណ្ឌិតក្នុងពេលឆ្លុះ តាមដានអ្នកជំងឺ និងសម្អាតនិងសម្លាប់មេរោគលើឧបករណ៍តាមនីតិវិធី។"
+      ],
+      [
+        "Kỹ thuật viên đo hô hấp ký",
+        "Thực hiện phép đo theo chỉ định, hướng dẫn người bệnh phối hợp, kiểm tra chất lượng kết quả đo và hỗ trợ bác sĩ đánh giá chức năng hô hấp.",
+        "Spirometry technician",
+        "Performs the test as ordered, coaches patients during testing, checks measurement quality and supports the doctor’s assessment of lung function.",
+        "អ្នកបច្ចេកទេសវាស់មុខងារសួត",
+        "ធ្វើតេស្តតាមវេជ្ជបញ្ជា ណែនាំអ្នកជំងឺឱ្យសហការពេលធ្វើតេស្ត ពិនិត្យគុណភាពលទ្ធផល និងជួយវេជ្ជបណ្ឌិតវាយតម្លៃមុខងារសួត។"
+      ],
+      [
+        "Kỹ thuật viên đo điện cơ – điện não",
+        "Chuẩn bị người bệnh, vận hành thiết bị, ghi tín hiệu điện sinh học và kiểm tra chất lượng bản ghi để bác sĩ phân tích, đánh giá.",
+        "EMG and EEG technician",
+        "Prepares patients, operates the equipment, records electrical signals and checks recording quality for the doctor to interpret.",
+        "អ្នកបច្ចេកទេសវាស់សញ្ញាអគ្គិសនីសាច់ដុំ និងខួរក្បាល",
+        "រៀបចំអ្នកជំងឺ ប្រើឧបករណ៍ កត់ត្រាសញ្ញាអគ្គិសនី និងត្រួតពិនិត្យគុណភាពនៃការកត់ត្រាសម្រាប់វេជ្ជបណ្ឌិតវិភាគ និងវាយតម្លៃ។"
+      ]
+    ];
+    return el("section", { class: "page-section", id: "cdha-vai-tro" }, [
+      el("h2", { text: chooseCopy("Vai trò chuyên môn", "Professional roles", "តួនាទីវិជ្ជាជីវៈ") }),
+      el("ul", {}, roles.map(function (r) {
+        return el("li", {}, [
+          el("strong", { text: chooseCopy(r[0], r[2], r[4]) }),
+          document.createTextNode(": " + chooseCopy(r[1], r[3], r[5]))
+        ]);
+      }))
+    ]);
+  }
   function renderRichKhoa(k) {
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
@@ -1212,7 +1266,8 @@
     pageView.appendChild(el("span", { class: "tag", style: "--c:#0b4f9c", text: L("Trang khoa", "Department page") }));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(k.name) }));
     pageView.appendChild(el("p", { class: "page-intro", text: tr(k.intro) }));
-    if ((k.page || currentKhoa) === "dinh-duong") pageView.appendChild(gdskUnitSlogan("dinh-duong"));
+    var profileCode = k.page || currentKhoa;
+    if (profileCode === "dinh-duong" || profileCode === "cdha") pageView.appendChild(gdskUnitSlogan(profileCode));
     if (k.photos && k.photos[0]) {
       pageView.appendChild(el("figure", { class: "khoa-hero" }, [
         el("img", { src: k.photos[0][0], alt: tr(k.photos[0][1]), loading: "eager" }),
@@ -1222,6 +1277,7 @@
     var videos = unitReelSection(k.page || currentKhoa, "h2");
     if (videos) pageView.appendChild(videos);
     var kh = unitByCode(k.page || currentKhoa); pageView.appendChild(factsSection(stdFacts(k.page || currentKhoa, kh && kh.g ? tr(kh.g.groupLabel) : "", k.facts)));
+    if (profileCode === "cdha") pageView.appendChild(renderImagingRoles());
     k.sections.forEach(function (s) {
       pageView.appendChild(el("section", { class: "page-section" }, [
         el("h2", { text: tr(s.h) }),
@@ -1313,7 +1369,30 @@
       var u = el("section", { class: "art-urgent", "aria-labelledby": "art-urgent-h" }, [el("h2", { id: "art-urgent-h", text: art.urgent.h || L("Cần cấp cứu ngay", "Emergency") })]);
       u.firstChild.insertAdjacentHTML("afterbegin", gIcon("alert", 24));
       artBlocks(u, art.urgent.blocks);
-      u.appendChild(el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: L("Gọi bệnh viện 24/24", "Call the hospital 24/7") }), el("strong", { text: "0296 3562 357" })]));
+      var calls115 = ["nhoi-mau-co-tim", "ngung-tim-ep-tim", "phan-ve", "liet-mat-ngoai-bien"].indexOf(tp.slug) !== -1;
+      var cardiacArrest = tp.slug === "ngung-tim-ep-tim";
+      var callLabel = calls115
+        ? (cardiacArrest
+          ? chooseCopy("Ngoài bệnh viện: gọi cấp cứu", "Outside the hospital: call emergency services", "នៅក្រៅមន្ទីរពេទ្យ៖ ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់")
+          : chooseCopy("Gọi cấp cứu ngay", "Call emergency services now", "ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់ភ្លាមៗ"))
+        : L("Gọi bệnh viện 24/24", "Call the hospital 24/7");
+      u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
+        el("span", { text: callLabel }),
+        el("strong", { text: calls115 ? "115" : "0296 3562 357" }),
+      ]));
+      if (calls115) {
+        var localEmergency = chooseCopy(
+          "Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.",
+          "Nhat Tan General Hospital's Emergency Department is open 24/7.",
+          "ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân ទទួលអ្នកជំងឺ 24 ម៉ោងក្នុងមួយថ្ងៃ។"
+        );
+        var nearestEmergency = cardiacArrest ? "" : chooseCopy(
+          "Nếu nhân viên cấp cứu hướng dẫn đến cơ sở y tế, hãy đến khoa Cấp cứu gần nhất. Không tự lái xe. ",
+          "If emergency staff advise going to a medical facility, go to the nearest emergency department. Do not drive yourself. ",
+          "បើបុគ្គលិកសង្គ្រោះបន្ទាន់ណែនាំឱ្យទៅមណ្ឌលសុខាភិបាល សូមទៅផ្នែកសង្គ្រោះបន្ទាន់ដែលនៅជិតបំផុត។ កុំបើកបរដោយខ្លួនឯង។ "
+        );
+        u.appendChild(el("p", { text: nearestEmergency + localEmergency }));
+      }
       pageView.appendChild(u);
     }
     if (knowledge) pageView.append(knowledge.pre, knowledge.content);
@@ -1504,12 +1583,25 @@
     var lk = name === "privacy";
     page.sections.forEach(function (s, si) {
       var block = el("section", { class: "page-section" }, [el("h2", { text: s.h[state.lang] })]);
+      if (name === "nguoibenh" && si === 0) {
+        block.id = "chuan-bi-khi-den-kham";
+        block.tabIndex = -1;
+        block.style.scrollMarginTop = "6rem";
+      }
       if (s.p) block.appendChild(lk && si === 0 ? contactLine(s.p[state.lang], "map") : el("p", { text: s.p[state.lang] }));
       if (s.items) {
         block.appendChild(el(s.ordered ? "ol" : "ul", {}, s.items[state.lang].map(function (txt) { return lk ? contactLine(txt, "li") : el("li", { text: txt }); })));
       }
       pageView.appendChild(block);
     });
+    if (name === "hoidap") pageView.appendChild(el("section", { class: "page-section" }, [
+      el("h2", { text: chooseCopy("Hội đồng người bệnh họp khi nào?", "When does the Patient Council meet?", "តើក្រុមប្រឹក្សាអ្នកជំងឺប្រជុំនៅពេលណា?") }),
+      el("p", { text: chooseCopy(
+        "Cấp bệnh viện: mỗi tháng một lần. Cấp khoa: mỗi tuần một lần.",
+        "Hospital level: once a month. Ward or department level: once a week.",
+        "ថ្នាក់មន្ទីរពេទ្យ៖ មួយខែម្តង។ ថ្នាក់ផ្នែក៖ មួយសប្តាហ៍ម្តង។"
+      ) })
+    ]));
     if (focus) {
       var quality = name === "cai-tien-chat-luong";
       var heading = quality ? chooseCopy("Cách đọc kết quả", "How to read the results", "របៀបអានលទ្ធផល") :
@@ -1611,7 +1703,10 @@
       if (name.indexOf("topic:") === 0) renderTopicPage(name.slice(6)); else if (name.indexOf("khoa:") === 0) renderKhoaPage(name.slice(5)); else if (name.indexOf("gdsk:") === 0) renderGdskPage(name.slice(5)); else if (name.indexOf("pk:") === 0) renderPhongKham(name.slice(3)); else if (name === "chonpk") renderChonPK(); else if (name === "reel") renderReelPage(); else renderPage(name);
       addCollapse(pageView);
       pageView.appendChild(el("div", { class: "page-home" }, [el("a", { class: "back-link home-btn", href: "#top", text: L("← Về trang chủ", "← Back to home") })]));
-      if (scroll) window.scrollTo(0, 0);
+      if (location.hash === "#/nguoibenh/chuan-bi") {
+        var target = $("chuan-bi-khi-den-kham");
+        if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
+      } else if (scroll) window.scrollTo(0, 0);
     } else {
       if (GDSK_HOME_RE.test(location.hash)) {
         pageView.hidden = true; homeView.hidden = false; document.title = t("pageTitle");
@@ -1654,6 +1749,13 @@
     route(false);
   }
   (function () {
+    var quick = $("focus-find-gdsk");
+    if (quick) quick.addEventListener("click", function (evt) {
+      if (evt.metaKey || evt.ctrlKey || evt.shiftKey || evt.altKey) return;
+      evt.preventDefault();
+      var q = $("gdsk-q");
+      if (q) { q.focus({ preventScroll: true }); q.scrollIntoView({ block: "center" }); }
+    });
     var gq = $("gdsk-q"); if (gq) gq.addEventListener("input", function () { gdskQ = gq.value.trim(); gdskAll = false; renderGdsk(); });
     var gm = $("gdsk-more"); if (gm) gm.addEventListener("click", function () { gdskAll = !gdskAll; renderGdsk(); });
     var nm = $("news-more"); if (nm) nm.addEventListener("click", function () { newsAll = !newsAll; renderNews(); });
@@ -1662,4 +1764,3 @@
   renderAll();
   loadSheetNews();
 })();
-
