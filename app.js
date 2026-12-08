@@ -38,6 +38,8 @@
   (function fillEn(o) {
     if (!o || typeof o !== "object") return;
     if (Array.isArray(o)) { o.forEach(fillEn); return; }
+    // Artwork variants already contain exact image paths and captions.
+    if (o.vi && o.vi.img && o.en && o.en.img && o.km && o.km.img) return;
     if ("vi" in o && "en" in o) {
       if (typeof o.vi === "string") o.km = KM[o.vi] || o.vi;
       else if (Array.isArray(o.vi)) o.km = o.vi.map(function (x) { return KM[x] || x; });
