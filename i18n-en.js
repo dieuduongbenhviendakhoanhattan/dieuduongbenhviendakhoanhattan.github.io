@@ -531,3 +531,5 @@ window.PULSE_EN = {
 "HS": "Midwife",
 "KTY": "MT"
 };
+
+Object.assign(window.PULSE_EN, {"Các bước đi khám bệnh": "Steps for your hospital visit", "Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu.": "Fast before a blood test only if your healthcare team tells you to.", "Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu. Hỏi cần nhịn bao lâu và có được uống nước lọc không. Nếu đang dùng thuốc điều trị đái tháo đường, hỏi bác sĩ cách dùng thuốc trong thời gian nhịn ăn; không tự ý ngưng thuốc.": "Fast before a blood test only if your healthcare team tells you to. Ask how long to fast and whether you can drink plain water. If you take diabetes medicine, ask your doctor how to take it while fasting. Do not stop taking it on your own.", "Chuẩn bị trước khi đến": "Before your visit"});

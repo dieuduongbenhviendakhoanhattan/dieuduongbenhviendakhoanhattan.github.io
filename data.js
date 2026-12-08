@@ -5208,7 +5208,7 @@ window.PULSE_DATA = {
     "title": "Các bước đi khám bệnh",
     "points": [
      "Mang giấy tờ tùy thân hoặc VNeID, giấy chuyển tuyến, kết quả cũ, thuốc đang dùng.",
-     "Nhịn ăn sáng nếu có thể phải xét nghiệm máu; vẫn uống nước lọc.",
+     "Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu.",
      "Đau ngực, khó thở, yếu liệt: vào thẳng Khoa Cấp cứu."
     ],
     "slug": "cac-buoc-di-kham-benh",
@@ -5216,8 +5216,10 @@ window.PULSE_DATA = {
     "article": {
      "layout": "v2",
      "code": "TTGDSK.KB.BTT",
-     "version": "01",
-     "issued": true,
+     "version": "02",
+     "issued": false,
+     "approvedClinical": true,
+     "checked": "2026-12-08",
      "lead": "Dành cho người bệnh và người nhà đến khám ngoại trú tại Bệnh viện Đa khoa Nhật Tân.",
      "heading": "Đi khám bệnh thuận lợi: chuẩn bị gì, làm theo thứ tự nào",
      "urgent": {
@@ -5230,7 +5232,7 @@ window.PULSE_DATA = {
      },
      "remember": [
       "Mang giấy tờ tùy thân hoặc VNeID, giấy chuyển tuyến, kết quả cũ, thuốc đang dùng.",
-      "Nhịn ăn sáng nếu có thể phải xét nghiệm máu; vẫn uống nước lọc.",
+      "Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu.",
       "Đau ngực, khó thở, yếu liệt: vào thẳng Khoa Cấp cứu."
      ],
      "sections": [
@@ -5253,7 +5255,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Nếu có thể phải xét nghiệm máu (đường huyết, mỡ máu), nên nhịn ăn sáng; vẫn được uống nước lọc. Người đái tháo đường hỏi bác sĩ về việc dùng thuốc khi nhịn ăn.",
+          "Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu. Hỏi cần nhịn bao lâu và có được uống nước lọc không. Nếu đang dùng thuốc điều trị đái tháo đường, hỏi bác sĩ cách dùng thuốc trong thời gian nhịn ăn; không tự ý ngưng thuốc.",
           "Ghi ra giấy các triệu chứng, thời gian bắt đầu và câu hỏi muốn hỏi bác sĩ.",
           "Đến sớm vào buổi sáng; người cao tuổi, người yếu nên có người nhà đi cùng."
          ],
@@ -5319,14 +5321,16 @@ window.PULSE_DATA = {
      ],
      "refs": [
       "Bộ Y tế. Quyết định số 1313/QĐ-BYT ngày 22/4/2013 ban hành Hướng dẫn quy trình khám bệnh tại Khoa Khám bệnh của bệnh viện.",
-      "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 ngày 09/01/2023 (quy định về ưu tiên khám bệnh)."
+      "Luật Khám bệnh, chữa bệnh số 15/2023/QH15 ngày 09/01/2023 (quy định về ưu tiên khám bệnh).",
+      {"t": "MedlinePlus. Fasting for a Blood Test.", "org": "MedlinePlus", "url": "https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/"}
      ],
      "unit": "Khoa Khám bệnh · Phòng Điều dưỡng"
     },
     "icon": "clip",
     "poster": {
      "img": "img/gdsk/poster-cac-buoc-di-kham-benh.jpg",
-     "caption": "Poster Các bước đi khám bệnh"
+     "caption": "Poster Các bước đi khám bệnh",
+     "localized": {"vi": {"img": "img/gdsk/poster-cac-buoc-di-kham-benh.jpg?v=20261208clinic02", "thumb": "img/gdsk/thumb/poster-cac-buoc-di-kham-benh.jpg?v=20261208clinic02", "caption": "Poster Các bước đi khám bệnh"}, "en": {"img": "img/gdsk/poster-cac-buoc-di-kham-benh-en.webp?v=20261208clinic02", "thumb": "img/gdsk/thumb/poster-cac-buoc-di-kham-benh-en.webp?v=20261208clinic02", "caption": "Poster: Steps for your hospital visit"}, "km": {"img": "km-poster-cac-buoc-di-kham-benh.webp?v=20261208clinic02", "thumb": "km-thumb-cac-buoc-di-kham-benh.webp?v=20261208clinic02", "caption": "ផ្ទាំងសង្ខេប៖ ជំហានមកពិនិត្យជំងឺ"}}
     },
     "video": {"src": "video/gdsk/reel-cac-buoc-di-kham-benh.mp4?v=20261204giong1", "poster": "video/gdsk/reel-cac-buoc-di-kham-benh.jpg?v=20261204dongbo1", "caption": "Video: Các bước đi khám bệnh"}
    },

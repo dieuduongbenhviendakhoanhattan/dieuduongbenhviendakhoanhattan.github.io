@@ -1487,6 +1487,19 @@
     var kmArt = labArt || (window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug]);
     if (labArt) art = labArt;
     if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
+    if (state.lang === "en" && art && tp.slug === "cac-buoc-di-kham-benh") {
+      art = Object.assign({}, art, {
+        remember: art.remember.map(tr),
+        sections: art.sections.map(function (sec, i) {
+          if (i !== 1) return sec;
+          return Object.assign({}, sec, { h: tr(sec.h),
+            blocks: sec.blocks.map(function (block) {
+              return block.items ? Object.assign({}, block, {items: block.items.map(tr)}) : block;
+            })
+          });
+        })
+      });
+    }
     if (state.lang === "en" && art && !labArt) {
       var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
       var hasEnUrgent = !!(ens && art.urgent && ens[0] === JSON.stringify(art.urgent));

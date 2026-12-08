@@ -519,3 +519,5 @@ Object.assign(window.PULSE_KM,{
   "Sinh hoạt khoa học điều dưỡng: bốn chủ đề trong kế hoạch 2026": "ការសិក្សាវិទ្យាសាស្ត្រគិលានុបដ្ឋាក៖ ប្រធានបទចំនួនបួនក្នុងផែនការឆ្នាំ 2026",
   "Kế hoạch sinh hoạt khoa học theo quý gồm: an toàn dùng thuốc; chăm sóc loét bàn chân do đái tháo đường và loét tì đè; chăm sóc vết thương nhiễm khuẩn; nhận định và xử trí sơ cấp cứu. Đây là các chủ đề trong kế hoạch, không phải lịch tập huấn đã xác nhận.": "ផែនការតាមត្រីមាសមានប្រធានបទចំនួនបួន៖ សុវត្ថិភាពនៃការប្រើថ្នាំ ការថែទាំដំបៅជើងដោយសារជំងឺទឹកនោមផ្អែម និងដំបៅដោយសម្ពាធ ការថែទាំរបួសឆ្លងមេរោគ និងការវាយតម្លៃនិងសង្គ្រោះបឋម។ ទាំងនេះជាប្រធានបទក្នុងផែនការ មិនមែនជាកាលបរិច្ឆេទបណ្តុះបណ្តាលដែលបានបញ្ជាក់ទេ។"
 });
+
+Object.assign(window.PULSE_KM, {"Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu.": "សូមតមអាហារមុនធ្វើតេស្តឈាម តែនៅពេលបុគ្គលិកសុខាភិបាលណែនាំប៉ុណ្ណោះ។"});
