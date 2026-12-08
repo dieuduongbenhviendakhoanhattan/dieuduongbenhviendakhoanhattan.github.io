@@ -2,6 +2,17 @@
   "use strict";
   var topics = window.PULSE_DATA && window.PULSE_DATA.gdsk && window.PULSE_DATA.gdsk.topics;
   if (!topics) return;
+  var kmPosters = window.PULSE_POSTERS_KM || (window.PULSE_POSTERS_KM = {});
+  kmPosters["img/gdsk/poster-tiem-insulin-bang-but.jpg"] = {
+    img: "img/gdsk/poster-tiem-insulin-bang-but-km.webp",
+    thumb: "img/gdsk/thumb/poster-tiem-insulin-bang-but-km.webp",
+    caption: "ផ្ទាំងព័ត៌មាន៖ ការចាក់អាំងស៊ុយលីនក្រោមស្បែកដោយប៊ិចចាក់"
+  };
+  kmPosters["img/gdsk/poster-mong-thit.jpg"] = {
+    img: "img/gdsk/poster-mong-thit-km.webp",
+    thumb: "img/gdsk/thumb/poster-mong-thit-km.webp",
+    caption: "ផ្ទាំងព័ត៌មាន៖ ការថែទាំភ្នែកក្រោយវះកាត់ដុំសាច់ភ្នែក"
+  };
   var mi = topics.find(function (t) { return t.slug === "nhoi-mau-co-tim"; });
   if (mi && Array.isArray(mi.posterExtra)) {
     mi.posterExtra = mi.posterExtra.filter(function (item) {
