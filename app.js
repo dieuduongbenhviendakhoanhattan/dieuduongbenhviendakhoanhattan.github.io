@@ -381,6 +381,13 @@
       el("ul", { class: "role-items" }, codes.map(function (code) {
         var role = careRoleInfo[code];
         var desc = role[state.lang === "en" ? 2 : state.lang === "km" ? 3 : 1];
+        if (code === "KTY" && unit.page === "yhct") desc = chooseCopy(
+          "Thực hiện các thủ thuật theo chỉ định của bác sĩ, lượng giá chức năng của từng người bệnh và hướng dẫn các bài tập phục hồi chức năng tại nhà.",
+          "Carries out procedures as ordered by the doctor, assesses each patient's functional abilities and teaches rehabilitation exercises to do at home.",
+          "អនុវត្តនីតិវិធីតាមវេជ្ជបញ្ជា វាយតម្លៃសមត្ថភាពមុខងាររបស់អ្នកជំងឺម្នាក់ៗ និងណែនាំលំហាត់ស្តារនីតិសម្បទាដែលអាចធ្វើនៅផ្ទះ។"
+        );
+        var lab = window.PULSE_LAB_UPDATE;
+        if (lab && code === "KTY" && unit.page === "xet-nghiem") desc = labText(lab.copy[0]);
         return el("li", {}, [el("strong", { text: tr(role[0]) + ": " }), document.createTextNode(desc)]);
       }))
     ]);
@@ -1069,7 +1076,7 @@
       body.push(el("ul", {}, items.map(function (x) { return telify(el("li"), x); })));
       if (k === "noiquy" && H.rieng[code]) {
         body.push(el("p", { class: "unit-guide-sub", text: L("Lưu ý riêng tại " + tr(hit.u.name), "Unit-specific notes") }));
-        body.push(el("ul", {}, H.rieng[code].map(function (x) { return telify(el("li"), x); })));
+        body.push(el("ul", {}, (code === "xet-nghiem" && window.PULSE_LAB_UPDATE ? [labText(window.PULSE_LAB_UPDATE.copy[6])] : H.rieng[code]).map(function (x) { return telify(el("li"), x); })));
       }
       if (blk.refs) body.push(el("p", { class: "art-meta", text: L("Căn cứ: ", "Basis: ") + blk.refs.join(" ") }));
       var d = el("details", { class: "unit-guide-item" }, [el("summary", { text: blk.h })].concat(body));
@@ -1079,7 +1086,20 @@
     sec.appendChild(el("p", { class: "art-meta", text: L("Căn cứ chung: ", "General basis: ") + H.refs.join(" ") }));
     pageView.appendChild(sec);
   }
+  function labText(v) { return chooseCopy(v[0], v[1], v[2]); }
   function unitExtras(hit, key) {
+    var lab = window.PULSE_LAB_UPDATE;
+    if (lab && hit && hit.u && hit.u.page === "xet-nghiem") {
+      var c = lab.copy;
+      var roles = unitCareRoles(hit.u);
+      if (roles) pageView.appendChild(roles);
+      pageView.appendChild(el("section", {class:"page-section",id:"lab-visit"}, [
+        el("h2",{text:labText(c[1])}),
+        el("p",{text:labText(c[2])}),
+        el("p",{text:labText(c[3])}),
+        el("p",{},[el("a",{href:"#/gdsk/"+lab.slug,text:labText(c[4])})])
+      ]));
+    }
     unitGuide(hit);
     var name = hit && hit.u ? hit.u.name : "";
     var list = unitGdskList(name), ml = mucluc(name);
@@ -1341,6 +1361,8 @@
     });
   }
   function choosePoster(source, thumb) {
+    var localized = source.localized && source.localized[state.lang];
+    if (localized) return {img:thumb ? localized.thumb : localized.img,caption:localized.caption};
     var copies = window.PULSE_POSTERS_KM || {};
     var key = source.img.split("?")[0];
     var km = state.lang === "km" && Object.prototype.hasOwnProperty.call(copies, key) ? copies[key] : null;
@@ -1369,14 +1391,15 @@
       var u = el("section", { class: "art-urgent", "aria-labelledby": "art-urgent-h" }, [el("h2", { id: "art-urgent-h", text: art.urgent.h || L("Cần cấp cứu ngay", "Emergency") })]);
       u.firstChild.insertAdjacentHTML("afterbegin", gIcon("alert", 24));
       artBlocks(u, art.urgent.blocks);
-      var calls115 = ["nhoi-mau-co-tim", "ngung-tim-ep-tim", "phan-ve", "liet-mat-ngoai-bien"].indexOf(tp.slug) !== -1;
+      var calls115 = ["nhoi-mau-co-tim", "ngung-tim-ep-tim", "phan-ve", "liet-mat-ngoai-bien", "phuc-hoi-sau-dot-quy-tai-nha", "phong-te-nga-nguoi-cao-tuoi-tai-nha"].indexOf(tp.slug) !== -1;
       var cardiacArrest = tp.slug === "ngung-tim-ep-tim";
       var callLabel = calls115
         ? (cardiacArrest
           ? chooseCopy("Ngoài bệnh viện: gọi cấp cứu", "Outside the hospital: call emergency services", "នៅក្រៅមន្ទីរពេទ្យ៖ ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់")
           : chooseCopy("Gọi cấp cứu ngay", "Call emergency services now", "ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់ភ្លាមៗ"))
         : L("Gọi bệnh viện 24/24", "Call the hospital 24/7");
-      u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
+      var inPhcnUpdate = window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug);
+      if (!(window.PULSE_LAB_UPDATE && window.PULSE_LAB_UPDATE.slug === tp.slug) && (calls115 || !inPhcnUpdate || state.lang !== "vi")) u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
         el("span", { text: callLabel }),
         el("strong", { text: calls115 ? "115" : "0296 3562 357" }),
       ]));
@@ -1440,7 +1463,7 @@
       pageView.appendChild(el("section", { class: "page-section art-refs" }, [
         el("h2", { text: L("Nguồn và phiên bản", "Sources and version") }),
         det,
-        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.checked ? L(" · Ngày kiểm tra nguồn ", " · Sources checked ") + formatDate(art.checked) : "") + L(" · Đơn vị phụ trách: ", " · Responsible: ") + (art.unit || tr(tp.khoa) || "Phòng Điều dưỡng") + articleApproval(art) }),
+        el("p", { class: "art-meta", text: (art.code ? L("Mã ", "Code ") + art.code + " · " : "") + L("Phiên bản ", "Version ") + art.version + (art.checked ? L(" · Ngày kiểm tra nguồn ", " · Sources checked ") + formatDate(art.checked) : "") + L(" · Đơn vị phụ trách: ", " · Responsible: ") + (art.unit || tr(tp.khoa) || "Phòng Điều dưỡng") + articleApproval(art) }),
       ]));
     }
   }
@@ -1458,9 +1481,13 @@
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
     var art = tp.article;
-    var kmArt = window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug];
+    if (state.lang === "vi" && window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug)) art = window.PULSE_PHCN_ARTICLES_VI[tp.slug];
+    var lab = window.PULSE_LAB_UPDATE;
+    var labArt = lab && tp.slug === lab.slug && lab.byLang[state.lang] && lab.byLang[state.lang].article;
+    var kmArt = labArt || (window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug]);
+    if (labArt) art = labArt;
     if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
-    if (state.lang === "en" && art) {
+    if (state.lang === "en" && art && !labArt) {
       var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
       var hasEnUrgent = !!(ens && art.urgent && ens[0] === JSON.stringify(art.urgent));
       pageView.appendChild(el("p", { class: "art-pending", lang: "en", text: hasEnUrgent ?
