@@ -1368,7 +1368,7 @@
     var copies = window.PULSE_POSTERS_KM || {};
     var key = source.img.split("?")[0];
     var km = state.lang === "km" && Object.prototype.hasOwnProperty.call(copies, key) ? copies[key] : null;
-    return { img: km ? (thumb ? km.thumb : km.img) : (thumb ? source.img.replace("img/gdsk/", "img/gdsk/thumb/") : source.img), caption: km ? km.caption : tr(source.caption) };
+    return { img: km ? (thumb ? km.thumb : km.img) : (thumb ? (source.thumb || source.img.replace("img/gdsk/", "img/gdsk/thumb/")) : source.img), caption: km ? km.caption : tr(source.caption) };
   }
   function articlePoster(source) {
     var p = choosePoster(source, false);
@@ -1393,6 +1393,17 @@
       var u = el("section", { class: "art-urgent", "aria-labelledby": "art-urgent-h" }, [el("h2", { id: "art-urgent-h", text: art.urgent.h || L("Cần cấp cứu ngay", "Emergency") })]);
       u.firstChild.insertAdjacentHTML("afterbegin", gIcon("alert", 24));
       artBlocks(u, art.urgent.blocks);
+      if (tp.viFirst) {
+        u.querySelectorAll("p").forEach(function (paragraph) {
+          var text = paragraph.textContent;
+          if (!/\b115\b/.test(text)) return;
+          paragraph.textContent = "";
+          text.split(/(\b115\b)/).forEach(function (part) {
+            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": "Gọi cấp cứu 115" }));
+            else if (part) paragraph.appendChild(document.createTextNode(part));
+          });
+        });
+      }
       var calls115 = ["nhoi-mau-co-tim", "ngung-tim-ep-tim", "phan-ve", "liet-mat-ngoai-bien", "phuc-hoi-sau-dot-quy-tai-nha", "phong-te-nga-nguoi-cao-tuoi-tai-nha"].indexOf(tp.slug) !== -1;
       var cardiacArrest = tp.slug === "ngung-tim-ep-tim";
       var callLabel = calls115
@@ -1401,7 +1412,7 @@
           : chooseCopy("Gọi cấp cứu ngay", "Call emergency services now", "ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់ភ្លាមៗ"))
         : L("Gọi bệnh viện 24/24", "Call the hospital 24/7");
       var inPhcnUpdate = window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug);
-      if (!(window.PULSE_LAB_UPDATE && window.PULSE_LAB_UPDATE.slug === tp.slug) && (calls115 || !inPhcnUpdate || state.lang !== "vi")) u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
+      if (!tp.viFirst && !(window.PULSE_LAB_UPDATE && window.PULSE_LAB_UPDATE.slug === tp.slug) && (calls115 || !inPhcnUpdate || state.lang !== "vi")) u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
         el("span", { text: callLabel }),
         el("strong", { text: calls115 ? "115" : "0296 3562 357" }),
       ]));
@@ -1445,7 +1456,7 @@
     }
     pageView.appendChild(el("section", { class: "page-section art-contact" }, [
       el("h2", { text: L("Liên hệ Bệnh viện Đa khoa Nhật Tân", "Contact Nhat Tan General Hospital") }),
-      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: L("Gọi tổng đài, cấp cứu 24/24", "Call switchboard, emergency 24/7") }), el("strong", { text: "0296 3562 357" })]),
+      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: tp.viFirst ? chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") : L("Gọi tổng đài, cấp cứu 24/24", "Call switchboard, emergency 24/7") }), el("strong", { text: "0296 3562 357" })]),
       el("a", { class: "art-btn art-btn-work", href: "tel:02963562678" }, [el("span", { text: L("Gọi liên hệ công tác", "Call administrative contact") }), el("strong", { text: "0296 3562 678" })]),
       el("p", { text: L("Nhật Tân 24/24. Khi ở xa: đến bệnh viện, cơ sở y tế gần nhất.", "Nhat Tan 24/7. If you are far away: go to the nearest hospital or health facility.") }),
       el("p", { text: L("Địa chỉ: 32 Phạm Ngọc Thạch, Khóm Châu Long 7, Phường Châu Đốc, Tỉnh An Giang.", "Address: 32 Pham Ngoc Thach, Chau Long 7, Chau Doc Ward, An Giang Province.") }),
