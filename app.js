@@ -1400,7 +1400,7 @@
           if (!/\b115\b/.test(text)) return;
           paragraph.textContent = "";
           text.split(/(\b115\b)/).forEach(function (part) {
-            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": "Gọi cấp cứu 115" }));
+            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
             else if (part) paragraph.appendChild(document.createTextNode(part));
           });
         });
@@ -1495,6 +1495,7 @@
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
     var art = tp.article;
+    var neonatal = window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[slug] && window.PULSE_NEONATAL_ARTICLES[slug][state.lang];
     if (state.lang === "vi" && window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug)) art = window.PULSE_PHCN_ARTICLES_VI[tp.slug];
     var lab = window.PULSE_LAB_UPDATE;
     var labArt = lab && tp.slug === lab.slug && lab.byLang[state.lang] && lab.byLang[state.lang].article;
@@ -1515,7 +1516,7 @@
       });
     }
     var strokeUrgent = tp.slug === "nhan-biet-som-dot-quy" ? {"vi":{"h":"Nghi đột quỵ: gọi 115 ngay","blocks":[{"p":"Nếu đột ngột méo miệng, yếu hoặc tê tay chân một bên, nói khó, mất thăng bằng hoặc nhìn mờ, hãy gọi 115 ngay, kể cả khi triệu chứng đã hết. Ghi lại giờ bắt đầu hoặc lần cuối người bệnh còn bình thường. Không tự lái xe, không cho người bệnh ăn uống, không cạo gió hay chích máu đầu ngón tay."}]},"en":{"h":"Suspect a stroke? Call 115 immediately","blocks":[{"p":"Call 115 immediately for sudden facial drooping, weakness or numbness in an arm or leg on one side, trouble speaking, loss of balance or blurred vision, even if the symptoms go away. Note when they began or when the person was last known to be well. Do not drive yourself. Do not give the person food or drink, scrape their skin, or prick their fingertips."}]},"km":{"h":"សង្ស័យដាច់សរសៃឈាមខួរក្បាល៖ ទូរសព្ទទៅលេខ 115 ភ្លាមៗ","blocks":[{"p":"បើមុខធ្លាក់មួយចំហៀងភ្លាមៗ ដៃឬជើងខ្សោយឬស្ពឹកមួយចំហៀង និយាយពិបាក បាត់លំនឹង ឬមើលមិនច្បាស់ សូមទូរសព្ទទៅលេខ 115 ភ្លាមៗ ទោះបីរោគសញ្ញាបាត់ទៅវិញក៏ដោយ។ កត់ម៉ោងដែលរោគសញ្ញាចាប់ផ្ដើម ឬម៉ោងចុងក្រោយដែលអ្នកជំងឺនៅធម្មតា។ កុំបើកបរដោយខ្លួនឯង។ កុំឱ្យអ្នកជំងឺញ៉ាំ ឬផឹក កុំកោសខ្យល់ និងកុំចាក់ចុងម្រាមដៃឱ្យចេញឈាម។"}]}}[state.lang] : null;
-    if (state.lang === "en" && art && !labArt) {
+    if (state.lang === "en" && art && !labArt && !neonatal) {
       var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
       var hasEnUrgent = !!(strokeUrgent || (ens && art.urgent && ens[0] === JSON.stringify(art.urgent)));
       pageView.appendChild(el("p", { class: "art-pending", lang: "en", text: hasEnUrgent ?
@@ -1523,10 +1524,11 @@
         "This article is not fully translated into English. The main text and any untranslated emergency advice are in Vietnamese. If you need help understanding it, ask your care team." }));
       if (hasEnUrgent && !strokeUrgent) art = Object.assign({}, art, { urgent: ens[1] });
     }
-    if (state.lang === "km" && art && !kmArt) {
+    if (state.lang === "km" && art && !kmArt && !neonatal) {
       pageView.appendChild(el("p", { class: "art-pending", lang: "km", text: KM["Bản tiếng Khmer đầy đủ của bài này chưa có. Nội dung bên dưới bằng tiếng Việt. Nếu cần hỗ trợ, xin hỏi điều dưỡng hoặc gọi 0296 3562 357."] }));
     }
     if (art && strokeUrgent) art = Object.assign({}, art, { urgent: strokeUrgent });
+    if (neonatal) art = neonatal.article;
     var knowledge = state.lang === "vi" && typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug) : null;
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g, knowledge);
