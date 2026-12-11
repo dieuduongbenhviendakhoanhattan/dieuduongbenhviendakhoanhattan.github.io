@@ -1393,7 +1393,20 @@
     if (art.urgent) {
       var u = el("section", { class: "art-urgent", "aria-labelledby": "art-urgent-h" }, [el("h2", { id: "art-urgent-h", text: art.urgent.h || L("Cần cấp cứu ngay", "Emergency") })]);
       u.firstChild.insertAdjacentHTML("afterbegin", gIcon("alert", 24));
-      artBlocks(u, art.urgent.blocks);
+      var switchboardAlternatives = [
+        / hoặc gọi tổng đài(?: Bệnh viện Nhật Tân)? 0296 3562 357 \(24\/24\)/g,
+        / or call Nhat Tan Hospital at 0296 3562 357 \(24\/7\)/g,
+        / ឬទូរស័ព្ទ(?:ទៅមន្ទីរពេទ្យ ញ៉ាត់តឹន លេខ|ទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ Nhật Tân|ទៅមន្ទីរពេទ្យ Nhật Tân តាមលេខ|ទៅមន្ទីរពេទ្យញ៉ឹតតឹន|មន្ទីរពេទ្យ ញ៉ាត់តឹន)? 0296 3562 357 \((?:បម្រើ )?24\/24\)| ឬទូរស័ព្ទ(?:មន្ទីរពេទ្យ ញ៉ាត់តឹន)? 0296 3562 357 \(២៤ម៉ោង\)/g,
+        / Tổng đài Bệnh viện Nhật Tân 0296 3562 357 \(24\/24\)\./g,
+        / លេខទំនាក់ទំនងមន្ទីរពេទ្យ Nhật Tân៖ 0296 3562 357 \(24\/24\)។/g
+      ];
+      function warningCopy(value) {
+        if (typeof value === "string") return switchboardAlternatives.reduce(function (text, pattern) { return text.replace(pattern, ""); }, value);
+        if (Array.isArray(value)) return value.map(warningCopy);
+        if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(function (entry) { return [entry[0], warningCopy(entry[1])]; }));
+        return value;
+      }
+      artBlocks(u, warningCopy(art.urgent.blocks));
       if (tp.viFirst) {
         u.querySelectorAll("p").forEach(function (paragraph) {
           var text = paragraph.textContent;
@@ -1407,15 +1420,12 @@
       }
       var calls115 = strokeEmergency || ["nhoi-mau-co-tim", "ngung-tim-ep-tim", "phan-ve", "liet-mat-ngoai-bien", "phuc-hoi-sau-dot-quy-tai-nha", "phong-te-nga-nguoi-cao-tuoi-tai-nha"].indexOf(tp.slug) !== -1;
       var cardiacArrest = tp.slug === "ngung-tim-ep-tim";
-      var callLabel = calls115
-        ? (cardiacArrest
-          ? chooseCopy("Ngoài bệnh viện: gọi cấp cứu", "Outside the hospital: call emergency services", "នៅក្រៅមន្ទីរពេទ្យ៖ ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់")
-          : chooseCopy("Gọi cấp cứu ngay", "Call emergency services now", "ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់ភ្លាមៗ"))
-        : L("Gọi bệnh viện 24/24", "Call the hospital 24/7");
-      var inPhcnUpdate = window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug);
-      if (!tp.viFirst && !(window.PULSE_LAB_UPDATE && window.PULSE_LAB_UPDATE.slug === tp.slug) && (calls115 || !inPhcnUpdate || state.lang !== "vi")) u.appendChild(el("a", { class: "art-btn art-btn-call", href: calls115 ? "tel:115" : "tel:02963562357" }, [
+      var callLabel = cardiacArrest
+        ? chooseCopy("Ngoài bệnh viện: gọi cấp cứu", "Outside the hospital: call emergency services", "នៅក្រៅមន្ទីរពេទ្យ៖ ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់")
+        : chooseCopy("Gọi cấp cứu ngay", "Call emergency services now", "ទូរសព្ទទៅសេវាសង្គ្រោះបន្ទាន់ភ្លាមៗ");
+      if (calls115 && !tp.viFirst && !(window.PULSE_LAB_UPDATE && window.PULSE_LAB_UPDATE.slug === tp.slug)) u.appendChild(el("a", { class: "art-btn art-btn-call", href: "tel:115" }, [
         el("span", { text: callLabel }),
-        el("strong", { text: calls115 ? "115" : "0296 3562 357" }),
+        el("strong", { text: "115" }),
       ]));
       if (calls115) {
         var localEmergency = chooseCopy(
@@ -1457,7 +1467,7 @@
     }
     pageView.appendChild(el("section", { class: "page-section art-contact" }, [
       el("h2", { text: L("Liên hệ Bệnh viện Đa khoa Nhật Tân", "Contact Nhat Tan General Hospital") }),
-      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: tp.viFirst || strokeEmergency || (state.lang === "en" && window.PULSE_EN_EMERGENCY_FULL && window.PULSE_EN_EMERGENCY_FULL[tp.slug]) ? chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") : L("Gọi tổng đài, cấp cứu 24/24", "Call switchboard, emergency 24/7") }), el("strong", { text: "0296 3562 357" })]),
+      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") }), el("strong", { text: "0296 3562 357" })]),
       el("a", { class: "art-btn art-btn-work", href: "tel:02963562678" }, [el("span", { text: L("Gọi liên hệ công tác", "Call administrative contact") }), el("strong", { text: "0296 3562 678" })]),
       el("p", { text: L("Nhật Tân 24/24. Khi ở xa: đến bệnh viện, cơ sở y tế gần nhất.", "Nhat Tan 24/7. If you are far away: go to the nearest hospital or health facility.") }),
       el("p", { text: L("Địa chỉ: 32 Phạm Ngọc Thạch, Khóm Châu Long 7, Phường Châu Đốc, Tỉnh An Giang.", "Address: 32 Pham Ngoc Thach, Chau Long 7, Chau Doc Ward, An Giang Province.") }),
