@@ -1457,7 +1457,7 @@
     }
     pageView.appendChild(el("section", { class: "page-section art-contact" }, [
       el("h2", { text: L("Liên hệ Bệnh viện Đa khoa Nhật Tân", "Contact Nhat Tan General Hospital") }),
-      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: tp.viFirst || strokeEmergency ? chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") : L("Gọi tổng đài, cấp cứu 24/24", "Call switchboard, emergency 24/7") }), el("strong", { text: "0296 3562 357" })]),
+      el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: tp.viFirst || strokeEmergency || (state.lang === "en" && window.PULSE_EN_EMERGENCY_FULL && window.PULSE_EN_EMERGENCY_FULL[tp.slug]) ? chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") : L("Gọi tổng đài, cấp cứu 24/24", "Call switchboard, emergency 24/7") }), el("strong", { text: "0296 3562 357" })]),
       el("a", { class: "art-btn art-btn-work", href: "tel:02963562678" }, [el("span", { text: L("Gọi liên hệ công tác", "Call administrative contact") }), el("strong", { text: "0296 3562 678" })]),
       el("p", { text: L("Nhật Tân 24/24. Khi ở xa: đến bệnh viện, cơ sở y tế gần nhất.", "Nhat Tan 24/7. If you are far away: go to the nearest hospital or health facility.") }),
       el("p", { text: L("Địa chỉ: 32 Phạm Ngọc Thạch, Khóm Châu Long 7, Phường Châu Đốc, Tỉnh An Giang.", "Address: 32 Pham Ngoc Thach, Chau Long 7, Chau Doc Ward, An Giang Province.") }),
@@ -1516,7 +1516,12 @@
       });
     }
     var strokeUrgent = tp.slug === "nhan-biet-som-dot-quy" ? {"vi":{"h":"Nghi đột quỵ: gọi 115 ngay","blocks":[{"p":"Nếu đột ngột méo miệng, yếu hoặc tê tay chân một bên, nói khó, mất thăng bằng hoặc nhìn mờ, hãy gọi 115 ngay, kể cả khi triệu chứng đã hết. Ghi lại giờ bắt đầu hoặc lần cuối người bệnh còn bình thường. Không tự lái xe, không cho người bệnh ăn uống, không cạo gió hay chích máu đầu ngón tay."}]},"en":{"h":"Suspect a stroke? Call 115 immediately","blocks":[{"p":"Call 115 immediately for sudden facial drooping, weakness or numbness in an arm or leg on one side, trouble speaking, loss of balance or blurred vision, even if the symptoms go away. Note when they began or when the person was last known to be well. Do not drive yourself. Do not give the person food or drink, scrape their skin, or prick their fingertips."}]},"km":{"h":"សង្ស័យដាច់សរសៃឈាមខួរក្បាល៖ ទូរសព្ទទៅលេខ 115 ភ្លាមៗ","blocks":[{"p":"បើមុខធ្លាក់មួយចំហៀងភ្លាមៗ ដៃឬជើងខ្សោយឬស្ពឹកមួយចំហៀង និយាយពិបាក បាត់លំនឹង ឬមើលមិនច្បាស់ សូមទូរសព្ទទៅលេខ 115 ភ្លាមៗ ទោះបីរោគសញ្ញាបាត់ទៅវិញក៏ដោយ។ កត់ម៉ោងដែលរោគសញ្ញាចាប់ផ្ដើម ឬម៉ោងចុងក្រោយដែលអ្នកជំងឺនៅធម្មតា។ កុំបើកបរដោយខ្លួនឯង។ កុំឱ្យអ្នកជំងឺញ៉ាំ ឬផឹក កុំកោសខ្យល់ និងកុំចាក់ចុងម្រាមដៃឱ្យចេញឈាម។"}]}}[state.lang] : null;
-    if (state.lang === "en" && art && !labArt && !neonatal) {
+    var revisedEnglish = state.lang === "en" && window.PULSE_EN_EMERGENCY_FULL && window.PULSE_EN_EMERGENCY_FULL[slug];
+    if (revisedEnglish) {
+      art = revisedEnglish.article;
+      pageView.querySelector(".page-title").textContent = revisedEnglish.title;
+    }
+    if (state.lang === "en" && art && !labArt && !neonatal && !revisedEnglish) {
       var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
       var hasEnUrgent = !!(strokeUrgent || (ens && art.urgent && ens[0] === JSON.stringify(art.urgent)));
       pageView.appendChild(el("p", { class: "art-pending", lang: "en", text: hasEnUrgent ?
