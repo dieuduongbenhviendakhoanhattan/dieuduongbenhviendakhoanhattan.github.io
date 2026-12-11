@@ -701,13 +701,13 @@ window.PULSE_DATA = {
      },
      "items": {
       "en": [
-       "Tổng đài, cấp cứu 24/24: 0296 3562 357",
+       "Tổng đài bệnh viện 24/24: 0296 3562 357",
        "Đường dây nóng: 0855 08 03 04 (có Zalo)",
        "Liên hệ công tác: 0296 3562 678",
        "Email: benhviennhattan@gmail.com"
       ],
       "vi": [
-       "Tổng đài, cấp cứu 24/24: 0296 3562 357",
+       "Tổng đài bệnh viện 24/24: 0296 3562 357",
        "Đường dây nóng: 0855 08 03 04 (có Zalo)",
        "Liên hệ công tác: 0296 3562 678",
        "Email: benhviennhattan@gmail.com"
@@ -1532,8 +1532,8 @@ window.PULSE_DATA = {
       "en": "Which number do I call?"
      },
      "p": {
-      "vi": "Tổng đài bệnh viện, tiếp nhận cấp cứu 24/24: 0296 3562 357. Liên hệ công tác: 0296 3562 678.",
-      "en": "Hospital switchboard, emergency 24/7: 0296 3562 357. Administrative contact: 0296 3562 678."
+      "vi": "Tổng đài bệnh viện 24/24: 0296 3562 357. Cấp cứu y tế: gọi 115. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24. Liên hệ công tác: 0296 3562 678.",
+      "en": "Hospital switchboard 24/7: 0296 3562 357. For medical emergencies, call 115. The Emergency Department at Nhat Tan General Hospital is open 24/7. Administrative contact: 0296 3562 678."
      }
     },
     {
@@ -12139,7 +12139,7 @@ window.PULSE_DATA = {
      "Tiếp nhận cấp cứu 24/24 giờ"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ],
     [
@@ -12250,7 +12250,7 @@ window.PULSE_DATA = {
      "24/24 giờ"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],
@@ -12362,7 +12362,7 @@ window.PULSE_DATA = {
      "24/24 giờ"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],
@@ -12474,7 +12474,7 @@ window.PULSE_DATA = {
      "15 điều dưỡng: 2 đại học, 13 cao đẳng"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],
@@ -12591,7 +12591,7 @@ window.PULSE_DATA = {
      "20 hộ sinh: 5 đại học, 14 cao đẳng, 1 trung cấp"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],
@@ -12707,7 +12707,7 @@ window.PULSE_DATA = {
      "20 người: 14 điều dưỡng, 6 kỹ thuật y"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],
@@ -12814,7 +12814,7 @@ window.PULSE_DATA = {
      "55 người: 12 bác sĩ, 36 điều dưỡng, 04 dược sĩ, 03 nhân viên khác"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ],
     [
@@ -12882,7 +12882,7 @@ window.PULSE_DATA = {
      "Bệnh viện Đa khoa Nhật Tân"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ],
     [
@@ -12983,7 +12983,7 @@ window.PULSE_DATA = {
      "24/24 giờ"
     ],
     [
-     "Tổng đài, cấp cứu 24/24",
+     "Tổng đài bệnh viện 24/24",
      "0296 3562 357"
     ]
    ],

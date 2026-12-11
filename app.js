@@ -947,8 +947,10 @@
         chips("rf0", [{ v: "khong", t: L("Không có dấu hiệu nào", "None of these") }], false, null, "rfNone")])));
       var anyRF = Object.keys(st.rf).some(function (k) { return st.rf[k]; });
       if (anyRF) {
-        box.appendChild(el("div", { class: "cpk-alert", role: "alert" }, [el("strong", { text: L("Không đặt lịch: hãy đến ngay Khoa Cấp cứu", "Do not book: go to the Emergency Department now") }),
-          telify(el("p"), L("Đến ngay Khoa Cấp cứu Bệnh viện Nhật Tân hoặc cơ sở y tế gần nhất, hoặc gọi tổng đài 0296 3562 357 (24/24).", "Go to the nearest emergency department or call 0296 3562 357 (24/7)."))]));
+        box.appendChild(el("div", { class: "cpk-alert", role: "alert" }, [el("strong", { text: chooseCopy("Dấu hiệu cấp cứu: gọi 115 ngay", "Emergency warning signs: call 115 now", "សញ្ញាសង្គ្រោះបន្ទាន់៖ ហៅលេខ 115 ភ្លាមៗ") }),
+          el("p", { text: chooseCopy("Không chờ đặt lịch khám. Làm theo hướng dẫn của nhân viên cấp cứu.", "Do not wait to book an appointment. Follow the emergency dispatcher's instructions.", "កុំរង់ចាំកក់ពេលពិនិត្យ។ សូមធ្វើតាមការណែនាំរបស់បុគ្គលិកសង្គ្រោះបន្ទាន់។") }),
+          el("a", { class: "tel-inline", href: "tel:115", text: chooseCopy("Gọi cấp cứu 115", "Call 115 for medical emergencies", "ហៅលេខសង្គ្រោះបន្ទាន់ 115") }),
+          el("p", { text: chooseCopy("Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.", "The Emergency Department at Nhat Tan General Hospital is open 24/7.", "ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យទូទៅ ញ៉ាត់តឹន បើកទទួលអ្នកជំងឺ ២៤ ម៉ោង។") })]));
         return;
       }
       if (st.rfNone !== "khong") return;
@@ -1020,9 +1022,9 @@
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
     if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), DATA.phongkham.gio];
     out.push(hd || (X.hoatdong ? [X.hoatdong[0], X.hoatdong[1]] : [L("Hoạt động", "Hours"), PEND()]));
-    var tong = take(/^Tổng đài/);
+    var tong = take(/^Tổng đài bệnh viện 24\/24$|^Hospital switchboard 24\/7$|^លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង$/);
     rest.forEach(function (f) { if (!/^(Thuộc|Nhóm đơn vị)$/.test(f[0])) out.push(f); });
-    out.push(tong || [L("Tổng đài, cấp cứu 24/24", "Switchboard, emergency 24/7"), "0296 3562 357"]);
+    out.push(tong || [L("Tổng đài bệnh viện 24/24", "Hospital switchboard 24/7"), "0296 3562 357"]);
     return out;
   }
   function factsSection(out) {
@@ -1043,7 +1045,7 @@
       [L("Thuộc", "Part of"), L("Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital")],
       [L("Nhóm đơn vị", "Unit group"), tr(g.groupLabel)],
     ];
-    facts.push([L("Tổng đài, cấp cứu 24/24", "Switchboard, emergency 24/7"), "0296 3562 357"]);
+    facts.push([L("Tổng đài bệnh viện 24/24", "Hospital switchboard 24/7"), "0296 3562 357"]);
     facts.push([L("Liên hệ công tác", "Administrative contact"), "0296 3562 678"]);
     pageView.appendChild(factsSection(stdFacts(u.page, tr(g.groupLabel), facts)));
     if (u.page === "dieu-duong" && DATA.pages.about) {
