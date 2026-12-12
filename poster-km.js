@@ -468,3 +468,26 @@ Object.assign(window.PULSE_POSTERS_KM, {
     "caption": "ផ្ទាំងសង្ខេប៖ រលាកលំពែងស្រួចស្រាវ៖ ពេលណាឈឺពោះត្រូវទៅសង្គ្រោះបន្ទាន់"
   }
 });
+
+Object.assign(window.PULSE_POSTERS_KM, {
+  "img/gdsk/benh-thuong-gap/vay-nen-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/vay-nen.webp",
+    "thumb": "img/gdsk/posters-km-20261212/vay-nen-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺស្បែកស្រកា (Psoriasis)"
+  },
+  "img/gdsk/benh-thuong-gap/kho-mat-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/kho-mat.webp",
+    "thumb": "img/gdsk/posters-km-20261212/kho-mat-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ភ្នែកស្ងួត"
+  },
+  "img/gdsk/benh-thuong-gap/gay-xuong-don-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/gay-xuong-don.webp",
+    "thumb": "img/gdsk/posters-km-20261212/gay-xuong-don-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បាក់ឆ្អឹងដងកាំបិត"
+  },
+  "img/gdsk/benh-thuong-gap/gay-xuong-suon-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/gay-xuong-suon.webp",
+    "thumb": "img/gdsk/posters-km-20261212/gay-xuong-suon-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បាក់ឆ្អឹងជំនី"
+  }
+});
