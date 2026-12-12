@@ -1715,12 +1715,11 @@
           en:"The Nursing Department runs continuing education, training and practical skills assessments to improve patient care.",
           km:"ផ្នែកគិលានុបដ្ឋាករៀបចំការបណ្តុះបណ្តាលបន្ត វគ្គបំប៉នជំនាញ និងការវាយតម្លៃជំនាញអនុវត្ត ដើម្បីលើកកម្ពស់គុណភាពថែទាំអ្នកជំងឺ។"
         },
-        sections: page.sections.filter(function(s){
-          return !/^(Nghiên cứu khoa học|Sáng kiến cải tiến)/.test(s.h.vi);
-        })
+        sections: page.sections.slice(0,1)
       });
     }
     if (name === "daotao-hanh-nghe") {
+      var framework = kmTrainingPage(DATA.pages.daotao).sections.slice(1,9);
       page = {
         title: {vi:"Thực hành để đề nghị cấp giấy phép hành nghề",en:"Supervised practice for a licence application",km:"ការអនុវត្តក្រោមការណែនាំ ដើម្បីស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈ"},
         intro: {
@@ -1734,10 +1733,15 @@
               en:"Contact the Nursing Department to ask about practice scope, admission conditions and application documents. This page is not an intake announcement or confirmation of eligibility for a licence.",
               km:"បើចង់ស្វែងយល់អំពីការអនុវត្ត សូមទាក់ទងផ្នែកគិលានុបដ្ឋាក ដើម្បីសាកសួរអំពីវិសាលភាពអនុវត្ត លក្ខខណ្ឌទទួល និងឯកសារដាក់ពាក្យ។ ទំព័រនេះមិនមែនជាសេចក្តីជូនដំណឹងអំពីការទទួលអ្នកហាត់ការ ឬការបញ្ជាក់ថាមានសិទ្ធិទទួលអាជ្ញាបណ្ណទេ។"},
            link:"#/privacy",linkLabel:{vi:"Thông tin liên hệ",en:"Contact information",km:"ព័ត៌មានទំនាក់ទំនង"}},
+          {h:{vi:"Khung chương trình thực hành",en:"Clinical practice curriculum",km:"គ្រោងកម្មវិធីអនុវត្តគ្លីនិក"},
+           p:{vi:"Khung dưới đây trình bày nội dung và số giờ của từng chuyên đề theo kế hoạch bệnh viện. Các số giờ này không phải thời gian thực hành để đề nghị cấp giấy phép hành nghề.",
+              en:"This framework lists the topics and hours in the hospital training plan. The listed hours are not the supervised practice period for a licence application.",
+              km:"គ្រោងខាងក្រោមបង្ហាញប្រធានបទ និងចំនួនម៉ោងនីមួយៗតាមផែនការមន្ទីរពេទ្យ។ ចំនួនម៉ោងទាំងនេះមិនមែនជារយៈពេលអនុវត្តសម្រាប់ស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈទេ។"}}
+        ].concat(framework, [
           {h:{vi:"Văn bản tham khảo",en:"Reference",km:"ឯកសារយោង"},
            link:"https://vanban.chinhphu.vn/?classid=1&docid=209491&orggroupid=2&pageid=27160",
            linkLabel:{vi:"Nghị định 96/2023/NĐ-CP trên Cổng Thông tin điện tử Chính phủ",en:"Decree 96/2023/NĐ-CP on the Government portal",km:"អនុក្រឹត្យលេខ 96/2023/NĐ-CP នៅលើគេហទំព័ររដ្ឋាភិបាលវៀតណាម"}}
-        ]
+        ])
       };
     }
     if (name === "hoidap" && state.lang === "km") {
@@ -1796,9 +1800,9 @@
       tabNav.appendChild(internal);tabNav.appendChild(lic);pageView.appendChild(tabNav);
       if(isInternal) pageView.appendChild(el("section",{class:"page-section"},[
         el("h2",{text:chooseCopy("Đào tạo nội bộ","In-service training","ការបណ្តុះបណ្តាលផ្ទៃក្នុង")}),
-        el("p",{text:chooseCopy("Tập huấn, sinh hoạt chuyên môn và danh mục thực hành lâm sàng theo kế hoạch bệnh viện. Số giờ dưới đây là thời lượng từng nội dung đào tạo, không phải thời gian thực hành để đề nghị cấp giấy phép hành nghề.",
-          "Workshops, professional development and clinical practice topics in the hospital training plan. Hours below are for the listed modules, not the supervised practice period for a licence application.",
-          "វគ្គបំប៉នជំនាញ សកម្មភាពវិជ្ជាជីវៈ និងបញ្ជីប្រធានបទអនុវត្តគ្លីនិកតាមផែនការមន្ទីរពេទ្យ។ ចំនួនម៉ោងខាងក្រោមជារយៈពេលនៃមេរៀននីមួយៗ មិនមែនជារយៈពេលអនុវត្តសម្រាប់ស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈទេ។")})
+        el("p",{text:chooseCopy("Tập huấn, sinh hoạt chuyên môn và đánh giá kỹ năng thực hành theo kế hoạch bệnh viện.",
+          "Workshops, professional development and practical skills assessments in the hospital training plan.",
+          "វគ្គបំប៉នជំនាញ សកម្មភាពវិជ្ជាជីវៈ និងការវាយតម្លៃជំនាញអនុវត្តតាមផែនការមន្ទីរពេទ្យ។")})
       ]));
     }
     var lk = name === "privacy";
