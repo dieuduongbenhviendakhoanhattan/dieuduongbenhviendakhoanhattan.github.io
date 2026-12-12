@@ -1765,7 +1765,7 @@
     if (name === "cai-tien-chat-luong") {
       var qualitySource = page.sections[0];
       var initiatives = kmTrainingPage(DATA.pages.daotao).sections.find(function(s){ return s.h.vi === "Sáng kiến cải tiến"; });
-      var sectionTitle = {vi:"Sáng kiến cải tiến chất lượng", en:"Quality improvement initiatives", km:"គំនិតផ្តួចផ្តើមកែលម្អគុណភាព"};
+      var sectionTitle = {vi:"Sáng kiến", en:"Initiatives", km:"គំនិតផ្តួចផ្តើម"};
       var proj = {h:{vi:"Đề án",en:"Projects",km:"គម្រោង"},items:{}};
       var measures = {h:{vi:"Theo dõi chất lượng",en:"Quality monitoring",km:"ការតាមដានគុណភាព"},items:{}};
       ["vi","en","km"].forEach(function(l) {
