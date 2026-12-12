@@ -455,3 +455,16 @@ window.PULSE_POSTERS_KM["poster-phong-te-nga-dien-thoai-noi-bo.webp"] = {
   thumb: "km-thumb-phong-te-nga-dien-thoai-noi-bo.webp",
   caption: "ផ្ទាំងសង្ខេប៖ ការពារការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ"
 };
+
+Object.assign(window.PULSE_POSTERS_KM, {
+  "img/gdsk/benh-thuong-gap/phu-phoi-va-qua-tai-dich-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/phu-phoi-va-qua-tai-dich.webp",
+    "thumb": "img/gdsk/posters-km-20261212/phu-phoi-va-qua-tai-dich-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សង្ស័យហើមសួតស្រួចស្រាវ៖ សម្គាល់ការដកដង្ហើមពិបាកដែលមានគ្រោះថ្នាក់"
+  },
+  "img/gdsk/benh-thuong-gap/viem-tuy-cap-vi.webp": {
+    "img": "img/gdsk/posters-km-20261212/viem-tuy-cap.webp",
+    "thumb": "img/gdsk/posters-km-20261212/viem-tuy-cap-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកលំពែងស្រួចស្រាវ៖ ពេលណាឈឺពោះត្រូវទៅសង្គ្រោះបន្ទាន់"
+  }
+});
