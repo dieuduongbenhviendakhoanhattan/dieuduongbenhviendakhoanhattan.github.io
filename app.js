@@ -362,6 +362,17 @@
   function fold(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d"); }
   function foldMatch(q, texts) {
     if (!q) return 1;
+    if (/[\u1780-\u17ff]/.test(q)) {
+      var cleanKm = function (s) {
+        return String(s || "").toLowerCase().normalize("NFC").replace(/[\u200b-\u200d\u2060\ufeff]/g, "")
+          .replace(/ទើបនឹងកើត/g, "ទើបកើត");
+      };
+      var queryKm = cleanKm(q).trim().split(/\s+/).filter(Boolean);
+      var fieldsKm = texts.map(cleanKm);
+      return queryKm.filter(function (w) {
+        return fieldsKm.some(function (s) { return s.indexOf(w) !== -1; });
+      }).length;
+    }
     var raw = texts.join(" ").toLowerCase(), tokR = raw.split(/[^\p{L}\p{N}]+/u), tokF = fold(raw).split(/[^a-z0-9]+/);
     return q.toLowerCase().split(/\s+/).filter(Boolean).filter(function (w) {
       var toks = fold(w) === w ? tokF : tokR;
@@ -1657,6 +1668,13 @@
       "nghien-cuu-khoa-hoc": { from: "daotao", title: { vi: "Nghiên cứu khoa học", en: "Scientific research", km: "ការស្រាវជ្រាវវិទ្យាសាស្ត្រ" }, keep: ["Nghiên cứu khoa học"] }
     }[name];
     var page = kmProfessionalPage(DATA.pages[name], name);
+    if (name === "hoidap" && state.lang === "km") {
+      var faq = {"title":"សំណួរ និងចម្លើយ","intro":"សំណួរដែលអ្នកជំងឺ និងក្រុមគ្រួសារតែងសួរផ្នែកគិលានុបដ្ឋាក។ ទំព័រនេះមិនផ្ដល់យោបល់អំពីករណីជំងឺជាក់លាក់ទេ។ បើត្រូវការ សូមមកពិនិត្យនៅមន្ទីរពេទ្យ។","sections":[{"h":"តើខ្ញុំត្រូវហៅលេខណាដើម្បីទាក់ទងមន្ទីរពេទ្យ?","p":"លេខទូរសព្ទកណ្ដាលរបស់មន្ទីរពេទ្យ ២៤ ម៉ោងក្នុងមួយថ្ងៃ៖ 0296 3562 357។ បើត្រូវការសង្គ្រោះបន្ទាន់ផ្នែកវេជ្ជសាស្ត្រ សូមហៅលេខ 115។ ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល ញ៉ាត់តឹន ទទួលអ្នកជំងឺ ២៤ ម៉ោងក្នុងមួយថ្ងៃ។ លេខទំនាក់ទំនងសម្រាប់កិច្ចការ៖ 0296 3562 678។"},{"h":"បើអ្នកជំងឺមានសញ្ញាធ្ងន់ធ្ងរនៅផ្ទះ តើត្រូវធ្វើអ្វី?","p":"សូមទៅផ្នែកសង្គ្រោះបន្ទាន់ដែលនៅជិតបំផុត។ ក្នុងករណីសង្គ្រោះបន្ទាន់នៅក្រៅមន្ទីរពេទ្យ សូមហៅលេខ 115។ កុំរង់ចាំ ឬប្រើថ្នាំបន្ថែមដោយខ្លួនឯង។"},{"h":"តើផ្នែកគិលានុបដ្ឋាកធ្វើការម៉ោងណា?","p":"សូមទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ 0296 3562 357 ដើម្បីសួរអំពីម៉ោងធ្វើការរបស់ផ្នែកគិលានុបដ្ឋាក។ បើកំពុងសម្រាកនៅមន្ទីរពេទ្យ ហើយត្រូវការជំនួយ សូមប្រាប់គិលានុបដ្ឋាកប្រចាំការ។"},{"h":"តើខ្ញុំអាចផ្ដល់មតិអំពីការថែទាំដោយរបៀបណា?","p":"សូមនិយាយជាមួយគិលានុបដ្ឋាកប្រធានផ្នែក ប្រើប្រអប់មតិយោបល់ ផ្ដល់មតិតាមក្រុមប្រឹក្សាអ្នកជំងឺ ឬហៅលេខ 0296 3562 357 ហើយសុំទាក់ទងផ្នែកគិលានុបដ្ឋាក។ មតិយោបល់នឹងត្រូវបានកត់ត្រា និងឆ្លើយតប។"},{"h":"តើប្រើកូដ QR លើខិត្តប័ណ្ណ ឬផ្ទាំងផ្សព្វផ្សាយយ៉ាងដូចម្តេច?","p":"បើកកាមេរ៉ាទូរសព្ទ តម្រង់ទៅកូដ QR ហើយចុចតំណដែលលេចឡើង ដើម្បីអានអត្ថបទអប់រំសុខភាពលើគេហទំព័រនេះ។ មិនចាំបាច់ដំឡើងកម្មវិធីទេ។"},{"h":"តើខ្ញុំអាចដឹងព័ត៌មានអំពីជំងឺ និងការថែទាំរបស់ខ្ញុំបានទេ?","p":"បាន។ អ្នកជំងឺមានសិទ្ធិទទួលព័ត៌មានអំពីស្ថានភាពជំងឺ ការព្យាបាល និងការថែទាំ។ សូមសួរគ្រូពេទ្យ ឬគិលានុបដ្ឋាកដែលទទួលបន្ទុក។"},{"h":"តើត្រូវចូលគណនីដើម្បីអានអត្ថបទទេ?","p":"មិនចាំបាច់ចូលគណនីដើម្បីអានអត្ថបទអប់រំសុខភាពទេ។ បើមានជម្រើសចុះឈ្មោះទទួលព័ត៌មាន ឬឆ្លើយសំណួរ អ្នកអាចរំលង ហើយបន្តអានបាន។"},{"h":"បើខ្ញុំមានសំណួរផ្សេងទៀត?","p":"សូមហៅលេខ 0296 3562 357 ហើយសុំទាក់ទងផ្នែកគិលានុបដ្ឋាក។ ក្រុមការងារនឹងបន្ថែមសំណួរដែលមនុស្សសួរញឹកញាប់នៅលើទំព័រនេះ។"}]};
+      var faqKm = function(src, value) { return Object.assign({}, src, {km: value}); };
+      page = Object.assign({}, page, {title: faqKm(page.title, faq.title), intro: faqKm(page.intro, faq.intro), sections: page.sections.map(function(row, i) {
+        return Object.assign({}, row, {h: faqKm(row.h, faq.sections[i].h), p: faqKm(row.p, faq.sections[i].p)});
+      })});
+    }
     if (name === "nguoibenh" && state.lang === "km") {
       var kg = kmPatientGuide.guide;
       page = Object.assign({}, page, {intro: Object.assign({}, page.intro, {km: kg.intro}), sections: page.sections.map(function(s, i) {
