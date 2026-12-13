@@ -1095,7 +1095,7 @@
       var special = k === "noiquy" && rich && rich.noiquy;
       if (local && !special) items = local.items;
       var body = [];
-      var intro = (k === "noiquy" && rich && rich.noiquy) ? L("Nội quy của " + tr(hit.u.name) + ".", "") : blk.intro;
+      var intro = (k === "noiquy" && rich && rich.noiquy) ? (state.lang === "km" && code === "yhct" ? kmL("Nội quy của ") + tr(hit.u.name) + "។" : L("Nội quy của " + tr(hit.u.name) + ".", "")) : blk.intro;
       if (local && !special && local.intro) intro = local.intro;
       if (intro) body.push(el("p", { text: state.lang === "km" ? tr(intro) : intro }));
       body.push(el("ul", {}, items.map(function (x) { return telify(el("li"), state.lang === "km" ? tr(x) : x); })));
@@ -1135,7 +1135,7 @@
       sec.appendChild(el(ml ? "ol" : "ul", { class: "unit-gdsk-list" + (ml ? " unit-gdsk-ol" : "") }, list.map(function (tp, i) {
         var g = DATA.gdsk.groups[tp.group] || { color: "#0b4f9c" };
         var txt = el("span", { class: "unit-gdsk-txt" }, [el("span", { class: "unit-gdsk-title", text: (ml ? (i + 1) + ". " : "") + tr(tp.title) })]);
-        if (why[tp.slug]) txt.appendChild(el("span", { class: "unit-gdsk-why", text: why[tp.slug] }));
+        if (why[tp.slug]) txt.appendChild(el("span", { class: "unit-gdsk-why", text: state.lang === "km" ? tr(why[tp.slug]) : why[tp.slug] }));
         if (ml && tp.khoa && tp.khoa !== name) txt.appendChild(el("span", { class: "unit-gdsk-shared", text: state.lang === "km" ? kmL("Bài dùng chung · ") + tr(tp.khoa) : L("Bài dùng chung · " + tp.khoa, "Shared · " + tp.khoa) }));
         var a = el("a", { href: "#/gdsk/" + tp.slug, style: "--c:" + g.color }, [el("span", { class: "unit-gdsk-ico" }), txt]);
         a.firstChild.innerHTML = gIcon(tp.icon, 22);
