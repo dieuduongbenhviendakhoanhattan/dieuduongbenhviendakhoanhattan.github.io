@@ -1028,7 +1028,7 @@
     var loc = X.vitri;
     if (loc && typeof loc === "object") loc = loc["label-" + state.lang] || loc["label-vi"];
     out.push(take(/^Vị trí/) || [L("Vị trí", "Location"), loc || PEND()]);
-    if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), X.giuong || PEND()]);
+    if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), (state.lang === "km" ? tr(X.giuong) : X.giuong) || PEND()]);
     unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
     if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), DATA.phongkham.gio];
@@ -1092,8 +1092,8 @@
       var body = [];
       var intro = (k === "noiquy" && rich && rich.noiquy) ? L("Nội quy của " + tr(hit.u.name) + ".", "") : blk.intro;
       if (local && !special && local.intro) intro = local.intro;
-      if (intro) body.push(el("p", { text: intro }));
-      body.push(el("ul", {}, items.map(function (x) { return telify(el("li"), x); })));
+      if (intro) body.push(el("p", { text: state.lang === "km" ? tr(intro) : intro }));
+      body.push(el("ul", {}, items.map(function (x) { return telify(el("li"), state.lang === "km" ? tr(x) : x); })));
       if (k === "noiquy" && H.rieng[code]) {
         body.push(el("p", { class: "unit-guide-sub", text: state.lang === "km" ? kmL("Lưu ý riêng tại ") + tr(hit.u.name) : L("Lưu ý riêng tại " + tr(hit.u.name), "Unit-specific notes") }));
         body.push(el("ul", {}, (code === "xet-nghiem" && window.PULSE_LAB_UPDATE ? [labText(window.PULSE_LAB_UPDATE.copy[6])] : H.rieng[code]).map(function (x) { return telify(el("li"), state.lang === "km" ? tr(x) : x); })));
@@ -1125,7 +1125,7 @@
     var list = unitGdskList(name), ml = mucluc(name);
     var why = {}; if (ml) ml.items.forEach(function (it) { why[it.slug] = it.why; });
     var sec = el("section", { class: "page-section unit-gdsk" }, [el("h2", { text: ml ? L("Mục lục bài giáo dục sức khỏe của " + (/^Khoa /.test(name) ? "khoa" : "đơn vị"), "Health education index") : L("Bài giáo dục sức khỏe của đơn vị", "Health education articles from this unit") })]);
-    if (ml) sec.appendChild(el("p", { class: "unit-guide-hint", text: ml.intro || L("Sắp xếp theo bệnh, tình trạng thường gặp tại đơn vị trước. Bài dùng chung là bài của khoa khác, được đưa vào vì liên quan đến người bệnh của đơn vị.", "Ordered by the conditions most common in this unit. Shared articles come from other departments.") }));
+    if (ml) sec.appendChild(el("p", { class: "unit-guide-hint", text: (state.lang === "km" ? tr(ml.intro) : ml.intro) || L("Sắp xếp theo bệnh, tình trạng thường gặp tại đơn vị trước. Bài dùng chung là bài của khoa khác, được đưa vào vì liên quan đến người bệnh của đơn vị.", "Ordered by the conditions most common in this unit. Shared articles come from other departments.") }));
     if (list.length) {
       sec.appendChild(el(ml ? "ol" : "ul", { class: "unit-gdsk-list" + (ml ? " unit-gdsk-ol" : "") }, list.map(function (tp, i) {
         var g = DATA.gdsk.groups[tp.group] || { color: "#0b4f9c" };
