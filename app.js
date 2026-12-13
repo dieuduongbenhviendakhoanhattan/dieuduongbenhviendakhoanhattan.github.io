@@ -1454,13 +1454,13 @@
         return value;
       }
       artBlocks(u, warningCopy(art.urgent.blocks));
-      if (tp.viFirst) {
+      if (tp.viFirst || (state.lang === "en" && art.link115 === true)) {
         u.querySelectorAll("p").forEach(function (paragraph) {
           var text = paragraph.textContent;
           if (!/\b115\b/.test(text)) return;
           paragraph.textContent = "";
           text.split(/(\b115\b)/).forEach(function (part) {
-            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
+            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": state.lang === "en" && art.link115 === true ? "Call emergency services 115" : (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
             else if (part) paragraph.appendChild(document.createTextNode(part));
           });
         });
