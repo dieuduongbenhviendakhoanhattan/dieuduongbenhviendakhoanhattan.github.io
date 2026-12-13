@@ -463,9 +463,9 @@
     if (!Object.prototype.hasOwnProperty.call(gdskUnitSlogans, code)) return null;
     return el("p", {
       class: "unit-slogan",
-      lang: "vi",
+      lang: state.lang === "km" && code === "cdha" ? "km" : "vi",
       style: "white-space: pre-line; overflow-wrap: anywhere; border-inline-start: 4px solid var(--brand, #0b4f9c); padding: .45rem .8rem; font-weight: 700; line-height: 1.5;",
-      text: gdskUnitSlogans[code]
+      text: state.lang === "km" && code === "cdha" ? tr(gdskUnitSlogans[code]) : gdskUnitSlogans[code]
     });
   }
   function unitStaffRows(code, rich) {
@@ -1037,6 +1037,10 @@
     var tong = take(/^Tổng đài bệnh viện 24\/24$|^Hospital switchboard 24\/7$|^លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង$/);
     rest.forEach(function (f) { if (!/^(Thuộc|Nhóm đơn vị)$/.test(f[0])) out.push(f); });
     out.push(tong || [L("Tổng đài bệnh viện 24/24", "Hospital switchboard 24/7"), "0296 3562 357"]);
+    if (code === "cdha" && state.lang === "km") {
+      var cdha = window.PULSE_CDHA_KM_FACTS || {};
+      return out.map(function (row) { return row.map(function (value) { return cdha[value] || value; }); });
+    }
     if (code === "phu-san" && state.lang === "km") {
       var ob = window.PULSE_OB_KM_FACTS || {};
       return out.map(function (row) { return row.map(function (value) { return ob[value] || value; }); });
