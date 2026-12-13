@@ -667,3 +667,106 @@ Object.assign(window.PULSE_POSTERS_KM, {
     "caption": "ផ្ទាំងសង្ខេប៖ រន្ធតភ្ជាប់ជិតរន្ធគូថ"
   }
 });
+
+Object.assign(window.PULSE_POSTERS_KM, {
+  "img/gdsk/benh-thuong-gap/may-day-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/may-day.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/may-day-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ កន្ទួលត្រអាក៖ ពេលណាត្រូវហៅលេខ 115?"
+  },
+  "img/gdsk/benh-thuong-gap/viem-da-tiep-xuc-di-ung-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/viem-da-tiep-xuc-di-ung.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/viem-da-tiep-xuc-di-ung-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកស្បែកដោយអាឡែស៊ីពេលប៉ះសារធាតុ៖ រកមូលហេតុនៃកន្ទួល"
+  },
+  "img/gdsk/benh-thuong-gap/viem-da-mu-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/viem-da-mu.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/viem-da-mu-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្បែកមានគ្រាប់ខ្ទុះ៖ ការថែទាំដំបូង និងពេលត្រូវទៅពេទ្យ"
+  },
+  "img/gdsk/benh-thuong-gap/san-ngua-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/san-ngua.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/san-ngua-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ គ្រាប់កន្ទួលរមាស់៖ វិធីថែទាំស្បែក និងពេលត្រូវទៅពេទ្យ"
+  },
+  "img/gdsk/benh-thuong-gap/benh-tim-thieu-mau-cuc-bo-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/benh-tim-thieu-mau-cuc-bo.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/benh-tim-thieu-mau-cuc-bo-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺបេះដូងខ្វះឈាម៖ របៀបសម្គាល់អាការៈឈឺទ្រូងដោយសារបេះដូងខ្វះឈាម"
+  },
+  "img/gdsk/benh-thuong-gap/chong-mat-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/chong-mat.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/chong-mat-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ វិលមុខ៖ ធ្វើដូចម្តេចឱ្យមានសុវត្ថិភាព និងពេលត្រូវរកជំនួយ"
+  },
+  "img/gdsk/benh-thuong-gap/nhiem-trung-huyet-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/nhiem-trung-huyet.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/nhiem-trung-huyet-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ សង្ស័យជំងឺសេបស៊ីស៖ ស្គាល់សញ្ញាសង្គ្រោះបន្ទាន់"
+  },
+  "img/gdsk/benh-thuong-gap/hep-bao-quy-dau-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/hep-bao-quy-dau.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/hep-bao-quy-dau-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្បែកគ្របក្បាលលិង្គតឹង៖ ពេលណាត្រូវតាមដាន និងពេលណាត្រូវទៅពិនិត្យ?"
+  },
+  "img/gdsk/benh-thuong-gap/lao-mang-phoi-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/lao-mang-phoi.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/lao-mang-phoi-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរបេងស្រោមសួត៖ សញ្ញាដែលត្រូវទៅពេទ្យ និងការតាមដានការព្យាបាល"
+  },
+  "img/gdsk/benh-thuong-gap/chan-thuong-dau-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/chan-thuong-dau.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/chan-thuong-dau-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ របួសក្បាល៖ សញ្ញាសង្គ្រោះបន្ទាន់ និងអ្វីដែលត្រូវតាមដាន"
+  },
+  "img/gdsk/benh-thuong-gap/ap-xe-da-va-nhot-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/ap-xe-da-va-nhot.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/ap-xe-da-va-nhot-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ អាប់សែលើស្បែក និងបូស៖ របៀបថែទាំ និងពេលត្រូវទៅពេទ្យ"
+  },
+  "img/gdsk/benh-thuong-gap/duc-bao-sau-the-thuy-tinh-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/duc-bao-sau-the-thuy-tinh.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/duc-bao-sau-the-thuy-tinh-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្រទាប់ខាងក្រោយដែលទ្រកែវភ្នែកសិប្បនិម្មិតឡើងស្រអាប់៖ ហេតុអ្វីមើលព្រិលវិញក្រោយវះកាត់ភ្នែកឡើងបាយ?"
+  },
+  "img/gdsk/benh-thuong-gap/viem-loet-giac-mac-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/viem-loet-giac-mac.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/viem-loet-giac-mac-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការរលាក និងដំបៅកញ្ចក់ភ្នែក៖ សម្គាល់ឱ្យបានឆាប់ ដើម្បីការពារចក្ខុវិស័យ"
+  },
+  "img/gdsk/benh-thuong-gap/glocom-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/glocom.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/glocom-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺទឹកដក់ក្នុងភ្នែក (Glaucoma)៖ ស្គាល់សញ្ញាបន្ទាន់ និងការពារចក្ខុវិស័យ"
+  },
+  "img/gdsk/benh-thuong-gap/ap-xe-rang-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/ap-xe-rang.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/ap-xe-rang-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បូសធ្មេញ៖ ពេលណាត្រូវទៅពិនិត្យភ្លាមៗ?"
+  },
+  "img/gdsk/benh-thuong-gap/chan-rang-con-sot-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/chan-rang-con-sot.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/chan-rang-con-sot-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ឫសធ្មេញដែលនៅសល់៖ ពេលត្រូវទៅជួបពេទ្យធ្មេញ"
+  },
+  "img/gdsk/benh-thuong-gap/loan-nang-khop-thai-duong-ham-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/loan-nang-khop-thai-duong-ham.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/loan-nang-khop-thai-duong-ham-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បញ្ហាសន្លាក់ថ្គាម និងសាច់ដុំទំពារ"
+  },
+  "img/gdsk/benh-thuong-gap/nang-nguon-goc-rang-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/nang-nguon-goc-rang.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/nang-nguon-goc-rang-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ថង់គីសនៅឆ្អឹងថ្គាមដែលទាក់ទងនឹងធ្មេញ៖ ហេតុអ្វីត្រូវពិនិត្យ"
+  },
+  "img/gdsk/benh-thuong-gap/viem-loi-va-nha-chu-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/viem-loi-va-nha-chu.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/viem-loi-va-nha-chu-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកអញ្ចាញធ្មេញ និងរលាកជាលិកាទ្រទ្រង់ធ្មេញ"
+  },
+  "img/gdsk/benh-thuong-gap/viem-tuy-rang-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213-final/viem-tuy-rang.webp",
+    "thumb": "img/gdsk/posters-km-20261213-final/viem-tuy-rang-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកបណ្តូលធ្មេញ៖ កុំរង់ចាំរហូតដល់មុខហើម"
+  }
+});
