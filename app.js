@@ -851,21 +851,22 @@
   }
 
   function unitGdskList(name) { return unitTopics(name); }
+  function outpatientKm(s) { return state.lang === "km" ? tr(s) : s; }
   function pkGuide() {
     var P = DATA.phongkham;
     return el("section", { class: "page-section pk-guide" }, [
       el("h2", { text: L("Hướng dẫn khi đi khám", "Visiting the clinic") }),
-      el("ul", {}, P.huongdan.map(function (x) { return telify(el("li"), x); })),
-      el("p", { class: "unit-guide-hint", text: L("Giờ khám: ", "Hours: ") + P.gio }),
+      el("ul", {}, P.huongdan.map(function (x) { return telify(el("li"), outpatientKm(x)); })),
+      el("p", { class: "unit-guide-hint", text: L("Giờ khám: ", "Hours: ") + outpatientKm(P.gio) }),
     ].filter(Boolean));
   }
   function pkList() {
     var P = DATA.phongkham;
     return el("section", { class: "page-section pk-list-sec" }, [
       el("h2", { text: L("Phòng khám chuyên khoa (" + P.items.length + ")", "Specialty clinics") }),
-      el("p", { class: "unit-guide-hint", text: P.intro }),
+      el("p", { class: "unit-guide-hint", text: outpatientKm(P.intro) }),
       el("ul", { class: "pk-list" }, P.items.map(function (x) {
-        return el("li", { class: "pk-li" }, [el("a", { href: "#/phong-kham/" + x.slug }, [el("span", { class: "pk-name", text: x.name })])]);
+        return el("li", { class: "pk-li" }, [el("a", { href: "#/phong-kham/" + x.slug }, [el("span", { class: "pk-name", text: outpatientKm(x.name) })])]);
       })),
     ]);
   }
@@ -874,21 +875,21 @@
     var B = DATA.buongkham;
     var sec = el("section", { class: "page-section bk-sec" }, [
       el("h2", { text: L("Danh sách buồng khám, cận lâm sàng", "Clinic and test rooms") }),
-      el("p", { class: "unit-guide-hint", text: L("BK: buồng khám. ", "BK: consultation room. ") + B.note })]);
+      el("p", { class: "unit-guide-hint", text: L("BK: buồng khám. ", "BK: consultation room. ") + outpatientKm(B.note) })]);
     sec.appendChild(el("p", { class: "bk-all" }, [document.createTextNode(L("Mọi người bệnh nên đọc: ", "For every patient: ")),
       el("a", { href: "#/gdsk/cac-buoc-di-kham-benh", text: L("Các bước đi khám bệnh", "Steps for an outpatient visit") }), document.createTextNode(" · "),
       el("a", { href: "#/gdsk/an-toan-nguoi-benh", text: L("An toàn người bệnh", "Patient safety") })]));
-    var q = el("input", { type: "search", class: "bk-search", placeholder: L("Tìm phòng hoặc bệnh: nhi, siêu âm, gout…", "Search rooms…"), "aria-label": L("Tìm buồng khám", "Search rooms") });
+    var q = el("input", { type: "search", class: "bk-search", placeholder: chooseCopy("Tìm phòng hoặc bệnh: nhi, siêu âm, gout…", "Search rooms…", "ស្វែងរកលេខបន្ទប់ ឈ្មោះបន្ទប់ ឬជំងឺ"), "aria-label": L("Tìm buồng khám", "Search rooms") });
     sec.appendChild(q);
     var groups = B.khu.map(function (k) {
       var lis = k.rooms.map(function (r) {
         var tps = (r[2] || []).map(function (sl) { return DATA.gdsk.topics.filter(function (t) { return t.slug === sl; })[0]; }).filter(Boolean);
-        var body = [el("span", { class: "bk-name", text: r[1] })];
+        var body = [el("span", { class: "bk-name", text: outpatientKm(r[1]) })];
         if (tps.length) body.push(el("details", { class: "bk-gdsk" }, [el("summary", { text: L("Bài giáo dục sức khỏe (" + tps.length + ")", "Health education (" + tps.length + ")") }),
           el("ul", {}, tps.map(function (t) { return el("li", {}, [el("a", { href: "#/gdsk/" + t.slug, text: tr(t.title) })]); }))]));
         var li = el("li", {}, [el("span", { class: "bk-code", text: r[0] }), el("div", { class: "bk-body" }, body)]);
-        li._t = (r[0] + " " + r[1] + " " + tps.map(function (t) { return tr(t.title); }).join(" ")).toLowerCase(); return li; });
-      var g = el("div", { class: "bk-khu" }, [el("h3", { text: k.name }), el("ul", { class: "bk-list" }, lis)]); g._lis = lis; return g;
+        li._t = (r[0] + " " + r[1] + (state.lang === "km" ? " " + outpatientKm(r[1]) : "") + " " + tps.map(function (t) { return tr(t.title); }).join(" ")).toLowerCase(); return li; });
+      var g = el("div", { class: "bk-khu" }, [el("h3", { text: outpatientKm(k.name) }), el("ul", { class: "bk-list" }, lis)]); g._lis = lis; return g;
     });
     groups.forEach(function (g) { sec.appendChild(g); });
     var none = el("p", { class: "bk-none", text: L("Không tìm thấy phòng phù hợp. Gọi 0296 3562 357 để được hướng dẫn.", "No match. Call 0296 3562 357.") }); none.hidden = true; sec.appendChild(none);
@@ -904,8 +905,8 @@
     pageView.textContent = ""; pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#/khoa/kham-benh", text: L("← Khoa Khám bệnh", "← Outpatient department") }));
     pageView.appendChild(el("span", { class: "tag", style: "--c:#0b4f9c", text: L("Phòng khám", "Clinic") }));
-    pageView.appendChild(el("h1", { class: "page-title", text: x.name }));
-    pageView.appendChild(el("p", { class: "page-intro", text: L("Thuộc Khoa Khám bệnh, Bệnh viện Đa khoa Nhật Tân. Giờ khám: ", "Outpatient department, Nhat Tan General Hospital. Hours: ") + P.gio + "." }));
+    pageView.appendChild(el("h1", { class: "page-title", text: outpatientKm(x.name) }));
+    pageView.appendChild(el("p", { class: "page-intro", text: L("Thuộc Khoa Khám bệnh, Bệnh viện Đa khoa Nhật Tân. Giờ khám: ", "Outpatient department, Nhat Tan General Hospital. Hours: ") + outpatientKm(P.gio) + "." }));
     pageView.appendChild(pkGuide());
     var tps = x.topics.map(function (s) { return DATA.gdsk.topics.filter(function (t) { return t.slug === s; })[0]; }).filter(Boolean);
     pageView.appendChild(el("section", { class: "page-section unit-gdsk" }, [el("h2", { text: L("Bài giáo dục sức khỏe nên đọc", "Health education articles") }),
@@ -913,10 +914,10 @@
     var hit = unitByCode(x.khoa);
     if (hit && x.khoa !== "kham-benh") pageView.appendChild(el("p", { class: "unit-also" }, [document.createTextNode(L("Điều trị nội trú liên quan: ", "Related inpatient department: ")), el("a", { href: "#/khoa/" + x.khoa, text: tr(hit.u.name) })]));
     pageView.appendChild(el("section", { class: "page-section khoa-qr" }, [el("h2", { text: L("Mã QR của phòng khám", "Clinic QR code") }),
-      el("img", { src: "img/qr/pk-" + x.slug + ".png?v=20261130a", alt: L("Mã QR ", "QR code ") + x.name, loading: "lazy", width: "280" }),
+      el("img", { src: "img/qr/pk-" + x.slug + ".png?v=20261130a", alt: L("Mã QR ", "QR code ") + outpatientKm(x.name), loading: "lazy", width: "280" }),
       el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
       el("p", { text: L("Dán tại cửa phòng khám; người bệnh quét để xem thông tin phòng khám và đọc bài giáo dục sức khỏe.", "Posted at the clinic door.") })]));
-    document.title = x.name + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
+    document.title = outpatientKm(x.name) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
   // Trợ lý gợi ý chọn phòng khám: chạy trong trình duyệt, không lưu, không gửi dữ liệu.
@@ -940,7 +941,7 @@
     }
     function step(n, title, body) { return el("section", { class: "page-section cpk-step" }, [el("h2", { text: n + ". " + title }), body]); }
     function card(x, why) {
-      return el("li", { class: "cpk-res" }, [el("strong", { text: x.name }), why ? el("span", { class: "cpk-why", text: why }) : null,
+      return el("li", { class: "cpk-res" }, [el("strong", { text: outpatientKm(x.name) }), why ? el("span", { class: "cpk-why", text: why }) : null,
         el("span", { class: "cpk-act" }, [el("a", { href: "#/phong-kham/" + x.slug, text: L("Xem phòng khám", "Clinic page") })])].filter(Boolean));
     }
     function draw() {
@@ -983,7 +984,7 @@
       var rsec = step(5, L("Phòng khám gợi ý cho bạn", "Suggested clinics"), el("div", {}, [
         el("ul", { class: "cpk-list" }, res.map(function (x, i) { var c = card(x, L("Phù hợp với: ", "Matches: ") + why[x.slug].join("; ")); if (!i) c.insertBefore(el("span", { class: "cpk-best", text: L("Phù hợp nhất", "Best match") }), c.firstChild); return c; })),
         telify(el("p", { class: "unit-guide-hint" }), L("Chưa chắc chắn? Gọi 0296 3562 357 hoặc hỏi Tổ Nhận bệnh để được tư vấn chọn phòng khám.", "Not sure? Call 0296 3562 357 for advice.")),
-        el("p", { class: "unit-guide-hint", text: L("Giờ khám: ", "Hours: ") + P.gio + L(". Mang theo căn cước công dân, thẻ BHYT hoặc VNeID.", ". Bring your ID and health insurance card.") })]));
+        el("p", { class: "unit-guide-hint", text: L("Giờ khám: ", "Hours: ") + outpatientKm(P.gio) + L(". Mang theo căn cước công dân, thẻ BHYT hoặc VNeID.", ". Bring your ID and health insurance card.") })]));
       rsec.classList.add("cpk-result-sec"); box.appendChild(rsec);
       if (!st.shown) { st.shown = 1; setTimeout(function () { rsec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 50); }
     }
@@ -1031,7 +1032,7 @@
     if (BED_UNITS.indexOf(code) >= 0) out.push(take(/^Giường/) || [L("Giường bệnh", "Beds"), (state.lang === "km" ? tr(X.giuong) : X.giuong) || PEND()]);
     unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
-    if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), DATA.phongkham.gio];
+    if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), outpatientKm(DATA.phongkham.gio)];
     out.push(hd || (X.hoatdong ? (state.lang === "km" ? X.hoatdong.map(tr) : [X.hoatdong[0], X.hoatdong[1]]) : [L("Hoạt động", "Hours"), PEND()]));
     var tong = take(/^Tổng đài bệnh viện 24\/24$|^Hospital switchboard 24\/7$|^លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង$/);
     rest.forEach(function (f) { if (!/^(Thuộc|Nhóm đơn vị)$/.test(f[0])) out.push(f); });
