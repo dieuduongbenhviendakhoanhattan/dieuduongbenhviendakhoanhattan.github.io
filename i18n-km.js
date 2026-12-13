@@ -755,3 +755,47 @@ Object.assign(window.PULSE_KM, {
   "Gãy cổ xương đùi, xương cánh tay, đầu dưới xương quay": "បាក់កឆ្អឹងភ្លៅ បាក់ឆ្អឹងដើមដៃ និងបាក់ចុងខាងក្រោមនៃឆ្អឹង Radius",
   "Người cao tuổi, sau gãy xương, liệt nửa người": "មនុស្សចាស់ អ្នកក្រោយបាក់ឆ្អឹង និងអ្នកខ្វិនមួយចំហៀងខ្លួន"
 });
+
+Object.assign(window.PULSE_KM, {
+  "Tập thể điều dưỡng Bộ phận Thận nhân tạo": "ក្រុមគិលានុបដ្ឋាកផ្នែកលាងឈាម",
+  "Video giới thiệu Bộ phận Thận nhân tạo (có lồng tiếng)": "វីដេអូណែនាំផ្នែកលាងឈាម (មានសំឡេងបកស្រាយ)",
+  "10 điều dưỡng: 3 đại học, 7 cao đẳng": "គិលានុបដ្ឋាក ១០ នាក់៖ កម្រិតបរិញ្ញាបត្រ ៣ នាក់ និងកម្រិតបរិញ្ញាបត្ររង ៧ នាក់",
+  "3 ca/ngày: Ca 1 (3g30 – 7g00); Ca 2 (7g30 – 11g00); Ca 3 (11g30 – 15g00). Nhân viên theo dõi người bệnh liên tục trong suốt ca lọc.": "៣ វេនក្នុងមួយថ្ងៃ៖ វេនទី ១ (03:30–07:00) វេនទី ២ (07:30–11:00) និងវេនទី ៣ (11:30–15:00)។ បុគ្គលិកតាមដានអ្នកជំងឺជាបន្តបន្ទាប់ពេញមួយវេនលាងឈាម។",
+  "Tiếp nhận, theo dõi, chăm sóc người bệnh suy thận cấp, suy thận mạn có chỉ định lọc máu.": "ទទួល តាមដាន និងថែទាំអ្នកជំងឺខ្សោយតម្រងនោមស្រួចស្រាវ ឬរ៉ាំរ៉ៃ ដែលមានការណែនាំឱ្យលាងឈាម។",
+  "Chạy thận nhân tạo chu kỳ (HD), lọc máu HDF Online và lọc máu cấp cứu theo chỉ định của bác sĩ.": "លាងឈាមតាមកាលកំណត់ (HD) លាងឈាមដោយ HDF Online និងលាងឈាមបន្ទាន់ តាមការណែនាំរបស់វេជ្ជបណ្ឌិត។",
+  "Phát hiện sớm, xử trí kịp thời tai biến trong lọc máu; bảo đảm an toàn người bệnh.": "រកឃើញផលវិបាកក្នុងពេលលាងឈាមឱ្យបានឆាប់ និងដោះស្រាយទាន់ពេល ដើម្បីធានាសុវត្ថិភាពអ្នកជំងឺ។",
+  "Quản lý, chăm sóc đường vào mạch máu (FAV, catheter tĩnh mạch trung tâm); kiểm soát nhiễm khuẩn và chất lượng nước RO.": "គ្រប់គ្រង និងថែទាំច្រកចូលសរសៃឈាម (FAV និងបំពង់សរសៃវ៉ែនកណ្ដាល) ព្រមទាំងត្រួតពិនិត្យការឆ្លងមេរោគ និងគុណភាពទឹក RO។",
+  "Tư vấn người bệnh tuân thủ điều trị, dinh dưỡng, kiểm soát dịch và phòng ngừa biến chứng.": "ផ្ដល់ការប្រឹក្សាដល់អ្នកជំងឺអំពីការអនុវត្តតាមការព្យាបាល អាហារូបត្ថម្ភ ការគ្រប់គ្រងជាតិទឹក និងការបង្ការផលវិបាក។",
+  "Chạy thận nhân tạo chu kỳ (HD) bằng hệ thống máy lọc máu hiện đại.": "លាងឈាមតាមកាលកំណត់ (HD) ដោយប្រើប្រព័ន្ធម៉ាស៊ីនលាងឈាមទំនើប។",
+  "Lọc máu cấp cứu; phối hợp đặt catheter tĩnh mạch trung tâm khi cần.": "លាងឈាមបន្ទាន់ និងសហការដាក់បំពង់សរសៃវ៉ែនកណ្ដាលនៅពេលចាំបាច់។",
+  "Chọc kim, chăm sóc, theo dõi đường vào mạch máu FAV; chăm sóc catheter lọc máu.": "ចាក់ម្ជុល ថែទាំ និងតាមដានច្រកចូលសរសៃឈាម FAV ព្រមទាំងថែទាំបំពង់លាងឈាម។",
+  "Kiểm soát thông số máy lọc máu, hệ thống xử lý nước RO và chất lượng dịch lọc.": "ត្រួតពិនិត្យការកំណត់របស់ម៉ាស៊ីនលាងឈាម ប្រព័ន្ធចម្រោះទឹក RO និងគុណភាពទឹកលាងឈាម។",
+  "Chăm sóc trước, trong và sau lọc máu: dấu hiệu sinh tồn, cân nặng, tình trạng dịch và các biểu hiện bất thường.": "ថែទាំមុន អំឡុងពេល និងក្រោយលាងឈាម៖ តាមដានសញ្ញាជីវិត ទម្ងន់ ស្ថានភាពជាតិទឹក និងសញ្ញាខុសធម្មតា។",
+  "Phát hiện sớm biến chứng: tụt huyết áp, tăng huyết áp, chuột rút, hạ đường huyết, tăng kali máu, phản ứng trong lọc máu.": "រកឃើញផលវិបាកឱ្យបានឆាប់៖ សម្ពាធឈាមធ្លាក់ ឬឡើង រមួលសាច់ដុំ ជាតិស្ករឈាមទាប ជាតិប៉ូតាស្យូមក្នុងឈាមខ្ពស់ និងប្រតិកម្មពេលលាងឈាម។",
+  "Chăm sóc toàn diện: phòng ngừa té ngã, kiểm soát nhiễm khuẩn, phòng ngừa sự cố y khoa.": "ថែទាំគ្រប់ជ្រុងជ្រោយ៖ បង្ការការដួល ត្រួតពិនិត្យការឆ្លងមេរោគ និងបង្ការឧបទ្ទវហេតុវេជ្ជសាស្ត្រ។",
+  "Bàn giao người bệnh giữa các ca đầy đủ, chính xác, rõ ràng; phối hợp bác sĩ xử trí cấp cứu kịp thời.": "ប្រគល់ព័ត៌មានអ្នកជំងឺរវាងវេនឱ្យបានគ្រប់ ត្រឹមត្រូវ និងច្បាស់លាស់ ព្រមទាំងសហការជាមួយវេជ្ជបណ្ឌិតដើម្បីសង្គ្រោះបន្ទាន់ឱ្យបានទាន់ពេល។",
+  "Tuân thủ lịch chạy thận, dùng thuốc đúng chỉ định, không tự ý bỏ buổi lọc máu.": "គោរពតាមកាលវិភាគលាងឈាម ប្រើថ្នាំតាមការណែនាំ និងកុំរំលងវេនលាងឈាមដោយខ្លួនឯង។",
+  "Bảo vệ đường vào mạch máu FAV, catheter; nhận biết dấu hiệu nhiễm khuẩn, tắc nghẽn.": "ការពារច្រកចូលសរសៃឈាម FAV និងបំពង់លាងឈាម ហើយស្គាល់សញ្ញានៃការឆ្លងមេរោគ ឬការស្ទះ។",
+  "Hình thức: tư vấn trực tiếp, sinh hoạt người bệnh, poster, tờ rơi.": "ទម្រង់៖ ប្រឹក្សាផ្ទាល់ កិច្ចជួបជុំអ្នកជំងឺ ផ្ទាំងផ្សព្វផ្សាយ និងខិត្តបណ្ណ។",
+  "Giải Khuyến khích hội thi “Lắng nghe thấu cảm – giao tiếp sẻ san”.": "ទទួលបានរង្វាន់លើកទឹកចិត្តក្នុងការប្រកួត «Lắng nghe thấu cảm – giao tiếp sẻ san»។",
+  "Giải Khuyến khích “70 năm tự hào chiến sĩ áo trắng”.": "ទទួលបានរង្វាន់លើកទឹកចិត្ត «70 năm tự hào chiến sĩ áo trắng»។",
+  "Đề tài nghiên cứu: tỷ lệ và các yếu tố nguy cơ tụt huyết áp trong chạy thận nhân tạo.": "ប្រធានបទស្រាវជ្រាវ៖ អត្រា និងកត្តាហានិភ័យនៃសម្ពាធឈាមធ្លាក់ពេលលាងឈាម។",
+  "Chuẩn hóa quy trình chăm sóc người bệnh chạy thận; cải tiến theo dõi, ghi chép, bàn giao; tăng giám sát nước RO, máy lọc, màng lọc và kiểm soát nhiễm khuẩn.": "កំណត់ស្តង់ដារនីតិវិធីថែទាំអ្នកជំងឺលាងឈាម កែលម្អការតាមដាន កត់ត្រា និងប្រគល់ព័ត៌មាន ព្រមទាំងបង្កើនការត្រួតពិនិត្យទឹក RO ម៉ាស៊ីនលាងឈាម ភ្នាសចម្រោះ និងការឆ្លងមេរោគ។",
+  "Hệ thống xử lý nước RO Aqua Bplus": "ប្រព័ន្ធចម្រោះទឹក RO Aqua Bplus",
+  "Hệ thống xử lý nước RO MX Eco": "ប្រព័ន្ធចម្រោះទឹក RO MX Eco",
+  "Máy lọc máu HDF Online": "ម៉ាស៊ីនលាងឈាម HDF Online",
+  "Điều dưỡng vận hành máy chạy thận": "គិលានុបដ្ឋាកដំណើរការម៉ាស៊ីនលាងឈាម",
+  "Chăm sóc đường vào mạch máu FAV": "ការថែទាំច្រកចូលសរសៃឈាម FAV",
+  "Chăm sóc catheter lọc máu": "ការថែទាំបំពង់លាងឈាម",
+  "Theo dõi người bệnh khi kết thúc lọc máu, trả máu": "តាមដានអ្នកជំងឺពេលបញ្ចប់ការលាងឈាម និងបញ្ចូលឈាមត្រឡប់ទៅក្នុងរាងកាយវិញ",
+  "Tư vấn giáo dục sức khỏe cho người bệnh": "ប្រឹក្សា និងអប់រំសុខភាពដល់អ្នកជំងឺ",
+  "Chạy thận đúng lịch, tuân thủ điều trị, ăn uống hợp lý và kiểm soát lượng nước theo hướng dẫn là chìa khóa giữ gìn sức khỏe. Bộ phận Thận nhân tạo luôn đồng hành, tận tâm chăm sóc để mỗi buổi lọc máu an toàn, chu đáo và hiệu quả.": "ការលាងឈាមតាមកាលវិភាគ អនុវត្តតាមការព្យាបាល ញ៉ាំអាហារសមស្រប និងគ្រប់គ្រងជាតិទឹកតាមការណែនាំ មានសារៈសំខាន់ក្នុងការរក្សាសុខភាព។ ក្រុមការងារផ្នែកលាងឈាមរួមដំណើរជាមួយអ្នកជំងឺ និងយកចិត្តទុកដាក់ថែទាំ ដើម្បីឱ្យការលាងឈាមម្តងៗមានសុវត្ថិភាព ហ្មត់ចត់ និងមានប្រសិទ្ធភាព។",
+  "Đến đúng giờ lọc máu theo lịch; giữ vệ sinh, không đo huyết áp, không lấy máu, không mang vật nặng ở tay có cầu nối (FAV).": "មកឱ្យទាន់វេនលាងឈាមតាមកាលវិភាគ។ រក្សាអនាម័យ ហើយកុំវាស់សម្ពាធឈាម យកឈាម ឬលើកវត្ថុធ្ងន់ដោយប្រើដៃដែលមានច្រកភ្ជាប់សរសៃឈាម FAV។",
+  "Hạn chế nước, muối, kali theo hướng dẫn; ghi lại cân nặng giữa hai kỳ lọc.": "កំណត់បរិមាណទឹក អំបិល និងប៉ូតាស្យូមតាមការណែនាំ។ កត់ត្រាទម្ងន់នៅចន្លោះវេនលាងឈាមពីរដង។"
+});
+window.PULSE_TNT_KM_FACTS = {
+  "Ca lọc máu": "វេនលាងឈាម",
+  "Tầng trệt, Khu D": "ជាន់ផ្ទាល់ដី តំបន់ D",
+  "Hình thức": "ទម្រង់ព្យាបាល",
+  "Điều trị ngoại trú lọc máu chu kỳ, không bố trí giường nội trú": "លាងឈាមតាមកាលកំណត់សម្រាប់អ្នកជំងឺក្រៅ ដោយមិនមានគ្រែសម្រាកព្យាបាលក្នុងមន្ទីរពេទ្យ។"
+};
