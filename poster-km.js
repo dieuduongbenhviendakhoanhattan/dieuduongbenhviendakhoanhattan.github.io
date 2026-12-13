@@ -491,3 +491,179 @@ Object.assign(window.PULSE_POSTERS_KM, {
     "caption": "ផ្ទាំងសង្ខេប៖ បាក់ឆ្អឹងជំនី"
   }
 });
+
+Object.assign(window.PULSE_POSTERS_KM, {
+  "img/gdsk/benh-thuong-gap/chap-leo-mat-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/chap-leo-mat.webp",
+    "thumb": "img/gdsk/posters-km-20261213/chap-leo-mat-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ដុំដោយស្ទះក្រពេញត្របកភ្នែក និងពពែភ្នែក"
+  },
+  "img/gdsk/benh-thuong-gap/viem-mui-di-ung-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-mui-di-ung.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-mui-di-ung-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកច្រមុះដោយសារអាលែកស៊ី"
+  },
+  "img/gdsk/benh-thuong-gap/loet-mieng-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/loet-mieng.webp",
+    "thumb": "img/gdsk/posters-km-20261213/loet-mieng-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ដំបៅក្នុងមាត់"
+  },
+  "img/gdsk/benh-thuong-gap/benh-ghe-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/benh-ghe.webp",
+    "thumb": "img/gdsk/posters-km-20261213/benh-ghe-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺកមរមាស់"
+  },
+  "img/gdsk/benh-thuong-gap/viem-tai-ngoai-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-tai-ngoai.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-tai-ngoai-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកត្រចៀកខាងក្រៅ"
+  },
+  "img/gdsk/benh-thuong-gap/viem-tai-giua-cap-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-tai-giua-cap.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-tai-giua-cap-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកត្រចៀកកណ្តាលស្រួចស្រាវ"
+  },
+  "img/gdsk/benh-thuong-gap/tre-moc-rang-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/tre-moc-rang.webp",
+    "thumb": "img/gdsk/posters-km-20261213/tre-moc-rang-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ពេលកុមារដុះធ្មេញ"
+  },
+  "img/gdsk/benh-thuong-gap/hoi-chung-ong-co-tay-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/hoi-chung-ong-co-tay.webp",
+    "thumb": "img/gdsk/posters-km-20261213/hoi-chung-ong-co-tay-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រោគសញ្ញាសរសៃប្រសាទត្រូវសង្កត់នៅកដៃ"
+  },
+  "img/gdsk/benh-thuong-gap/phuc-hoi-sau-gay-co-xuong-dui-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-co-xuong-dui.webp",
+    "thumb": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-co-xuong-dui-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការស្តារចលនាក្រោយបាក់កឆ្អឹងភ្លៅ"
+  },
+  "img/gdsk/benh-thuong-gap/phuc-hoi-sau-gay-dau-duoi-xuong-quay-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-dau-duoi-xuong-quay.webp",
+    "thumb": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-dau-duoi-xuong-quay-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្តារចលនាក្រោយបាក់ឆ្អឹងកំភួនដៃជិតកដៃ"
+  },
+  "img/gdsk/benh-thuong-gap/phuc-hoi-sau-gay-xuong-canh-tay-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-xuong-canh-tay.webp",
+    "thumb": "img/gdsk/posters-km-20261213/phuc-hoi-sau-gay-xuong-canh-tay-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្តារចលនាក្រោយបាក់ឆ្អឹងដើមដៃផ្នែកកណ្តាល"
+  },
+  "img/gdsk/benh-thuong-gap/phuc-hoi-sau-tai-tao-day-chang-cheo-truoc-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/phuc-hoi-sau-tai-tao-day-chang-cheo-truoc.webp",
+    "thumb": "img/gdsk/posters-km-20261213/phuc-hoi-sau-tai-tao-day-chang-cheo-truoc-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ស្តារចលនា ក្រោយវះកាត់សរសៃចងឆ្លងខាងមុខជង្គង់ (ACL)"
+  },
+  "img/gdsk/benh-thuong-gap/thoai-hoa-cot-song-co-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/thoai-hoa-cot-song-co.webp",
+    "thumb": "img/gdsk/posters-km-20261213/thoai-hoa-cot-song-co-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការសឹករេចរឹលឆ្អឹងកងក"
+  },
+  "img/gdsk/benh-thuong-gap/gay-dau-tren-xuong-chay-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/gay-dau-tren-xuong-chay.webp",
+    "thumb": "img/gdsk/posters-km-20261213/gay-dau-tren-xuong-chay-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បាក់ចុងខាងលើនៃឆ្អឹងស្មងជើង"
+  },
+  "img/gdsk/benh-thuong-gap/benh-tri-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/benh-tri.webp",
+    "thumb": "img/gdsk/posters-km-20261213/benh-tri-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺឬសដូងបាត"
+  },
+  "img/gdsk/benh-thuong-gap/ap-xe-hau-mon-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/ap-xe-hau-mon.webp",
+    "thumb": "img/gdsk/posters-km-20261213/ap-xe-hau-mon-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បូសជុំវិញរន្ធគូថ"
+  },
+  "img/gdsk/benh-thuong-gap/cham-soc-sau-sinh-thuong-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/cham-soc-sau-sinh-thuong.webp",
+    "thumb": "img/gdsk/posters-km-20261213/cham-soc-sau-sinh-thuong-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការថែទាំម្តាយនៅផ្ទះក្រោយសម្រាលកូនតាមទ្វារមាស"
+  },
+  "img/gdsk/benh-thuong-gap/non-nghen-khi-mang-thai-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/non-nghen-khi-mang-thai.webp",
+    "thumb": "img/gdsk/posters-km-20261213/non-nghen-khi-mang-thai-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការចង្អោរ និងក្អួតពេលមានផ្ទៃពោះ"
+  },
+  "img/gdsk/benh-thuong-gap/ra-mau-som-va-say-thai-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/ra-mau-som-va-say-thai.webp",
+    "thumb": "img/gdsk/posters-km-20261213/ra-mau-som-va-say-thai-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការហូរឈាមនៅដើមគភ៌"
+  },
+  "img/gdsk/benh-thuong-gap/thai-ngoai-tu-cung-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/thai-ngoai-tu-cung.webp",
+    "thumb": "img/gdsk/posters-km-20261213/thai-ngoai-tu-cung-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការមានផ្ទៃពោះក្រៅស្បូន"
+  },
+  "img/gdsk/benh-thuong-gap/u-nang-buong-trung-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/u-nang-buong-trung.webp",
+    "thumb": "img/gdsk/posters-km-20261213/u-nang-buong-trung-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ គីសនៅអូវែ"
+  },
+  "img/gdsk/benh-thuong-gap/nhiem-trung-ho-hap-o-tre-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/nhiem-trung-ho-hap-o-tre.webp",
+    "thumb": "img/gdsk/posters-km-20261213/nhiem-trung-ho-hap-o-tre-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការឆ្លងមេរោគផ្លូវដង្ហើមស្រួចស្រាវនៅកុមារ"
+  },
+  "img/gdsk/benh-thuong-gap/sot-co-giat-o-tre-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/sot-co-giat-o-tre.webp",
+    "thumb": "img/gdsk/posters-km-20261213/sot-co-giat-o-tre-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ កុមារប្រកាច់ពេលក្តៅខ្លួន"
+  },
+  "img/gdsk/benh-thuong-gap/viem-thanh-quan-cap-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-thanh-quan-cap.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-thanh-quan-cap-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រលាកប្រអប់សំឡេងស្រួចស្រាវ"
+  }
+});
+
+Object.assign(window.PULSE_POSTERS_KM, {
+  "img/gdsk/benh-thuong-gap/nhiem-trung-tiet-nieu-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/nhiem-trung-tiet-nieu.webp",
+    "thumb": "img/gdsk/posters-km-20261213/nhiem-trung-tiet-nieu-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការឆ្លងមេរោគផ្លូវទឹកនោម"
+  },
+  "img/gdsk/benh-thuong-gap/thieu-mau-man-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/thieu-mau-man.webp",
+    "thumb": "img/gdsk/posters-km-20261213/thieu-mau-man-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ភាពស្លេកស្លាំងរ៉ាំរ៉ៃ"
+  },
+  "img/gdsk/benh-thuong-gap/viem-da-day-ruot-cap-nguoi-lon-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-da-day-ruot-cap-nguoi-lon.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-da-day-ruot-cap-nguoi-lon-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការរលាកក្រពះ និងពោះវៀនស្រួចស្រាវចំពោះមនុស្សពេញវ័យ"
+  },
+  "img/gdsk/benh-thuong-gap/soi-va-viem-tui-mat-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/soi-va-viem-tui-mat.webp",
+    "thumb": "img/gdsk/posters-km-20261213/soi-va-viem-tui-mat-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ គ្រួសក្នុងថង់ទឹកប្រមាត់ និងរលាកថង់ទឹកប្រមាត់ស្រួចស្រាវ"
+  },
+  "img/gdsk/benh-thuong-gap/xuat-huyet-tieu-hoa-tren-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/xuat-huyet-tieu-hoa-tren.webp",
+    "thumb": "img/gdsk/posters-km-20261213/xuat-huyet-tieu-hoa-tren-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ការហូរឈាមក្នុងផ្លូវរំលាយអាហារផ្នែកខាងលើ"
+  },
+  "img/gdsk/benh-thuong-gap/viem-loet-dai-trang-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/viem-loet-dai-trang.webp",
+    "thumb": "img/gdsk/posters-km-20261213/viem-loet-dai-trang-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺរលាកពោះវៀនធំមានដំបៅ"
+  },
+  "img/gdsk/benh-thuong-gap/suy-than-man-va-chay-than-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/suy-than-man-va-chay-than.webp",
+    "thumb": "img/gdsk/posters-km-20261213/suy-than-man-va-chay-than-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជំងឺតម្រងនោមរ៉ាំរ៉ៃដំណាក់កាលចុងក្រោយ"
+  },
+  "img/gdsk/benh-thuong-gap/ha-canxi-mau-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/ha-canxi-mau.webp",
+    "thumb": "img/gdsk/posters-km-20261213/ha-canxi-mau-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ជាតិកាល់ស្យូមក្នុងឈាមទាប ចំពោះអ្នកជំងឺតម្រងនោម"
+  },
+  "img/gdsk/benh-thuong-gap/tao-bon-khi-chay-than-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/tao-bon-khi-chay-than.webp",
+    "thumb": "img/gdsk/posters-km-20261213/tao-bon-khi-chay-than-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ ទល់លាមកពេលលាងឈាម"
+  },
+  "img/gdsk/benh-thuong-gap/ro-hau-mon-vi.webp": {
+    "img": "img/gdsk/posters-km-20261213/ro-hau-mon.webp",
+    "thumb": "img/gdsk/posters-km-20261213/ro-hau-mon-thumb.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ រន្ធតភ្ជាប់ជិតរន្ធគូថ"
+  }
+});
