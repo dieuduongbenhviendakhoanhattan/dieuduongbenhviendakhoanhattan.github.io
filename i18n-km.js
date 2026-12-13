@@ -522,3 +522,17 @@ Object.assign(window.PULSE_KM,{
 });
 
 Object.assign(window.PULSE_KM, {"Chỉ nhịn ăn trước xét nghiệm máu nếu nhân viên y tế yêu cầu.": "សូមតមអាហារមុនធ្វើតេស្តឈាម តែនៅពេលបុគ្គលិកសុខាភិបាលណែនាំប៉ុណ្ណោះ។"});
+
+Object.assign(window.PULSE_KM, {
+  "Phòng chức năng": "ការិយាល័យមុខងារ",
+  "02 người": "២ នាក់",
+  "Giờ làm việc": "ម៉ោងធ្វើការ",
+  "Thứ Hai – Thứ Sáu: 7g00 – 11g00, 13g00 – 17g00; Thứ Bảy: 7g00 – 11g00": "ថ្ងៃចន្ទដល់ថ្ងៃសុក្រ៖ 07:00–11:00 និង 13:00–17:00។ ថ្ងៃសៅរ៍៖ 07:00–11:00។",
+  "Video: Phòng té ngã khi nằm viện": "វីដេអូ៖ ការបង្ការការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ",
+  "Video: Dùng thuốc an toàn": "វីដេអូ៖ ការប្រើថ្នាំដោយសុវត្ថិភាព",
+  "Video: Phòng loét tì đè": "វីដេអូ៖ ការបង្ការដំបៅដោយសម្ពាធ",
+  "Video: Phương châm giao tiếp – SBAR và AIDET": "វីដេអូ៖ គោលការណ៍ទំនាក់ទំនង – SBAR និង AIDET",
+  "Mọi thắc mắc về chăm sóc, góp ý về thái độ phục vụ: gặp điều dưỡng trưởng khoa hoặc Phòng Điều dưỡng (giờ hành chính).": "បើមានសំណួរអំពីការថែទាំ ឬចង់ផ្តល់មតិអំពីឥរិយាបថក្នុងការផ្តល់សេវា សូមជួបប្រធានគិលានុបដ្ឋាកនៃផ្នែក ឬទាក់ទងការិយាល័យគិលានុបដ្ឋាក ក្នុងម៉ោងរដ្ឋបាល។",
+  "Mục lục bài giáo dục sức khỏe của đơn vị": "បញ្ជីអត្ថបទអប់រំសុខភាពរបស់អង្គភាព",
+  "Mục lục bài giáo dục sức khỏe của khoa": "បញ្ជីអត្ថបទអប់រំសុខភាពរបស់ផ្នែក"
+});
