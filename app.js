@@ -1037,6 +1037,10 @@
     var tong = take(/^Tổng đài bệnh viện 24\/24$|^Hospital switchboard 24\/7$|^លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង$/);
     rest.forEach(function (f) { if (!/^(Thuộc|Nhóm đơn vị)$/.test(f[0])) out.push(f); });
     out.push(tong || [L("Tổng đài bệnh viện 24/24", "Hospital switchboard 24/7"), "0296 3562 357"]);
+    if (code === "noi-tq" && state.lang === "km") {
+      var gen = window.PULSE_GENERAL_KM_FACTS || {};
+      return out.map(function (row) { return row.map(function (value) { return gen[value] || value; }); });
+    }
     if (code === "cdha" && state.lang === "km") {
       var cdha = window.PULSE_CDHA_KM_FACTS || {};
       return out.map(function (row) { return row.map(function (value) { return cdha[value] || value; }); });
