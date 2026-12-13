@@ -1032,7 +1032,7 @@
     unitStaffRows(code, { facts: facts }).forEach(function (row) { out.push(row); });
     var hd = take(/^(Hoạt động|Giờ làm việc|Giờ hành chính|Cấp cứu|Ca lọc máu)/);
     if (!hd && code === "kham-benh" && DATA.phongkham) hd = [L("Giờ khám", "Clinic hours"), DATA.phongkham.gio];
-    out.push(hd || (X.hoatdong ? [X.hoatdong[0], X.hoatdong[1]] : [L("Hoạt động", "Hours"), PEND()]));
+    out.push(hd || (X.hoatdong ? (state.lang === "km" ? X.hoatdong.map(tr) : [X.hoatdong[0], X.hoatdong[1]]) : [L("Hoạt động", "Hours"), PEND()]));
     var tong = take(/^Tổng đài bệnh viện 24\/24$|^Hospital switchboard 24\/7$|^លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង$/);
     rest.forEach(function (f) { if (!/^(Thuộc|Nhóm đơn vị)$/.test(f[0])) out.push(f); });
     out.push(tong || [L("Tổng đài bệnh viện 24/24", "Hospital switchboard 24/7"), "0296 3562 357"]);
@@ -1095,8 +1095,8 @@
       if (intro) body.push(el("p", { text: intro }));
       body.push(el("ul", {}, items.map(function (x) { return telify(el("li"), x); })));
       if (k === "noiquy" && H.rieng[code]) {
-        body.push(el("p", { class: "unit-guide-sub", text: L("Lưu ý riêng tại " + tr(hit.u.name), "Unit-specific notes") }));
-        body.push(el("ul", {}, (code === "xet-nghiem" && window.PULSE_LAB_UPDATE ? [labText(window.PULSE_LAB_UPDATE.copy[6])] : H.rieng[code]).map(function (x) { return telify(el("li"), x); })));
+        body.push(el("p", { class: "unit-guide-sub", text: state.lang === "km" ? kmL("Lưu ý riêng tại ") + tr(hit.u.name) : L("Lưu ý riêng tại " + tr(hit.u.name), "Unit-specific notes") }));
+        body.push(el("ul", {}, (code === "xet-nghiem" && window.PULSE_LAB_UPDATE ? [labText(window.PULSE_LAB_UPDATE.copy[6])] : H.rieng[code]).map(function (x) { return telify(el("li"), state.lang === "km" ? tr(x) : x); })));
       }
       if (blk.refs) body.push(el("p", { class: "art-meta", text: L("Căn cứ: ", "Basis: ") + blk.refs.join(" ") }));
       var d = el("details", { class: "unit-guide-item" }, [el("summary", { text: local ? local.h : blk.h })].concat(body));
@@ -1131,7 +1131,7 @@
         var g = DATA.gdsk.groups[tp.group] || { color: "#0b4f9c" };
         var txt = el("span", { class: "unit-gdsk-txt" }, [el("span", { class: "unit-gdsk-title", text: (ml ? (i + 1) + ". " : "") + tr(tp.title) })]);
         if (why[tp.slug]) txt.appendChild(el("span", { class: "unit-gdsk-why", text: why[tp.slug] }));
-        if (ml && tp.khoa && tp.khoa !== name) txt.appendChild(el("span", { class: "unit-gdsk-shared", text: L("Bài dùng chung · " + tp.khoa, "Shared · " + tp.khoa) }));
+        if (ml && tp.khoa && tp.khoa !== name) txt.appendChild(el("span", { class: "unit-gdsk-shared", text: state.lang === "km" ? kmL("Bài dùng chung · ") + tr(tp.khoa) : L("Bài dùng chung · " + tp.khoa, "Shared · " + tp.khoa) }));
         var a = el("a", { href: "#/gdsk/" + tp.slug, style: "--c:" + g.color }, [el("span", { class: "unit-gdsk-ico" }), txt]);
         a.firstChild.innerHTML = gIcon(tp.icon, 22);
         return el("li", {}, [a]);
