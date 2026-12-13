@@ -1037,3 +1037,15 @@ Object.assign(window.PULSE_KM, {
   "Tim mạch": "បេះដូង និងសរសៃឈាម",
   "Tim mạch; Tăng huyết áp": "បេះដូង និងសរសៃឈាម; ជំងឺលើសសម្ពាធឈាម"
 });
+
+Object.assign(window.PULSE_KM, {
+  "05 điều dưỡng": "គិលានុបដ្ឋាក ០៥ នាក់",
+  "Video giới thiệu Khoa Ngoại Tổng quát (có lồng tiếng)": "វីដេអូណែនាំផ្នែកវះកាត់ទូទៅ (មានសំឡេងពន្យល់)",
+  "06 điều dưỡng": "គិលានុបដ្ឋាក ០៦ នាក់",
+  "Video giới thiệu Khoa Ngoại Chấn thương (có lồng tiếng)": "វីដេអូណែនាំផ្នែកវះកាត់របួស (មានសំឡេងពន្យល់)"
+});
+window.PULSE_KM_SURGERY_SCOPE = {
+  "20 giường kế hoạch / 20 giường thực kê": "គ្រែតាមផែនការ ២០ / គ្រែដែលបានដាក់ជាក់ស្តែង ២០",
+  "24/24 giờ": "២៤ ម៉ោងក្នុងមួយថ្ងៃ",
+  "18 giường kế hoạch / 18 giường thực kê": "គ្រែតាមផែនការ ១៨ / គ្រែដែលបានដាក់ជាក់ស្តែង ១៨"
+};
