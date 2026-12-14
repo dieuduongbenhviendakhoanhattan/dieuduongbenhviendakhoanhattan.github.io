@@ -14959,8 +14959,8 @@ window.PULSE_DATA = {
     "Tổ trưởng",
     "CNĐD. Nguyễn Thị Diễm Phương"
    ],
-   "nhanluc": "2 điều dưỡng (cao đẳng), theo danh sách năm 2026",
-   "nhanlucI18n": {"en": "2 nurses (college diplomas), 2026 roster", "km": "គិលានុបដ្ឋាក ២ នាក់ (កម្រិតឧត្តមសិក្សាខ្លី) តាមបញ្ជីឆ្នាំ ២០២៦"}
+   "nhanluc": "4 điều dưỡng",
+   "nhanlucI18n": {"en": "4 nurses", "km": "គិលានុបដ្ឋាក ៤ នាក់"}
   }
  }
 };
