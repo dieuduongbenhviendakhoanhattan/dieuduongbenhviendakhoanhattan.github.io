@@ -15,32 +15,37 @@
     var b = node("button", {"type":"button","class":primary ? "pq-primary" : "pq-secondary"}, word);
     b.addEventListener("click", action); return b;
   }
-  window.PULSE_KNOWLEDGE = function (slug) {
-    if (!Object.prototype.hasOwnProperty.call(BANK, slug)) return null;
-    var qs = BANK[slug], baseline = null;
+  var UI = {"en":{"Trước khi xem":"Before reading","Sau khi xem":"After reading","Bắt đầu nội dung bài":"Start of article","Xem xong rồi, mời anh/chị trả lời lại 3 câu. Anh/chị có thể bỏ qua.":"You’ve finished reading. You can answer the three questions again or skip them.","Mời anh/chị trả lời 3 câu ngắn trước khi xem. Anh/chị có thể xem bài ngay mà không cần trả lời.":"You can answer three short questions or go straight to the article.","Tự nguyện. Trang không gửi hoặc lưu câu trả lời khi rời bài.":"Optional. Your answers are not sent or kept when you leave this article.","Trả lời 3 câu":"Answer three questions","Bỏ qua khảo sát":"Skip questions","Đã bỏ qua lượt này.":"You skipped this round.","Xem kết quả":"See results","Xong, xem bài":"Done, read the article","Đã trả lời lượt trước khi xem. Kết quả sẽ hiện sau lượt trả lời cuối bài.":"You finished the first round. See your results after the final round.","Trước khi xem: ":"Before reading: ","Sau khi xem: ":"After reading: ","Đúng":"Correct","Sai":"Incorrect","Anh/chị chọn: ":"Your answer: ","Đáp án đúng: ":"Correct answer: "},"km":{"Trước khi xem":"មុនអាន","Sau khi xem":"ក្រោយអាន","Bắt đầu nội dung bài":"ចាប់ផ្តើមអត្ថបទ","Xem xong rồi, mời anh/chị trả lời lại 3 câu. Anh/chị có thể bỏ qua.":"ក្រោយអានចប់ អ្នកអាចឆ្លើយសំណួរទាំង ៣ ម្តងទៀត ឬរំលងបាន។","Mời anh/chị trả lời 3 câu ngắn trước khi xem. Anh/chị có thể xem bài ngay mà không cần trả lời.":"អ្នកអាចឆ្លើយសំណួរខ្លីៗចំនួន ៣ ឬអានអត្ថបទភ្លាមៗដោយមិនចាំបាច់ឆ្លើយ។","Tự nguyện. Trang không gửi hoặc lưu câu trả lời khi rời bài.":"ចូលរួមដោយស្ម័គ្រចិត្ត។ ចម្លើយមិនត្រូវបានផ្ញើ ឬរក្សាទុកក្រោយពេលចាកចេញពីអត្ថបទនេះទេ។","Trả lời 3 câu":"ឆ្លើយសំណួរ ៣","Bỏ qua khảo sát":"រំលងសំណួរ","Đã bỏ qua lượt này.":"អ្នកបានរំលងវគ្គនេះ។","Xem kết quả":"មើលលទ្ធផល","Xong, xem bài":"រួចរាល់ អានអត្ថបទ","Đã trả lời lượt trước khi xem. Kết quả sẽ hiện sau lượt trả lời cuối bài.":"អ្នកបានឆ្លើយសំណួរមុនអានរួចហើយ។ លទ្ធផលនឹងបង្ហាញក្រោយឆ្លើយសំណួរវគ្គចុងក្រោយ។","Trước khi xem: ":"មុនអាន៖ ","Sau khi xem: ":"ក្រោយអាន៖ ","Đúng":"ត្រឹមត្រូវ","Sai":"មិនត្រឹមត្រូវ","Anh/chị chọn: ":"ចម្លើយរបស់អ្នក៖ ","Đáp án đúng: ":"ចម្លើយត្រឹមត្រូវ៖ "}};
+  window.PULSE_KNOWLEDGE = function (slug, lang) {
+    lang = lang || 'vi';
+    var selected = lang === 'vi' ? BANK : lang === 'en' ? window.PULSE_QUIZ_EN : lang === 'km' ? window.PULSE_QUIZ_KM : null;
+    if (!selected) return null;
+    var ui = function (vi) { return (UI[lang] && UI[lang][vi]) || vi; };
+    if (!Object.prototype.hasOwnProperty.call(selected, slug)) return null;
+    var qs = selected[slug], baseline = null;
     var beforeOrder = qs.map(function () {
       var a = [0,1,2]; for (var i=2; i>0; i--) {var j=Math.floor(Math.random()*(i+1)); var k=a[i]; a[i]=a[j]; a[j]=k;} return a;
     });
-    var pre = section("pre", "Trước khi xem"), post = section("post", "Sau khi xem");
-    var content = node("span", {"class":"pq-anchor","tabindex":"-1","aria-label":"Bắt đầu nội dung bài"});
+    var pre = section("pre", ui("Trước khi xem")), post = section("post", ui("Sau khi xem"));
+    var content = node("span", {"class":"pq-anchor","tabindex":"-1","aria-label":ui("Bắt đầu nội dung bài")});
     init(pre, false); init(post, true);
     return {pre:pre, content:content, post:post};
     function section(key, label) {
-      var s = node("section", {"class":"pq-card","id":"pq-"+key,"lang":"vi","aria-labelledby":"pq-"+key+"-h"});
+      var s = node("section", {"class":"pq-card","id":"pq-"+key,"lang":lang,"aria-labelledby":"pq-"+key+"-h"});
       s.append(node("h2", {"id":"pq-"+key+"-h"}, label), node("div", {"class":"pq-body"}));
       return s;
     }
     function init(s, after) {
       var body = s.lastChild, heading = s.firstChild;
       body.append(
-        node("p", {}, after ? "Xem xong rồi, mời anh/chị trả lời lại 3 câu. Anh/chị có thể bỏ qua." : "Mời anh/chị trả lời 3 câu ngắn trước khi xem. Anh/chị có thể xem bài ngay mà không cần trả lời."),
-        node("p", {"class":"pq-note"}, "Tự nguyện. Trang không gửi hoặc lưu câu trả lời khi rời bài.")
+        node("p", {}, after ? ui("Xem xong rồi, mời anh/chị trả lời lại 3 câu. Anh/chị có thể bỏ qua.") : ui("Mời anh/chị trả lời 3 câu ngắn trước khi xem. Anh/chị có thể xem bài ngay mà không cần trả lời.")),
+        node("p", {"class":"pq-note"}, ui("Tự nguyện. Trang không gửi hoặc lưu câu trả lời khi rời bài."))
       );
       var actions = node("div", {"class":"pq-actions"});
-      actions.append(btn("Trả lời 3 câu", function () {form(s,after);}, true), btn("Bỏ qua khảo sát", skip, false));
+      actions.append(btn(ui("Trả lời 3 câu"), function () {form(s,after);}, true), btn(ui("Bỏ qua khảo sát"), skip, false));
       body.append(actions);
       function skip() {
-        var line = node("p", {}, "Đã bỏ qua lượt này.");
+        var line = node("p", {}, ui("Đã bỏ qua lượt này."));
         body.replaceChildren(line);
         if (after) focus(heading); else focus(content);
       }
@@ -61,7 +66,7 @@
         f.append(fs);
       });
       var actions=node("div",{"class":"pq-actions"});
-      actions.append(node("button",{"type":"submit","class":"pq-primary"},after ? "Xem kết quả" : "Xong, xem bài"), btn("Bỏ qua khảo sát",s.pqSkip,false));
+      actions.append(node("button",{"type":"submit","class":"pq-primary"},after ? ui("Xem kết quả") : ui("Xong, xem bài")), btn(ui("Bỏ qua khảo sát"),s.pqSkip,false));
       f.append(actions); focus(heading);
       f.addEventListener("submit",function(e){
         e.preventDefault();
@@ -71,14 +76,14 @@
         var score=picks.reduce(function(sum,j,i){return sum+(j===qs[i][2]?1:0);},0);
         if(!after) {
           baseline=score;
-          body.replaceChildren(node("p",{},"Đã trả lời lượt trước khi xem. Kết quả sẽ hiện sau lượt trả lời cuối bài."));
+          body.replaceChildren(node("p",{},ui("Đã trả lời lượt trước khi xem. Kết quả sẽ hiện sau lượt trả lời cuối bài.")));
           focus(content); return;
         }
-        var result=node("p",{"class":"pq-score","role":"status"},(baseline===null?"":"Trước khi xem: "+baseline+"/3 · ")+"Sau khi xem: "+score+"/3");
+        var result=node("p",{"class":"pq-score","role":"status"},(baseline===null?"":ui("Trước khi xem: ")+baseline+"/3 · ")+ui("Sau khi xem: ")+score+"/3");
         var list=node("ol",{"class":"pq-results"});
         qs.forEach(function(q,i){
           var correct=picks[i]===q[2], li=node("li",{"class":correct?"pq-correct":"pq-incorrect"});
-          li.append(node("strong",{},(correct?"Đúng":"Sai")+": "+q[0]), node("p",{},"Anh/chị chọn: "+q[1][picks[i]]), node("p",{},"Đáp án đúng: "+q[1][q[2]]), node("p",{},q[3]));
+          li.append(node("strong",{},(correct?ui("Đúng"):ui("Sai"))+": "+q[0]), node("p",{},ui("Anh/chị chọn: ")+q[1][picks[i]]), node("p",{},ui("Đáp án đúng: ")+q[1][q[2]]), node("p",{},q[3]));
           list.append(li);
         });
         body.replaceChildren(result,list); focus(result);
