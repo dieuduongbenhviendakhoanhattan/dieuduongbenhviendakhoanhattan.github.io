@@ -1760,7 +1760,7 @@
     }
     if (name === "daotao-hanh-nghe") {
       var framework = kmTrainingPage(DATA.pages.daotao).sections.slice(1,9);
-      if (state.lang === "en" && window.PULSE_EN_PRACTICE) framework=framework.map(function(s,i){return window.PULSE_EN_PRACTICE[i]?Object.assign({},s,{items:Object.assign({},s.items,{en:window.PULSE_EN_PRACTICE[i]})}):s;});
+      if (state.lang === "en" && window.PULSE_EN_PRACTICE) framework=framework.map(function(s,i){return window.PULSE_EN_PRACTICE[i+1]?Object.assign({},s,{items:Object.assign({},s.items,{en:window.PULSE_EN_PRACTICE[i+1]})}):s;});
       page = {
         title: {vi:"Thực hành để đề nghị cấp giấy phép hành nghề",en:"Supervised practice for a licence application",km:"ការអនុវត្តក្រោមការណែនាំ ដើម្បីស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈ"},
         intro: {
