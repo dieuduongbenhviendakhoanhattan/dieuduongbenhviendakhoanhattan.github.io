@@ -16,7 +16,7 @@
   function tr(s) {
     if (typeof s !== "string") return s;
     if (state.lang === "en") return EN[s] || s;
-    if (state.lang === "km") return KM[s] || s;
+    if (state.lang === "km") { var gi = /^#\/khoa\/noi-th\/?$/.test(location.hash) ? window.PULSE_GI_KM_COPY || {} : {}; return gi[s] || KM[s] || s; }
     return s;
   }
   // Câu ghép có số: dịch theo mẫu
@@ -1055,6 +1055,7 @@
       var cdha = window.PULSE_CDHA_KM_FACTS || {};
       return out.map(function (row) { return row.map(function (value) { return cdha[value] || value; }); });
     }
+    if (code === "noi-th" && state.lang === "km") { var gi=window.PULSE_GI_KM_FACTS||{}; return out.map(function(row){return row.map(function(value){return gi[value]||value;});}); }
     if (code === "phu-san" && state.lang === "km") {
       var ob = window.PULSE_OB_KM_FACTS || {};
       return out.map(function (row) { return row.map(function (value) { return ob[value] || value; }); });
