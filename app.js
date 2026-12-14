@@ -1393,7 +1393,7 @@
   function fillCite(node, text) {
     String(text).split(/(\[\d+\])/).forEach(function (part) {
       var m = /^\[(\d+)\]$/.exec(part);
-      if (m) { var a = el("a", { class: "cite", href: "javascript:void(0)", text: part, "aria-label": L("Xem nguồn ", "View source ") + m[1] }); a.addEventListener("click", function () { var t = document.getElementById("ref-" + m[1]); if (t) { var d = t.closest("details"); if (d) d.open = true; t.scrollIntoView({ behavior: "smooth", block: "center" }); } }); node.appendChild(a); }
+      if (m) { var a = el("a", { class: "cite", href: "javascript:void(0)", text: part, "aria-label": chooseCopy("Xem nguồn ", "View source ", "មើលប្រភពឯកសារ ") + m[1] }); a.addEventListener("click", function () { var t = document.getElementById("ref-" + m[1]); if (t) { var d = t.closest("details"); if (d) d.open = true; t.scrollIntoView({ behavior: "smooth", block: "center" }); } }); node.appendChild(a); }
       else if (part) node.appendChild(document.createTextNode(part));
     });
     return node;
@@ -1537,7 +1537,7 @@
           if (typeof r === "string") li.textContent = r;
           else {
             li.appendChild(document.createTextNode(r.t + " "));
-            if (r.url) li.appendChild(el("a", { class: "art-src", href: r.url, target: "_blank", rel: "noopener noreferrer", text: L("Xem nguồn " + (r.org || ""), "Open source " + (r.org || "")).trim() }));
+            if (r.url) li.appendChild(el("a", { class: "art-src", href: r.url, target: "_blank", rel: "noopener noreferrer", text: (chooseCopy("Xem nguồn ", "Open source ", "មើលប្រភពឯកសារ ") + (r.org || "")).trim() }));
           }
           return li;
         })),
@@ -1570,6 +1570,12 @@
     var kmArt = labArt || (window.PULSE_GDSK_KM && window.PULSE_GDSK_KM[tp.slug]);
     if (labArt) art = labArt;
     if (state.lang === "km" && art && kmArt) art = Object.assign({}, art, kmArt);
+    if (state.lang === "km" && art && slug === "dau-lung-tap-luyen-an-toan" && art.heading === "Giữ vận động nhẹ, tập theo khả năng và biết lúc nào cần đi khám.") {
+      art = Object.assign({}, art, {heading:"បន្តធ្វើចលនាស្រាលៗ ហាត់ប្រាណតាមសមត្ថភាព និងដឹងថាពេលណាគួរទៅពិនិត្យ។"});
+    }
+    if (state.lang === "km" && art && slug === "phuc-hoi-sau-dot-quy-tai-nha" && art.heading === "Tập theo kế hoạch cá nhân. Trước khi về, người nhà nên được thực hành cách hỗ trợ và làm thử lại trước mặt nhân viên y tế.") {
+      art = Object.assign({}, art, {heading:"ហាត់ប្រាណតាមផែនការផ្ទាល់ខ្លួន។ មុនត្រឡប់ទៅផ្ទះ សមាជិកគ្រួសារគួរអនុវត្តរបៀបជួយអ្នកជំងឺ និងសាកល្បងធ្វើម្ដងទៀតនៅចំពោះមុខបុគ្គលិកសុខាភិបាល។"});
+    }
     if (state.lang === "en" && art && tp.slug === "cac-buoc-di-kham-benh") {
       art = Object.assign({}, art, {
         remember: art.remember.map(tr),
@@ -1655,7 +1661,7 @@
       pageView.appendChild(el("section", { class: "page-section unit-card" }, [
         el("p", { class: "unit-card-kicker", text: L("Đơn vị phụ trách bài viết", "Unit responsible for this article") }),
         el("h2", { text: tr(owner.u.name) }),
-        el("p", { text: rich && rich.intro ? tr(rich.intro) : tr(owner.u.desc) }),
+        el("p", { text: rich && rich.intro ? unitProfileText(owner.u.page, rich.intro) : tr(owner.u.desc) }),
         (DATA.huongdan && (DATA.huongdan.show.all.indexOf(owner.g.group) >= 0 || DATA.huongdan.show.all.indexOf(owner.g.group + ":" + owner.u.page) >= 0)) ? el("p", { class: "unit-card-note", text: L("Trang giới thiệu có: nội quy khoa, quyền lợi bảo hiểm y tế, hướng dẫn khi nhập viện, trong khi nằm viện và khi ra viện.", "The unit page includes ward rules, health insurance benefits and admission, inpatient and discharge guidance.") }) : null,
       ]));
     }
