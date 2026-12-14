@@ -134,6 +134,11 @@ window.PULSE_POSTERS_KM = {
     "thumb": "km-thumb-ngung-tim-ep-tim.webp",
     "caption": "ផ្ទាំងសង្ខេប៖ បេះដូងឈប់ដើរចំពោះមនុស្សពេញវ័យ"
   },
+  "img/gdsk/poster-ngung-tim-ep-tim-vi.svg": {
+    "img": "km-poster-ngung-tim-ep-tim.webp",
+    "thumb": "km-thumb-ngung-tim-ep-tim.webp",
+    "caption": "ផ្ទាំងសង្ខេប៖ បេះដូងឈប់ដើរចំពោះមនុស្សពេញវ័យ"
+  },
   "img/gdsk/info-cap-cuu-ngung-tim-trong-benh-vien.jpg": {
     "img": "km-poster-info-cap-cuu-ngung-tim-trong-benh-vien.webp",
     "thumb": "km-thumb-info-cap-cuu-ngung-tim-trong-benh-vien.webp",
