@@ -2452,7 +2452,7 @@ window.PULSE_DATA = {
     },
     "poster": {"img": "poster-phong-te-nga-dien-thoai-noi-bo.webp", "caption": "Phòng té ngã khi nằm viện: hướng dẫn gọi điều dưỡng bằng điện thoại nội bộ"},
     "icon": "walk",
-    "video": {"src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
+    "video": {"src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4?v=20261214-reel-vi", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
    },
    {
     "group": "an",
@@ -6696,7 +6696,7 @@ window.PULSE_DATA = {
      "caption": "Poster Theo dõi trẻ sau tiêm chủng"
     },
     "video": {
-     "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
+     "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261214-reel-vi",
      "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
      "caption": "Video: Theo dõi 30 phút sau tiêm"
     }
@@ -9234,7 +9234,7 @@ window.PULSE_DATA = {
       "caption": "Video: An toàn tiêm chủng và giờ mở cửa"
      },
      {
-      "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
+      "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261214-reel-vi",
       "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
       "caption": "Video: Theo dõi 30 phút sau tiêm"
      }
@@ -11875,7 +11875,7 @@ window.PULSE_DATA = {
      "caption": "Video: An toàn tiêm chủng và giờ mở cửa"
     },
     {
-     "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261204reel1",
+     "src": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4?v=20261214-reel-vi",
      "poster": "video/gdsk/reel-theo-doi-30-phut-sau-tiem.jpg?v=20261204dongbo1",
      "caption": "Video: Theo dõi 30 phút sau tiêm"
     }
