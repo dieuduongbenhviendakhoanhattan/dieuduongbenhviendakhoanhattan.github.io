@@ -11836,7 +11836,6 @@ window.PULSE_DATA = {
     {
      "h": "Thành tích, sáng kiến",
      "items": [
-      "Không ghi nhận sai sót chuyên môn trong thực hành tiêm chủng của điều dưỡng.",
       "Ứng dụng Zalo phòng tiêm để tư vấn, đặt lịch hẹn trước và nhắc lịch tiêm, giúp giảm thời gian chờ.",
       "Được người dân địa phương tin tưởng về thái độ phục vụ tận tình, chu đáo."
      ]

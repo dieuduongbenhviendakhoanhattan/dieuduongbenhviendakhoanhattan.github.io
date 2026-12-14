@@ -452,7 +452,6 @@ window.PULSE_EN = {
 "Theo dõi trẻ tại nhà trong 24–48 giờ đầu: nhiệt độ, ăn, ngủ, chỗ tiêm.": "Watch your child at home for the first 24–48 hours: temperature, feeding, sleep, injection site.",
 "Sốt nhẹ, sưng đau tại chỗ tiêm là phản ứng thường gặp; cho trẻ bú, uống nhiều hơn, không đắp, chườm gì lên chỗ tiêm.": "Mild fever and local soreness are common; offer more feeds or fluids and put nothing on the injection site.",
 "Tư vấn lợi ích vắc xin, lịch tiêm theo độ tuổi trực tiếp tại phòng tiêm hoặc qua Zalo của phòng; mang sổ tiêm chủng mỗi lần tiêm.": "Advice on vaccines and schedules in person or via the clinic's Zalo; bring the vaccination record every visit.",
-"Không ghi nhận sai sót chuyên môn trong thực hành tiêm chủng của điều dưỡng.": "No professional errors recorded in nursing vaccination practice.",
 "Ứng dụng Zalo phòng tiêm để tư vấn, đặt lịch hẹn trước và nhắc lịch tiêm, giúp giảm thời gian chờ.": "Using the clinic's Zalo for advice, booking and reminders to cut waiting time.",
 "Được người dân địa phương tin tưởng về thái độ phục vụ tận tình, chu đáo.": "Trusted by local families for caring, attentive service.",
 "Hướng dẫn người bệnh và người nhà": "Guide for patients and families",
