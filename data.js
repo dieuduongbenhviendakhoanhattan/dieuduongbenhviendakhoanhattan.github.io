@@ -2349,7 +2349,8 @@ window.PULSE_DATA = {
      "layout": "v2",
      "code": "TTGDSK.TN.BTT",
      "version": "01",
-     "issued": true,
+     "issued": false,
+     "approvedClinical": true,
      "lead": "Dành cho người bệnh nằm viện, nhất là người cao tuổi, người yếu, người dùng thuốc gây buồn ngủ, và người nhà chăm sóc.",
      "heading": "Phòng té ngã khi nằm viện: an toàn từ những việc nhỏ",
      "urgent": {
@@ -2396,7 +2397,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Buồng bệnh từ 2 giường trở lên có một điện thoại nội bộ dùng chung, không đặt ở đầu giường. Khi chưa đi vững, không tự rời giường để lấy điện thoại hoặc đi vệ sinh. Nhờ người nhà hoặc người ở gần gọi điều dưỡng theo số khoa hướng dẫn và chờ người hỗ trợ. Để các vật dụng cần thiết trong tầm tay.",
+          "Buồng bệnh từ 2 giường trở lên có một điện thoại nội bộ dùng chung, không đặt ở đầu giường. Khi chưa đi vững, không tự rời giường để lấy điện thoại hoặc đi vệ sinh. Nhờ người nhà hoặc người ở gần gọi điều dưỡng theo số khoa hướng dẫn và chờ người hỗ trợ. Để các vật dụng cần thiết trong tầm tay. Nếu buồng chưa có điện thoại, nhờ người gần đó báo trực tiếp cho nhân viên trực.",
           "Thay đổi tư thế từ từ: nằm, rồi ngồi dậy ở mép giường 1 đến 2 phút, thấy không chóng mặt mới đứng lên.",
           "Mang dép vừa chân, đế chống trượt; mặc quần áo vừa, không quá dài.",
           "Kéo thanh chắn giường khi nằm nếu được hướng dẫn; giữ giường ở vị trí thấp và khóa bánh xe.",
@@ -2450,9 +2451,16 @@ window.PULSE_DATA = {
      ],
      "unit": "Phòng Điều dưỡng"
     },
-    "poster": {"img": "poster-phong-te-nga-dien-thoai-noi-bo.webp", "caption": "Phòng té ngã khi nằm viện: hướng dẫn gọi điều dưỡng bằng điện thoại nội bộ"},
+    "poster": {
+     "img": "poster-phong-te-nga-dien-thoai-noi-bo.webp",
+     "caption": "Phòng té ngã khi nằm viện: hướng dẫn gọi điều dưỡng bằng điện thoại nội bộ"
+    },
     "icon": "walk",
-    "video": {"src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4?v=20261214-reel-vi", "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1", "caption": "Video: Phòng té ngã khi nằm viện"}
+    "video": {
+     "src": "reel-phong-te-nga-dien-thoai-noi-bo.mp4?v=20261214-reel-vi",
+     "poster": "video/gdsk/reel-phong-te-nga-khi-nam-vien.jpg?v=20261204dongbo1",
+     "caption": "Video: Phòng té ngã khi nằm viện"
+    }
    },
    {
     "group": "an",
@@ -2591,7 +2599,7 @@ window.PULSE_DATA = {
     "group": "an",
     "title": "Phòng loét tì đè",
     "points": [
-     "Đổi tư thế ít nhất mỗi 2 giờ; kê gối cho gót chân không chạm giường.",
+     "Đổi tư thế theo lịch riêng do điều dưỡng hướng dẫn; kê gối dưới bắp chân để gót chân không chạm giường khi được hướng dẫn.",
      "Giữ da sạch, khô; không xoa bóp mạnh lên vùng da đỏ.",
      "Ăn đủ đạm; báo ngay khi da đỏ không mất hoặc phồng rộp."
     ],
@@ -2601,19 +2609,20 @@ window.PULSE_DATA = {
      "layout": "v2",
      "code": "TTGDSK.LTD.BTT",
      "version": "01",
-     "issued": true,
+     "issued": false,
+     "approvedClinical": true,
      "lead": "Dành cho người nhà chăm sóc người bệnh nằm lâu, ngồi xe lăn, liệt, hôn mê, người cao tuổi yếu.",
      "heading": "Phòng loét tì đè cho người nằm lâu",
      "urgent": {
       "h": "Báo ngay nhân viên y tế khi",
       "blocks": [
        {
-        "p": "Vùng da đỏ không mất đi sau khoảng 30 phút hết đè ép, da phồng rộp, rỉ dịch, có mùi hôi, hoặc người bệnh sốt, đau nhiều tại vùng tì đè. Báo ngay điều dưỡng, bác sĩ đang chăm sóc; khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Vùng da đỏ không mất đi sau khi bỏ đè ép, da phồng rộp, rỉ dịch, có mùi hôi, hoặc người bệnh sốt, đau nhiều tại vùng tì đè. Báo ngay điều dưỡng, bác sĩ đang chăm sóc; khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
      "remember": [
-      "Đổi tư thế ít nhất mỗi 2 giờ; kê gối cho gót chân không chạm giường.",
+      "Đổi tư thế theo lịch riêng do điều dưỡng hướng dẫn; kê gối dưới bắp chân để gót chân không chạm giường khi được hướng dẫn.",
       "Giữ da sạch, khô; không xoa bóp mạnh lên vùng da đỏ.",
       "Ăn đủ đạm; báo ngay khi da đỏ không mất hoặc phồng rộp."
      ],
@@ -2644,7 +2653,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Đổi tư thế ít nhất mỗi 2 giờ hoặc theo hướng dẫn của điều dưỡng: nằm ngửa, nghiêng trái, nghiêng phải; ghi giờ xoay trở để không quên.",
+          "Xoay trở theo lịch riêng do điều dưỡng hướng dẫn. Ghi lại giờ và tư thế nếu được hướng dẫn theo dõi.",
           "Khi nằm nghiêng, nghiêng khoảng 30 độ, chèn gối sau lưng; đặt gối giữa hai đầu gối và hai mắt cá.",
           "Kê gối dưới bắp chân cho gót chân không chạm giường.",
           "Đầu giường không nâng cao quá 30 độ, trừ khi ăn hoặc theo chỉ định, để tránh trượt và cọ xát vùng xương cùng.",
@@ -2676,7 +2685,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Vùng da đỏ không mất đi sau khi hết đè ép khoảng 30 phút; da sậm màu, nóng, cứng hoặc mềm nhũn bất thường.",
+          "Vùng da vẫn đỏ sau khi bỏ đè ép, chuyển sậm màu, nóng, cứng hoặc mềm bất thường: báo điều dưỡng sớm.",
           "Da phồng rộp, trầy, rỉ dịch, có mùi hôi.",
           "Người bệnh sốt, đau nhiều tại vùng tì đè."
          ],
@@ -2688,7 +2697,7 @@ window.PULSE_DATA = {
      "quiz": [
       {
        "q": "Bao lâu thì đổi tư thế cho người bệnh nằm lâu một lần?",
-       "a": "Ít nhất mỗi 2 giờ hoặc theo hướng dẫn của điều dưỡng."
+       "a": "Theo lịch riêng do điều dưỡng hướng dẫn, phù hợp tình trạng từng người bệnh."
       },
       {
        "q": "Đã nằm nệm chống loét thì có cần xoay trở không?",
@@ -2697,9 +2706,9 @@ window.PULSE_DATA = {
      ],
      "refs": [
       {
-       "t": "EPUAP/NPIAP/PPPIA. Prevention and Treatment of Pressure Ulcers/Injuries: Quick Reference Guide, 2019.",
-       "url": "https://internationalguideline.com",
-       "org": "EPUAP"
+       "t": "International Guideline: Repositioning, R5–R7",
+       "url": "https://www.internationalguideline.com/repositioning",
+       "org": "EPUAP/NPIAP/PPPIA"
       },
       {
        "t": "NHS. Pressure ulcers (pressure sores).",
@@ -2715,7 +2724,11 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-phong-loet-ti-de.jpg",
      "caption": "Poster Phòng loét tì đè"
     },
-    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261214-reel-vi5", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
+    "video": {
+     "src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261214-reel-vi5",
+     "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1",
+     "caption": "Video: Phòng loét tì đè"
+    }
    },
    {
     "group": "man",
@@ -4956,7 +4969,7 @@ window.PULSE_DATA = {
     "points": [
      "Tiêm vắc xin cúm mỗi năm một lần.",
      "Nghỉ ngơi, uống nhiều nước, đeo khẩu trang, che miệng khi ho.",
-     "Khó thở, tím môi, li bì, trẻ bỏ bú: đến bệnh viện ngay."
+     "Nếu trẻ khó thở rõ, tím môi hoặc ngừng thở, gọi cấp cứu 115 ngay."
     ],
     "slug": "cum",
     "khoa": "Khoa Truyền nhiễm",
@@ -4964,21 +4977,22 @@ window.PULSE_DATA = {
      "layout": "v2",
      "code": "TTGDSK.CUM.BTT",
      "version": "01",
-     "issued": true,
+     "issued": false,
+     "approvedClinical": true,
      "lead": "Dành cho người dân, người cao tuổi, người có bệnh mạn tính, phụ nữ mang thai, cha mẹ có con nhỏ.",
      "heading": "Cúm mùa: tiêm vắc xin hằng năm, nhận biết sớm dấu hiệu nặng",
      "urgent": {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Khó thở, thở nhanh, đau tức ngực, môi tím, lơ mơ, co giật; trẻ bỏ bú, li bì. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Khó thở, thở nhanh, đau tức ngực, môi tím, lơ mơ, co giật; trẻ bỏ bú, li bì. Nếu trẻ khó thở rõ, tím môi hoặc ngừng thở, gọi cấp cứu 115 ngay. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24. Cần đi cấp cứu ngay khi có các dấu hiệu trên."
        }
       ]
      },
      "remember": [
       "Tiêm vắc xin cúm mỗi năm một lần.",
       "Nghỉ ngơi, uống nhiều nước, đeo khẩu trang, che miệng khi ho.",
-      "Khó thở, tím môi, li bì, trẻ bỏ bú: đến bệnh viện ngay."
+      "Nếu trẻ khó thở rõ, tím môi hoặc ngừng thở, gọi cấp cứu 115 ngay."
      ],
      "sections": [
       {
@@ -5068,6 +5082,21 @@ window.PULSE_DATA = {
        "t": "CDC. Preventing Seasonal Flu.",
        "url": "https://cdc.gov/flu/prevention",
        "org": "CDC"
+      },
+      {
+       "t": "CDC · RSV ở trẻ sơ sinh và trẻ nhỏ",
+       "url": "https://www.cdc.gov/rsv/infants-young-children/index.html",
+       "org": "CDC"
+      },
+      {
+       "t": "CDC · Dấu hiệu cúm và dấu hiệu cần cấp cứu",
+       "url": "https://www.cdc.gov/flu/signs-symptoms/index.html",
+       "org": "CDC"
+      },
+      {
+       "t": "An Giang: Đầu số cấp cứu y tế 115",
+       "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang",
+       "org": "An Giang"
       }
      ],
      "unit": "Khoa Truyền nhiễm · Phòng Điều dưỡng"
@@ -9248,7 +9277,7 @@ window.PULSE_DATA = {
     "group": "tn",
     "title": "Bệnh não mô cầu",
     "points": [
-     "Sốt cao kèm đau đầu, cứng gáy hoặc ban tím: đến viện ngay, không chờ.",
+     "Nếu nghi bệnh não mô cầu, gọi cấp cứu 115 ngay. Không chờ xuất hiện ban tím.",
      "Tiêm vắc xin phòng não mô cầu theo tư vấn của nhân viên y tế.",
      "Người tiếp xúc gần với người bệnh cần được y tế hướng dẫn dùng thuốc dự phòng."
     ],
@@ -9262,17 +9291,17 @@ window.PULSE_DATA = {
      "approvedClinical": true,
      "checked": "2026-11-22",
      "lead": "Dành cho cha mẹ có con nhỏ, học sinh, sinh viên, người sống tập trung đông người.",
-     "heading": "Não mô cầu tiến triển rất nhanh: sốt kèm cứng gáy, ban tím là phải đi viện ngay",
+     "heading": "Nghi bệnh não mô cầu: gọi 115 ngay, không chờ ban tím",
      "urgent": {
-      "h": "Đến viện ngay",
+      "h": "Gọi cấp cứu 115 ngay khi nghi ngờ",
       "blocks": [
        {
-        "p": "Sốt cao đột ngột, đau đầu dữ dội, nôn, cổ cứng; nổi ban tím, chấm xuất huyết không mất khi ấn; lơ mơ, co giật; trẻ nhỏ bỏ bú, li bì, thóp phồng. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Sốt đột ngột, đau đầu dữ dội, nôn, cổ cứng; nổi ban tím, chấm xuất huyết không mất khi ấn; lơ mơ, co giật; trẻ nhỏ bỏ bú, li bì, thóp phồng. Nếu nghi bệnh não mô cầu, gọi cấp cứu 115 ngay. Không chờ xuất hiện ban tím. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24."
        }
       ]
      },
      "remember": [
-      "Sốt cao kèm đau đầu, cứng gáy hoặc ban tím: đến viện ngay, không chờ.",
+      "Nếu nghi bệnh não mô cầu, gọi cấp cứu 115 ngay. Không chờ xuất hiện ban tím.",
       "Tiêm vắc xin phòng não mô cầu theo tư vấn của nhân viên y tế.",
       "Người tiếp xúc gần với người bệnh cần được y tế hướng dẫn dùng thuốc dự phòng."
      ],
@@ -9329,7 +9358,7 @@ window.PULSE_DATA = {
      "quiz": [
       {
        "q": "Ban tím kèm sốt cao nên làm gì?",
-       "a": "Đến viện ngay, đây có thể là dấu hiệu não mô cầu."
+       "a": "Nếu nghi bệnh não mô cầu, gọi cấp cứu 115 ngay. Không chờ xuất hiện ban tím."
       },
       {
        "q": "Người ở cùng nhà với người bệnh cần làm gì?",
@@ -9341,6 +9370,16 @@ window.PULSE_DATA = {
        "t": "NHS. Meningitis.",
        "url": "https://www.nhs.uk/conditions/meningitis/",
        "org": "NHS"
+      },
+      {
+       "t": "CDC · Dấu hiệu và biến chứng não mô cầu",
+       "url": "https://www.cdc.gov/meningococcal/symptoms/",
+       "org": "CDC"
+      },
+      {
+       "t": "An Giang: Đầu số cấp cứu y tế 115",
+       "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang",
+       "org": "An Giang"
       }
      ],
      "unit": "Khoa Truyền nhiễm · Phòng Điều dưỡng"
