@@ -6968,7 +6968,7 @@ window.PULSE_DATA = {
      }
     ],
     "poster": {
-     "img": "img/gdsk/poster-ngung-tim-ep-tim.jpg",
+     "img": "img/gdsk/poster-ngung-tim-ep-tim-vi.svg",
      "caption": "Poster Ngừng tim: gọi người và ép tim ngay"
     },
     "posterExtra": [
@@ -12158,7 +12158,7 @@ window.PULSE_DATA = {
     "Mong quý người bệnh và thân nhân thực hiện tốt nội quy, chúc quý người bệnh sớm phục hồi sức khỏe."
    ],
    "video": {
-    "src": "video/khoa/yhct.mp4?v=20261204dongbo1",
+    "src": "video/khoa/yhct.mp4?v=20261214-phcn-vi",
     "poster": "video/khoa/yhct.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Y học cổ truyền - Phục hồi chức năng (khoảng 1 phút)"
    }
