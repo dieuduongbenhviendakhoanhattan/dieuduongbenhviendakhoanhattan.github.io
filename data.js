@@ -2715,7 +2715,7 @@ window.PULSE_DATA = {
      "img": "img/gdsk/poster-phong-loet-ti-de.jpg",
      "caption": "Poster Phòng loét tì đè"
     },
-    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261204giong1", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
+    "video": {"src": "video/gdsk/reel-phong-loet-ti-de.mp4?v=20261214-reel-vi5", "poster": "video/gdsk/reel-phong-loet-ti-de.jpg?v=20261204dongbo1", "caption": "Video: Phòng loét tì đè"}
    },
    {
     "group": "man",
@@ -5084,7 +5084,7 @@ window.PULSE_DATA = {
       "caption": "Video: Cúm mùa, nhận biết sớm và phòng lây"
      },
      {
-      "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261204reel1",
+      "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261214-reel-vi5",
       "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261204dongbo1",
       "caption": "Video: RSV và cúm ở trẻ khi giao mùa"
      }
@@ -6928,7 +6928,7 @@ window.PULSE_DATA = {
     "icon": "heart",
     "video": [
      {
-      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261204dongbo1",
+      "src": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4?v=20261214-reel-vi5",
       "poster": "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.jpg?v=20261204dongbo1",
       "caption": "Video: Sơ cứu ngừng tim ngoài cộng đồng"
      },
@@ -9347,7 +9347,7 @@ window.PULSE_DATA = {
     },
     "icon": "bug",
     "video": {
-     "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
+     "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261214-reel-vi5",
      "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
      "caption": "Video: Bệnh não mô cầu, dấu hiệu cần đi cấp cứu"
     },
@@ -12334,7 +12334,7 @@ window.PULSE_DATA = {
     ]
    ],
    "video": {
-    "src": "video/khoa/noi-tq.mp4?v=20261204dongbo1",
+    "src": "video/khoa/noi-tq.mp4?v=20261214-reel-vi5",
     "poster": "video/khoa/noi-tq.jpg?v=20261204dongbo1",
     "caption": "Video giới thiệu Khoa Nội Tổng quát (có lồng tiếng)"
    }
@@ -12558,7 +12558,7 @@ window.PULSE_DATA = {
      "caption": "Video giới thiệu Khoa Nhi (có lồng tiếng)"
     },
     {
-     "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261204reel1",
+     "src": "video/gdsk/reel-rsv-cum-o-tre.mp4?v=20261214-reel-vi5",
      "poster": "video/gdsk/reel-rsv-cum-o-tre.jpg?v=20261204dongbo1",
      "caption": "Video: RSV và cúm ở trẻ khi giao mùa"
     }
@@ -13026,7 +13026,7 @@ window.PULSE_DATA = {
      "caption": "Video giới thiệu Khoa Truyền nhiễm (có lồng tiếng)"
     },
     {
-     "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
+     "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261214-reel-vi5",
      "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
      "caption": "Video: Bệnh não mô cầu"
     },
@@ -14337,7 +14337,7 @@ window.PULSE_DATA = {
   },
   "truyen-nhiem": [
    {
-    "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261204reel1",
+    "src": "video/gdsk/reel-nao-mo-cau.mp4?v=20261214-reel-vi5",
     "poster": "video/gdsk/reel-nao-mo-cau.jpg?v=20261204dongbo1",
     "caption": "Video: Bệnh não mô cầu"
    },
