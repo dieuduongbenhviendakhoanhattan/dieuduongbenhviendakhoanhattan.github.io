@@ -1431,7 +1431,12 @@
       }
     });
   }
+  var afterVaccination = {"vi":{"urgent":"Cần cấp cứu ngay","signs":"Trẻ khó thở, tím tái, sưng môi hoặc họng, co giật hoặc khó đánh thức.","onsite":"Còn ở điểm tiêm: báo nhân viên y tế ngay.","offsite":"Đã rời điểm tiêm: gọi 115 ngay.","ed":"Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.","switchboard":"Tổng đài bệnh viện","ref":"Bộ Y tế: Thông tư 13/2026/TT-BYT, Điều 12 khoản 2 điểm c.","province":"Cổng thông tin tỉnh An Giang: Đầu số cấp cứu y tế 115.","reminder":"Ở lại điểm tiêm ít nhất 30 phút; theo dõi tại nhà ít nhất 24 giờ.","prompt":"Nếu trẻ sốt cao, quấy khóc kéo dài hoặc phát ban, liên hệ cơ sở y tế ngay để được đánh giá.","footer":"Hướng dẫn này không thay thế chỉ định của bác sĩ.","refs":[{"org":"","t":"Bộ Y tế: Thông tư 13/2026/TT-BYT, Điều 12 khoản 2 điểm c.","url":"https://bvdkbaclieu.gov.vn/upload/1000079/20260613/760_Thong-tu-13-2026-TT-BYT_92335354fb.pdf#page=6"},{"org":"WHO","t":"WHO: An toàn vắc xin","url":"https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"},{"org":"","t":"Cổng thông tin tỉnh An Giang: Đầu số cấp cứu y tế 115.","url":"https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"}],"contact":"Tổng đài bệnh viện: 0296 3562 357."},"en":{"urgent":"Get emergency help","signs":"Trouble breathing, blue lips or skin, swelling of the lips or throat, seizures, or being hard to wake.","onsite":"Still at the clinic? Alert staff immediately.","offsite":"Already left? Call 115 immediately.","ed":"The Emergency Department at Nhat Tan General Hospital is open 24/7.","switchboard":"Hospital switchboard","ref":"Vietnam Ministry of Health: Circular 13/2026/TT-BYT, Article 12(2)(c).","province":"An Giang Province: 115 medical emergency number.","reminder":"Stay at the vaccination site for at least 30 minutes. Watch your child at home for at least 24 hours.","prompt":"Seek prompt assessment from a healthcare facility if your child develops a high fever, cries for a prolonged period or develops a rash.","footer":"This guidance does not replace your doctor's advice.","refs":[{"org":"","t":"Vietnam Ministry of Health: Circular 13/2026/TT-BYT, Article 12(2)(c).","url":"https://bvdkbaclieu.gov.vn/upload/1000079/20260613/760_Thong-tu-13-2026-TT-BYT_92335354fb.pdf#page=6"},{"org":"WHO","t":"WHO: Vaccine safety","url":"https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"},{"org":"","t":"An Giang Province: 115 medical emergency number.","url":"https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"}],"contact":"Hospital switchboard: 0296 3562 357."},"km":{"urgent":"ត្រូវសង្គ្រោះបន្ទាន់","signs":"កុមារពិបាកដកដង្ហើម បបូរមាត់ឬស្បែកឡើងខៀវ ហើមបបូរមាត់ឬបំពង់ក ប្រកាច់ ឬពិបាកដាស់ឱ្យភ្ញាក់។","onsite":"បើនៅកន្លែងចាក់ សូមប្រាប់បុគ្គលិកសុខាភិបាលភ្លាមៗ។","offsite":"បើបានចាកចេញពីកន្លែងចាក់ សូមទូរសព្ទទៅលេខ 115 ភ្លាមៗ។","ed":"ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល ញ៉ាត់តឹន ទទួលអ្នកជំងឺ 24 ម៉ោងក្នុងមួយថ្ងៃ។","switchboard":"លេខទូរសព្ទមន្ទីរពេទ្យ","ref":"ក្រសួងសុខាភិបាលវៀតណាម៖ សារាចរលេខ 13/2026/TT-BYT មាត្រា 12(2)(c)។","province":"ខេត្តអានយ៉ាង៖ លេខសង្គ្រោះបន្ទាន់ផ្នែកវេជ្ជសាស្ត្រ 115។","reminder":"នៅកន្លែងចាក់វ៉ាក់សាំងយ៉ាងតិច 30 នាទី ហើយតាមដាននៅផ្ទះយ៉ាងតិច 24 ម៉ោង។","prompt":"បើកុមារក្តៅខ្លួនខ្លាំង យំយូរមិនឈប់ ឬមានកន្ទួល សូមទាក់ទងមណ្ឌលសុខាភិបាលភ្លាមៗ ដើម្បីទទួលការវាយតម្លៃ។","footer":"ការណែនាំនេះមិនជំនួសការណែនាំរបស់វេជ្ជបណ្ឌិតទេ។","refs":[{"org":"","t":"ក្រសួងសុខាភិបាលវៀតណាម៖ សារាចរលេខ 13/2026/TT-BYT មាត្រា 12(2)(c)។","url":"https://bvdkbaclieu.gov.vn/upload/1000079/20260613/760_Thong-tu-13-2026-TT-BYT_92335354fb.pdf#page=6"},{"org":"WHO","t":"WHO៖ សុវត្ថិភាពវ៉ាក់សាំង","url":"https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety"},{"org":"","t":"ខេត្តអានយ៉ាង៖ លេខសង្គ្រោះបន្ទាន់ផ្នែកវេជ្ជសាស្ត្រ 115។","url":"https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"}],"contact":"លេខទូរសព្ទមន្ទីរពេទ្យ: 0296 3562 357."}};
   function choosePoster(source, thumb) {
+    if (source.img.split("?")[0] === "img/gdsk/poster-theo-doi-tre-sau-tiem-chung.jpg") {
+      var vaccinationPoster = "img/gdsk/after-vax-20261214/"+state.lang+(thumb ? "-thumb" : "")+".webp";
+      return {img:vaccinationPoster, caption:chooseCopy("Poster Theo dõi trẻ sau tiêm chủng","After-vaccination poster","ផ្ទាំងព័ត៌មានអំពីការតាមដានកុមារក្រោយចាក់វ៉ាក់សាំង")};
+    }
     var localized = source.localized && source.localized[state.lang];
     if (localized) return {img:thumb ? localized.thumb : localized.img,caption:localized.caption};
     var copies = window.PULSE_POSTERS_KM || {};
@@ -1476,13 +1481,13 @@
         return value;
       }
       artBlocks(u, warningCopy(art.urgent.blocks));
-      if (tp.viFirst || (state.lang === "en" && art.link115 === true)) {
+      if (tp.viFirst || (state.lang === "en" && art.link115 === true) || tp.slug === "theo-doi-tre-sau-tiem-chung") {
         u.querySelectorAll("p").forEach(function (paragraph) {
           var text = paragraph.textContent;
           if (!/\b115\b/.test(text)) return;
           paragraph.textContent = "";
           text.split(/(\b115\b)/).forEach(function (part) {
-            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": state.lang === "en" && art.link115 === true ? "Call emergency services 115" : (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
+            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": tp.slug === "theo-doi-tre-sau-tiem-chung" ? chooseCopy("Gọi cấp cứu 115","Call emergency services 115","ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : state.lang === "en" && art.link115 === true ? "Call emergency services 115" : (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
             else if (part) paragraph.appendChild(document.createTextNode(part));
           });
         });
@@ -1619,6 +1624,26 @@
     }
     if (art && strokeUrgent) art = Object.assign({}, art, { urgent: strokeUrgent });
     if (neonatal) art = neonatal.article;
+    var afterVax = slug === "theo-doi-tre-sau-tiem-chung" && art ? afterVaccination[state.lang] : null;
+    if (afterVax) {
+      var av = afterVax;
+      var summary = av.signs + " " + av.onsite + " " + av.offsite;
+      var sections = art.sections.map(function (sec) {
+        return Object.assign({}, sec, {blocks:sec.blocks.map(function (block) {
+          return block.note && /0296 3562 357/.test(block.note) ? {note:av.prompt + " " + av.contact} : block;
+        })});
+      });
+      var remembered = state.lang === "en" ? art.remember : [av.reminder,art.remember[1],av.onsite + " " + av.offsite];
+      var check = art.quiz.map(function (q,i) {
+        return Object.assign({},q,{a:i === 0 ? av.reminder : av.prompt + " " + av.signs + " " + av.onsite + " " + av.offsite});
+      });
+      var refs = av.refs.slice();
+      if (state.lang === "en") refs.splice(2,0,art.refs[2]);
+      art = Object.assign({},art,{
+        urgent:{h:av.urgent,blocks:[{p:summary},{p:av.ed}]},
+        refs:refs, sections:sections, remember:remembered, quiz:check
+      });
+    }
     var knowledge = state.lang === "vi" && typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug) : null;
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g, knowledge);
@@ -1682,7 +1707,7 @@
       el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
       el("p", { text: L("Quét mã để mở lại trang này trên điện thoại. Khoa có thể in mã này lên tờ bướm, poster.", "Scan to reopen this page on your phone. Wards can print this code on leaflets and posters.") }),
     ]));
-    pageView.appendChild(el("p", { class: "page-note", text: L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
+    pageView.appendChild(el("p", { class: "page-note", text: afterVax ? afterVax.footer : L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
     pageView.appendChild(chooserNav(false));
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
