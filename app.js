@@ -1658,7 +1658,7 @@
         refs:refs, sections:sections, remember:remembered, quiz:check
       });
     }
-    var knowledge = state.lang === "vi" && typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug) : null;
+    var knowledge = typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug, state.lang) : null;
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g, knowledge);
     } else if (art) {
