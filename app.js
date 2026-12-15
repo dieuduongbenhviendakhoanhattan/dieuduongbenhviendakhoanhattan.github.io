@@ -2084,7 +2084,315 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
   }
   window.addEventListener("hashchange", function () { route(true); });
 
+  var gdskCoreTopics = DATA.gdsk.topics.slice();
+  var gdskViSupplement = [
+  {
+    "slug": "dau-bung-thay-doi-di-tieu",
+    "group": "ck",
+    "khoa": "Khoa Khám bệnh",
+    "icon": "alert",
+    "viFirst": true,
+    "title": "Đau bụng và thay đổi thói quen đi tiêu: Khi nào nên đi khám?",
+    "points": [
+      "Đầy bụng, đau bụng, táo bón hoặc tiêu chảy có nhiều nguyên nhân. Tên gọi chung “rối loạn chức năng ruột chưa xác định” không khẳng định bạn mắc hội chứng ruột kích thích. Điều quan trọng là theo dõi triệu chứng và đi khám nếu tình trạng kéo dài hoặc tái diễn."
+    ],
+    "article": {
+      "layout": "v2",
+      "version": "01",
+      "approvedClinical": true,
+      "unit": "Khoa Khám bệnh",
+      "sections": [
+        {
+          "h": "Điều cần biết",
+          "blocks": [
+            {
+              "p": "Đầy bụng, đau bụng, táo bón hoặc tiêu chảy có nhiều nguyên nhân. Tên gọi chung “rối loạn chức năng ruột chưa xác định” không khẳng định bạn mắc hội chứng ruột kích thích. Điều quan trọng là theo dõi triệu chứng và đi khám nếu tình trạng kéo dài hoặc tái diễn."
+            }
+          ]
+        },
+        {
+          "h": "Nên làm",
+          "blocks": [
+            {
+              "p": "Ghi thời điểm đau, số lần và dạng phân, các thức ăn có liên quan và thuốc đang dùng. Mang kết quả khám cũ nếu có. Không tự loại bỏ nhiều nhóm thực phẩm hoặc dùng thuốc cầm tiêu chảy hay thuốc nhuận tràng kéo dài mà không hỏi nhân viên y tế."
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis",
+          "t": "NIDDK - Chẩn đoán hội chứng ruột kích thích"
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/bleeding-from-the-bottom-rectal-bleeding/",
+          "t": "NHS - Chảy máu trực tràng"
+        }
+      ],
+      "urgent": {
+        "h": "Khi cần đi khám",
+        "blocks": [
+          {
+            "p": "Đi khám sớm nếu thấy máu trong phân hoặc sụt cân không chủ ý. Nếu chảy máu nhiều hoặc choáng, đi cấp cứu ngay."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nghi-nhiem-vi-rut-duong-ho-hap",
+    "group": "tn",
+    "khoa": "Khoa Truyền nhiễm",
+    "icon": "alert",
+    "viFirst": true,
+    "title": "Nghi nhiễm vi-rút đường hô hấp: Theo dõi gì sau khi khám?",
+    "points": [
+      "Ho, sổ mũi, đau họng hoặc sốt có thể gặp ở nhiều bệnh đường hô hấp. Chỉ dựa vào triệu chứng thường không biết chính xác do vi-rút nào. Hãy làm theo lời dặn sau khám."
+    ],
+    "article": {
+      "layout": "v2",
+      "version": "01",
+      "approvedClinical": true,
+      "unit": "Khoa Truyền nhiễm",
+      "sections": [
+        {
+          "h": "Điều cần biết",
+          "blocks": [
+            {
+              "p": "Ho, sổ mũi, đau họng hoặc sốt có thể gặp ở nhiều bệnh đường hô hấp. Chỉ dựa vào triệu chứng thường không biết chính xác do vi-rút nào. Hãy làm theo lời dặn sau khám."
+            }
+          ]
+        },
+        {
+          "h": "Theo dõi và hạn chế lây",
+          "blocks": [
+            {
+              "p": "Ghi ngày bắt đầu bệnh và các dấu hiệu mới. Khi còn triệu chứng, nên ở nhà nếu có thể, hạn chế tiếp xúc gần, rửa tay, che miệng khi ho và đeo khẩu trang vừa vặn nếu phải ở gần người khác. Không tự dùng kháng sinh để trị vi-rút."
+            }
+          ]
+        },
+        {
+          "h": "Khi nào cần đi khám lại?",
+          "blocks": [
+            {
+              "p": "Liên hệ cơ sở y tế nếu bệnh nặng lên, hoặc sốt hay ho đã giảm rồi quay lại. Trẻ nhỏ, người cao tuổi, người mang thai hoặc người có bệnh nền nên liên hệ sớm để được hướng dẫn."
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "url": "https://www.cdc.gov/respiratory-viruses/about/",
+          "t": "CDC - Bệnh đường hô hấp, dấu hiệu cảnh báo và nhóm nguy cơ"
+        },
+        {
+          "url": "https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html",
+          "t": "CDC - Hạn chế lây khi đang bệnh"
+        },
+        {
+          "url": "https://medlineplus.gov/antibiotics.html",
+          "t": "MedlinePlus - Kháng sinh"
+        },
+        {
+          "url": "https://tracuu-mythoi.angiang.gov.vn/thong-bao-ve-viec-goi-cap-cuu-qua-dau-so-115-tren-dia-ban-tinh-giang",
+          "t": "An Giang - Đầu số cấp cứu 115"
+        }
+      ],
+      "lead": "người đã đi khám vì nghi nhiễm vi-rút đường hô hấp nhưng chưa rõ loại. Không áp dụng bài này cho mọi trường hợp nhiễm vi-rút chưa xác định.",
+      "urgent": {
+        "h": "Gọi 115 ngay",
+        "blocks": [
+          {
+            "p": "Gọi 115 ngay nếu khó thở, đau hoặc tức ngực kéo dài, lơ mơ hoặc khó đánh thức. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "dau-thai-con-cao-cuoi-thai-ky",
+    "group": "me",
+    "khoa": "Khoa Phụ sản",
+    "icon": "baby",
+    "viFirst": true,
+    "title": "Đầu thai còn cao cuối thai kỳ: Khi nào cần liên hệ khoa Phụ sản?",
+    "points": [
+      "“Đầu thai còn cao” thường có nghĩa đầu bé chưa xuống sâu vào khung chậu tại thời điểm khám. Chỉ riêng dấu hiệu này không kết luận cách sinh. Khoa Phụ sản sẽ theo dõi theo tuổi thai, kết quả khám và diễn tiến chuyển dạ. Khi đầu còn cao, vỡ ối có thể làm tăng nguy cơ sa dây rốn."
+    ],
+    "article": {
+      "layout": "v2",
+      "version": "01",
+      "approvedClinical": true,
+      "unit": "Khoa Phụ sản",
+      "sections": [
+        {
+          "h": "Điều cần biết",
+          "blocks": [
+            {
+              "p": "“Đầu thai còn cao” thường có nghĩa đầu bé chưa xuống sâu vào khung chậu tại thời điểm khám. Chỉ riêng dấu hiệu này không kết luận cách sinh. Khoa Phụ sản sẽ theo dõi theo tuổi thai, kết quả khám và diễn tiến chuyển dạ. Khi đầu còn cao, vỡ ối có thể làm tăng nguy cơ sa dây rốn."
+            }
+          ]
+        },
+        {
+          "h": "Nên làm",
+          "blocks": [
+            {
+              "p": "Hỏi trong lần khám kế tiếp: “Nếu nghi vỡ ối, tôi cần đến đâu và liên hệ ai?” Nếu thấy nước chảy thành dòng hoặc rỉ liên tục nghi vỡ ối, liên hệ khoa Phụ sản ngay, không chờ đau bụng. Không tự thăm âm đạo. Nếu bé cử động ít rõ rệt so với thường ngày, liên hệ khoa ngay."
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/umbilical-cord-prolapse-in-late-pregnancy/",
+          "t": "RCOG - Sa dây rốn cuối thai kỳ"
+        },
+        {
+          "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/when-your-waters-break-prematurely/",
+          "t": "RCOG - Khi vỡ ối sớm"
+        },
+        {
+          "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+          "t": "NHS - Cử động của thai"
+        },
+        {
+          "t": "Cổng thông tin điện tử tỉnh An Giang - Đầu số cấp cứu 115",
+          "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"
+        }
+      ],
+      "urgent": {
+        "h": "Khi cần cấp cứu",
+        "blocks": [
+          {
+            "p": "Nếu nhìn thấy hoặc cảm thấy dây rốn ở âm đạo, gọi 115 ngay và làm theo hướng dẫn cấp cứu; không chạm hoặc đẩy dây rốn vào."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "xet-nghiem-ure-tang",
+    "group": "ck",
+    "khoa": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc",
+    "icon": "alert",
+    "viFirst": true,
+    "title": "Xét nghiệm urê tăng: Vì sao cần xem cùng chức năng thận?",
+    "points": [
+      "Urê tăng là dấu hiệu xét nghiệm, không đồng nghĩa suy thận hoặc chắc chắn do thận. Mất nước hoặc giảm lượng máu đến thận là những khả năng bác sĩ xem xét. Bác sĩ cần đánh giá nguyên nhân và nguy cơ tổn thương thận cùng creatinin, lượng nước tiểu, triệu chứng và thuốc đang dùng."
+    ],
+    "article": {
+      "layout": "v2",
+      "version": "01",
+      "approvedClinical": true,
+      "unit": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc",
+      "sections": [
+        {
+          "h": "Điều cần biết",
+          "blocks": [
+            {
+              "p": "Urê tăng là dấu hiệu xét nghiệm, không đồng nghĩa suy thận hoặc chắc chắn do thận. Mất nước hoặc giảm lượng máu đến thận là những khả năng bác sĩ xem xét. Bác sĩ cần đánh giá nguyên nhân và nguy cơ tổn thương thận cùng creatinin, lượng nước tiểu, triệu chứng và thuốc đang dùng."
+            }
+          ]
+        },
+        {
+          "h": "Nên làm",
+          "blocks": [
+            {
+              "p": "Mang xét nghiệm cũ và danh sách thuốc. Báo nếu vừa nôn, tiêu chảy, ăn uống kém hoặc tiểu ít hơn bình thường. Không tự truyền dịch, uống thật nhiều nước hay tự ngừng thuốc; cách bù dịch phụ thuộc nguyên nhân và các bệnh kèm theo."
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "url": "https://www.nhs.uk/conditions/acute-kidney-injury/",
+          "t": "NHS - Tổn thương thận cấp"
+        },
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki",
+          "t": "MSD Manual - Tổn thương thận cấp, nguyên nhân trước thận"
+        },
+        {
+          "t": "Cổng thông tin điện tử tỉnh An Giang - Đầu số cấp cứu 115",
+          "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"
+        }
+      ],
+      "urgent": {
+        "h": "Khi cần đi khám",
+        "blocks": [
+          {
+            "p": "Tiểu giảm rõ, nôn kéo dài hoặc không uống được: đi khám ngay. Khó thở nặng, lơ mơ hoặc ngất: gọi 115."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "te-quanh-mieng-co-quap-tay-chan",
+    "group": "ck",
+    "khoa": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc",
+    "icon": "alert",
+    "viFirst": true,
+    "title": "Tê quanh miệng, co quắp tay chân: Không tự bổ sung canxi",
+    "points": [
+      "Tê quanh miệng và co quắp bàn tay hoặc bàn chân có thể gặp khi canxi máu thấp, nhưng không thể xác định nguyên nhân chỉ từ dấu hiệu bên ngoài. Co quắp cơ không phải lúc nào cũng là cơn động kinh; bác sĩ cần đánh giá triệu chứng và xét nghiệm."
+    ],
+    "article": {
+      "layout": "v2",
+      "version": "01",
+      "approvedClinical": true,
+      "unit": "Khoa Cấp cứu – Hồi sức tích cực và Chống độc",
+      "sections": [
+        {
+          "h": "Điều cần biết",
+          "blocks": [
+            {
+              "p": "Tê quanh miệng và co quắp bàn tay hoặc bàn chân có thể gặp khi canxi máu thấp, nhưng không thể xác định nguyên nhân chỉ từ dấu hiệu bên ngoài. Co quắp cơ không phải lúc nào cũng là cơn động kinh; bác sĩ cần đánh giá triệu chứng và xét nghiệm."
+            }
+          ]
+        },
+        {
+          "h": "Nên làm",
+          "blocks": [
+            {
+              "p": "Nếu mới xuất hiện hoặc tái diễn, đi khám sớm; báo thời điểm bắt đầu và thuốc, thực phẩm bổ sung đang dùng. Không cố kéo duỗi tay chân, không tự tăng liều canxi hoặc vitamin D. Nếu có bệnh thận hoặc mới phẫu thuật vùng cổ, báo cho nhân viên y tế."
+            }
+          ]
+        }
+      ],
+      "refs": [
+        {
+          "url": "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia",
+          "t": "MSD Manual - Hạ canxi máu và biểu hiện tetany"
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/epilepsy/first-aid/",
+          "t": "NHS - Sơ cứu khi có cơn co giật"
+        },
+        {
+          "t": "Cổng thông tin điện tử tỉnh An Giang - Đầu số cấp cứu 115",
+          "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang"
+        }
+      ],
+      "urgent": {
+        "h": "Khi cần cấp cứu",
+        "blocks": [
+          {
+            "p": "Co thắt kèm khó thở, co giật hoặc mất ý thức: gọi 115. Không cho người chưa tỉnh hẳn ăn, uống hay uống thuốc."
+          }
+        ]
+      }
+    }
+  }
+];
+  function syncGdskLanguage() {
+    DATA.gdsk.topics = state.lang === "vi" ? gdskCoreTopics.concat(gdskViSupplement) : gdskCoreTopics.slice();
+    if (state.lang !== "vi" && gdskViSupplement.some(function (tp) { return location.hash === "#/gdsk/" + tp.slug; })) {
+      window.history.replaceState(null, "", "#/gdsk");
+    }
+  }
   function renderAll() {
+    syncGdskLanguage();
     applyI18n();
     renderTabs();
     renderNews();
