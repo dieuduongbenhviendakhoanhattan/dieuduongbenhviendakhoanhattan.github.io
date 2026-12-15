@@ -2137,6 +2137,11 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           }
         ]
       }
+    },
+    "poster": {
+      "img": "img/gdsk/bo-sung-vi-20261215/dau-bung-thay-doi-di-tieu.webp",
+      "thumb": "img/gdsk/bo-sung-vi-20261215/dau-bung-thay-doi-di-tieu-thumb.webp",
+      "caption": "Poster: Đau bụng và thay đổi thói quen đi tiêu: Khi nào nên đi khám?"
     }
   },
   {
@@ -2207,6 +2212,11 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           }
         ]
       }
+    },
+    "poster": {
+      "img": "img/gdsk/bo-sung-vi-20261215/nghi-nhiem-vi-rut-duong-ho-hap.webp",
+      "thumb": "img/gdsk/bo-sung-vi-20261215/nghi-nhiem-vi-rut-duong-ho-hap-thumb.webp",
+      "caption": "Poster: Nghi nhiễm vi-rút đường hô hấp: Theo dõi gì sau khi khám?"
     }
   },
   {
@@ -2268,6 +2278,11 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           }
         ]
       }
+    },
+    "poster": {
+      "img": "img/gdsk/bo-sung-vi-20261215/dau-thai-con-cao-cuoi-thai-ky.webp",
+      "thumb": "img/gdsk/bo-sung-vi-20261215/dau-thai-con-cao-cuoi-thai-ky-thumb.webp",
+      "caption": "Poster: Đầu thai còn cao cuối thai kỳ: Khi nào cần liên hệ khoa Phụ sản?"
     }
   },
   {
@@ -2325,6 +2340,11 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           }
         ]
       }
+    },
+    "poster": {
+      "img": "img/gdsk/bo-sung-vi-20261215/xet-nghiem-ure-tang.webp",
+      "thumb": "img/gdsk/bo-sung-vi-20261215/xet-nghiem-ure-tang-thumb.webp",
+      "caption": "Poster: Xét nghiệm urê tăng: Vì sao cần xem cùng chức năng thận?"
     }
   },
   {
@@ -2382,6 +2402,11 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           }
         ]
       }
+    },
+    "poster": {
+      "img": "img/gdsk/bo-sung-vi-20261215/te-quanh-mieng-co-quap-tay-chan.webp",
+      "thumb": "img/gdsk/bo-sung-vi-20261215/te-quanh-mieng-co-quap-tay-chan-thumb.webp",
+      "caption": "Poster: Tê quanh miệng, co quắp tay chân: Không tự bổ sung canxi"
     }
   }
 ];
