@@ -1219,9 +1219,19 @@
       return t.slug !== skip && t.video && [].concat(t.video).some(function (x) { return String(x.src).split("?")[0] === k; });
     });
   }
+  var subtitledEducationReels = new Set(["reel-phong-te-nga-dien-thoai-noi-bo.mp4", "video/gdsk/reel-an-toan-nguoi-benh.mp4", "video/gdsk/reel-an-toan-tiem-chung.mp4", "video/gdsk/reel-cac-buoc-di-kham-benh.mp4", "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4", "video/gdsk/reel-cum-mua.mp4", "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4", "video/gdsk/reel-dung-thuoc-an-toan.mp4", "video/gdsk/reel-giam-muoi.mp4", "video/gdsk/reel-nao-mo-cau.mp4", "video/gdsk/reel-phong-loet-ti-de.mp4", "video/gdsk/reel-rsv-cum-o-tre.mp4", "video/gdsk/reel-rua-tay-dung-cach.mp4", "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.mp4", "video/gdsk/reel-sau-mo-mong-thit.mp4", "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4", "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4"]);
   function reelFigure(vd, skip) {
     var v = el("video", { controls: "", playsinline: "", preload: "none", poster: vd.poster || "", src: vd.src });
     v.setAttribute("aria-label", tr(vd.caption));
+    var reelPath = String(vd.src || "").split("?")[0];
+    if (subtitledEducationReels.has(reelPath)) {
+      var stem = reelPath.split("/").pop().replace(/\.mp4$/, "");
+      [["en", "English"], ["km", "ខ្មែរ"]].forEach(function (pair) {
+        var attrs = { kind: "subtitles", srclang: pair[0], label: pair[1], src: "video/gdsk/subtitles/" + stem + "." + pair[0] + ".vtt?v=20261215" };
+        if (state.lang === pair[0]) attrs.default = "";
+        v.appendChild(el("track", attrs));
+      });
+    }
     var kids = [v, el("figcaption", { text: tr(vd.caption) })];
     if (vd.homeCommunication) kids.push(el("a", { class: "reel-read-btn", href: "#comm-section", text: chooseCopy("Xem phương châm giao tiếp →", "See communication principles →", "មើលគោលការណ៍ទំនាក់ទំនង →") }));
     var tps = reelTopics(vd, skip);
