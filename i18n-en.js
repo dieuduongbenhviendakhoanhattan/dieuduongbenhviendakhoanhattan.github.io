@@ -100,7 +100,7 @@ window.PULSE_EN = {
 "Điện thoại": "Phone",
 "Tổng đài bệnh viện 24/24": "Hospital switchboard 24/7",
 "Tổng đài bệnh viện 24/24: 0296 3562 357": "Hospital switchboard 24/7: 0296 3562 357",
-"Liên hệ công tác: 0296 3562 678": "Work enquiries: 0296 3562 678",
+"Liên hệ công việc: 0296 3562 678": "Work enquiries: 0296 3562 678",
 "Thời gian làm việc": "Working hours",
 "Phòng Điều dưỡng: thứ Hai đến thứ Sáu: sáng 7 giờ – 11 giờ, chiều 13 giờ – 17 giờ.": "Nursing Department: Monday to Friday, 7:00 – 11:00 and 13:00 – 17:00.",
 "Thứ Bảy: sáng 7 giờ – 11 giờ.": "Saturday: 7:00 – 11:00.",
