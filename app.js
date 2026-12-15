@@ -1453,7 +1453,7 @@
     if (state.lang === "vi") {
       var oldSource = source.img.split("?")[0];
       var nextA4 = Object.prototype.hasOwnProperty.call(viPosterA4Set74, topicSlug) ? viPosterA4Set74[topicSlug] : (Object.prototype.hasOwnProperty.call(viPosterA4Set74Extra, oldSource) ? viPosterA4Set74Extra[oldSource] : null);
-      if (nextA4) return { img: "img/gdsk/vi-a4-20261215-set74/" + nextA4[0], caption: "Poster: " + nextA4[1] };
+      if (nextA4) return { img: "img/gdsk/vi-a4-20261215-set74qr/" + nextA4[0], caption: "Poster: " + nextA4[1] };
     }
     if (state.lang === "vi" && source.img.split("?")[0] === "img/gdsk/info-cap-cuu-ngung-tim-trong-benh-vien.jpg") {
       return { img: "img/gdsk/vi-a4-20261215-dot10/001-ngung-tim-ep-tim.webp", caption: "Poster: Cấp cứu ngừng tim trong bệnh viện (dành cho nhân viên y tế)" };
