@@ -1460,11 +1460,14 @@
     }
     if (state.lang === "vi" && Object.prototype.hasOwnProperty.call(viPosterA4Dec15, topicSlug)) {
       var a4 = viPosterA4Dec15[topicSlug];
-      return { img: "img/gdsk/vi-a4-20261215-dot10/" + a4[0], caption: "Poster: " + a4[1] };
+      return { img: "img/gdsk/vi-a4-20261215-set88-detail/" + a4[0], caption: "Poster: " + a4[1] };
     }
     if (source.img.split("?")[0] === "img/gdsk/poster-theo-doi-tre-sau-tiem-chung.jpg") {
       var vaccinationPoster = "img/gdsk/after-vax-20261214/"+state.lang+(thumb ? "-thumb" : "")+".webp";
       return {img:vaccinationPoster, caption:chooseCopy("Poster Theo dõi trẻ sau tiêm chủng","After-vaccination poster","ផ្ទាំងព័ត៌មានអំពីការតាមដានកុមារក្រោយចាក់វ៉ាក់សាំង")};
+    }
+    if ((state.lang === "en" || state.lang === "km") && (topicSlug === "phong-te-nga-khi-nam-vien" || source.img.split("?")[0] === "poster-phong-te-nga-dien-thoai-noi-bo.webp")) {
+      return {img: "img/gdsk/fall-20261215-detail/" + state.lang + "-phong-te-nga-khi-nam-vien.webp", caption: state.lang === "en" ? "Poster: Preventing falls in hospital" : "ផ្ទាំងព័ត៌មាន៖ ការពារការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ"};
     }
     var localized = source.localized && source.localized[state.lang];
     if (localized) return {img:thumb ? localized.thumb : localized.img,caption:localized.caption};
