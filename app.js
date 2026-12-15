@@ -1493,8 +1493,16 @@
     if (art.approvedClinical) return chooseCopy(" · Đã duyệt chuyên môn", " · Clinically reviewed", " · បានពិនិត្យ និងអនុម័តដោយអ្នកជំនាញ");
     return "";
   }
+  function articleNhatTanEmergencyAvailability() {
+    return chooseCopy(
+      "Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.",
+      "The Emergency Department at Nhat Tan General Hospital is open 24/7.",
+      "ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân ទទួលអ្នកជំងឺ 24 ម៉ោងក្នុងមួយថ្ងៃ។"
+    );
+  }
   function renderArticleV2(tp, art, g, knowledge) {
     var strokeEmergency = tp.slug === "nhan-biet-som-dot-quy";
+    var emergencyAvailabilityInWarning = false;
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
       hospitalLogo(),
@@ -1538,19 +1546,17 @@
         el("span", { text: callLabel }),
         el("strong", { text: "115" }),
       ]));
-      if (calls115) {
-        var localEmergency = chooseCopy(
-          "Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.",
-          "Nhat Tan General Hospital's Emergency Department is open 24/7.",
-          "ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân ទទួលអ្នកជំងឺ 24 ម៉ោងក្នុងមួយថ្ងៃ។"
-        );
-        var nearestEmergency = cardiacArrest ? "" : chooseCopy(
+      var nearestEmergency = cardiacArrest ? "" : chooseCopy(
           "Nếu nhân viên cấp cứu hướng dẫn đến cơ sở y tế, hãy đến khoa Cấp cứu gần nhất. Không tự lái xe. ",
           "If emergency staff advise going to a medical facility, go to the nearest emergency department. Do not drive yourself. ",
           "បើបុគ្គលិកសង្គ្រោះបន្ទាន់ណែនាំឱ្យទៅមណ្ឌលសុខាភិបាល សូមទៅផ្នែកសង្គ្រោះបន្ទាន់ដែលនៅជិតបំផុត។ កុំបើកបរដោយខ្លួនឯង។ "
         );
-        u.appendChild(el("p", { text: nearestEmergency + localEmergency }));
-      }
+      if (calls115 && nearestEmergency) u.appendChild(el("p", { text: nearestEmergency.trim() }));
+      var emergencyText = u.textContent || "";
+      var hasEmergencyInstructions = calls115 || /(?:^|\D)115(?:\D|$)/.test(emergencyText) || /១១៥/.test(emergencyText);
+      var hasAvailability = /(?:Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân[^.!?]{0,45}24\/24|(?:Emergency Department[^.!?]{0,100}Nhat Tan|Nhat Tan[^.!?]{0,100}Emergency Department)[^.!?]{0,65}(?:24\/7|24 hours)|ផ្នែកសង្គ្រោះបន្ទាន់[^។]{0,170}(?:24|២៤)\s*ម៉ោង)/i.test(emergencyText);
+      if (hasEmergencyInstructions && !hasAvailability) u.appendChild(el("p", { class: "art-nt-emergency-hours", text: articleNhatTanEmergencyAvailability() }));
+      emergencyAvailabilityInWarning = hasAvailability || hasEmergencyInstructions;
       pageView.appendChild(u);
     }
     if (knowledge) pageView.append(knowledge.pre, knowledge.content);
@@ -1580,7 +1586,8 @@
       el("h2", { text: L("Liên hệ Bệnh viện Đa khoa Nhật Tân", "Contact Nhat Tan General Hospital") }),
       el("a", { class: "art-btn art-btn-call", href: "tel:02963562357" }, [el("span", { text: chooseCopy("Gọi tổng đài bệnh viện 24/24", "Call hospital switchboard 24/7", "ទូរសព្ទទៅលេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង") }), el("strong", { text: "0296 3562 357" })]),
       el("a", { class: "art-btn art-btn-work", href: "tel:02963562678" }, [el("span", { text: L("Gọi liên hệ công tác", "Call administrative contact") }), el("strong", { text: "0296 3562 678" })]),
-      el("p", { text: L("Nhật Tân 24/24. Khi ở xa: đến bệnh viện, cơ sở y tế gần nhất.", "Nhat Tan 24/7. If you are far away: go to the nearest hospital or health facility.") }),
+      emergencyAvailabilityInWarning ? null : el("p", { class: "art-nt-emergency-hours", text: articleNhatTanEmergencyAvailability() }),
+      el("p", { text: chooseCopy("Khi ở xa: đến bệnh viện hoặc cơ sở y tế gần nhất.", "If you are far away, go to the nearest hospital or health facility.", "បើនៅឆ្ងាយ សូមទៅមន្ទីរពេទ្យ ឬមណ្ឌលសុខាភិបាលដែលនៅជិតបំផុត។") }),
       el("p", { text: L("Địa chỉ: 32 Phạm Ngọc Thạch, Khóm Châu Long 7, Phường Châu Đốc, Tỉnh An Giang.", "Address: 32 Pham Ngoc Thach, Chau Long 7, Chau Doc Ward, An Giang Province.") }),
     ]));
     if (art.refs && art.refs.length) {
