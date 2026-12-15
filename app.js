@@ -1095,7 +1095,7 @@
     pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#dept-section", text: L("← Truyền thông", "← Health communication") }));
     pageView.appendChild(el("div", { class: "unit-head" }, [
-      el("img", { class: "art-logo", src: "logo-nhattan.png?v=20261204brand1", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
+      hospitalLogo(),
       el("span", { class: "tag", style: "--c:#0b4f9c", text: tr(g.groupLabel) }),
     ]));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(u.name) }));
@@ -1465,6 +1465,11 @@
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
     ]);
   }
+  // One official hospital lockup for the department and patient-education views.
+  function hospitalLogo() {
+    return el("img", { class: "art-logo nt-hospital-logo", src: "logo-nhattan.png?v=20261204brand1", alt: chooseCopy("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo", "និមិត្តសញ្ញាមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân"), width: "990", height: "320", decoding: "async" });
+  }
+
   function articleApproval(art) {
     if (art.issued) return chooseCopy(" · Đã ký ban hành", " · Officially issued", " · បានចេញជាផ្លូវការ");
     if (art.approvedClinical) return chooseCopy(" · Đã duyệt chuyên môn", " · Clinically reviewed", " · បានពិនិត្យ និងអនុម័តដោយអ្នកជំនាញ");
@@ -1474,7 +1479,7 @@
     var strokeEmergency = tp.slug === "nhan-biet-som-dot-quy";
     pageView.classList.add("art-v2");
     pageView.appendChild(el("div", { class: "art-head" }, [
-      el("img", { class: "art-logo", src: "logo-nhattan.png?v=20261204brand1", alt: L("Logo Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital logo"), width: "129", height: "40" }),
+      hospitalLogo(),
       art.lead ? el("p", { class: "art-lead", text: art.lead }) : null,
       art.heading ? el("p", { class: "art-action", text: art.heading }) : null,
     ]));

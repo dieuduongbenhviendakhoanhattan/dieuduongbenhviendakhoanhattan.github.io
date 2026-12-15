@@ -1224,3 +1224,32 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
   .hero-hospital { grid-row: 1; }
   .hero-hospital img { border-radius: 8px; }
 }
+
+/* Logo Bệnh viện Nhật Tân: cùng tệp gốc, giữ tỉ lệ 990:320.
+   Khung trắng chỉ tạo độ tương phản, không đổi màu hoặc kéo giãn logo. */
+.nt-hospital-logo {
+  display:block;
+  flex:none;
+  height:auto;
+  box-sizing:content-box;
+  object-fit:contain;
+  border-radius:8px;
+  background:#fff;
+  padding:4px 7px;
+}
+.brand-logo.nt-hospital-logo { width:134px; }
+.tt-logo.nt-hospital-logo { width:min(176px, 33vw); padding:9px 12px; box-shadow:0 0 0 1px rgba(255,255,255,.22); }
+.art-logo.nt-hospital-logo, .unit-head .art-logo.nt-hospital-logo {
+  width:128px;
+  justify-self:start;
+  padding:4px 7px;
+  border-radius:8px;
+}
+.footer-hospital-logo.nt-hospital-logo { width:134px; margin:0 0 12px; }
+@media (max-width:640px) {
+  .brand-logo.nt-hospital-logo { width:92px; padding:3px 5px; }
+  .tt-logo.nt-hospital-logo { width:min(145px, 51vw); align-self:flex-start; }
+}
+@media (max-width:400px) {
+  .brand-logo.nt-hospital-logo { width:80px; padding:3px 4px; }
+}
