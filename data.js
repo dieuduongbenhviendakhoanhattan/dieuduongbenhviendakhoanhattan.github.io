@@ -703,13 +703,13 @@ window.PULSE_DATA = {
       "en": [
        "Tổng đài bệnh viện 24/24: 0296 3562 357",
        "Đường dây nóng: 0855 08 03 04 (có Zalo)",
-       "Liên hệ công tác: 0296 3562 678",
+       "Liên hệ công việc: 0296 3562 678",
        "Email: benhviennhattan@gmail.com"
       ],
       "vi": [
        "Tổng đài bệnh viện 24/24: 0296 3562 357",
        "Đường dây nóng: 0855 08 03 04 (có Zalo)",
-       "Liên hệ công tác: 0296 3562 678",
+       "Liên hệ công việc: 0296 3562 678",
        "Email: benhviennhattan@gmail.com"
       ]
      }
@@ -1532,8 +1532,8 @@ window.PULSE_DATA = {
       "en": "Which number do I call?"
      },
      "p": {
-      "vi": "Tổng đài bệnh viện 24/24: 0296 3562 357. Cấp cứu y tế: gọi 115. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24. Liên hệ công tác: 0296 3562 678.",
-      "en": "Hospital switchboard 24/7: 0296 3562 357. For medical emergencies, call 115. The Emergency Department at Nhat Tan General Hospital is open 24/7. Administrative contact: 0296 3562 678."
+      "vi": "Tổng đài bệnh viện 24/24: 0296 3562 357. Cấp cứu y tế: gọi 115. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24. Liên hệ công việc: 0296 3562 678.",
+      "en": "Hospital switchboard 24/7: 0296 3562 357. For medical emergencies, call 115. The Emergency Department at Nhat Tan General Hospital is open 24/7. Work enquiries: 0296 3562 678."
      }
     },
     {
@@ -12181,7 +12181,7 @@ window.PULSE_DATA = {
      "0296 3562 357"
     ],
     [
-     "Liên hệ công tác",
+     "Liên hệ công việc",
      "0296 3562 678"
     ]
    ],
@@ -12856,7 +12856,7 @@ window.PULSE_DATA = {
      "0296 3562 357"
     ],
     [
-     "Liên hệ công tác",
+     "Liên hệ công việc",
      "0296 3562 678"
     ]
    ],
@@ -12924,7 +12924,7 @@ window.PULSE_DATA = {
      "0296 3562 357"
     ],
     [
-     "Liên hệ công tác",
+     "Liên hệ công việc",
      "0296 3562 678"
     ],
     [
