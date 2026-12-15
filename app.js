@@ -1507,7 +1507,7 @@
     pageView.appendChild(el("div", { class: "art-head" }, [
       hospitalLogo(),
       art.lead ? el("p", { class: "art-lead", text: art.lead }) : null,
-      art.heading ? el("p", { class: "art-action", text: art.heading }) : null,
+      art.heading ? el("p", Object.assign({ class: "art-action", text: art.heading }, exactHandwashVietnamese(tp.slug))) : null,
     ]));
     if (art.urgent) {
       var u = el("section", { class: "art-urgent", "aria-labelledby": "art-urgent-h" }, [el("h2", { id: "art-urgent-h", text: art.urgent.h || L("Cần cấp cứu ngay", "Emergency") })]);
@@ -1609,6 +1609,10 @@
       ]));
     }
   }
+  // Keep the published Vietnamese handwashing headline from being rewritten by browser translation.
+  function exactHandwashVietnamese(slug) {
+    return slug === "rua-tay-dung-cach" && state.lang === "vi" ? { lang: "vi", translate: "no" } : {};
+  }
   function renderGdskPage(slug) {
     var tp = DATA.gdsk.topics.filter(function (x) { return x.slug === slug; })[0];
     var g = DATA.gdsk.groups[tp.group];
@@ -1616,9 +1620,9 @@
     pageView.classList.remove("art-v2");
     pageView.appendChild(chooserNav(false));
     pageView.appendChild(el("span", { class: "tag", style: "--c:" + g.color, text: tr(g.label) }));
-    pageView.appendChild(el("h1", { class: "page-title", text: tr(tp.title) }));
+    pageView.appendChild(el("h1", Object.assign({ class: "page-title", text: tr(tp.title) }, exactHandwashVietnamese(slug))));
     var owner = unitByName(tp.khoa);
-    if (tp.khoa) pageView.appendChild(el("p", { class: "gdsk-khoa" }, [
+    if (tp.khoa) pageView.appendChild(el("p", Object.assign({ class: "gdsk-khoa" }, exactHandwashVietnamese(slug)), [
       document.createTextNode(L("Khoa, phòng phụ trách: ", "Responsible department: ")),
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
