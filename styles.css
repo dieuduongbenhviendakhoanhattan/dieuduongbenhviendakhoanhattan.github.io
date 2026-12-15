@@ -134,7 +134,7 @@ h1 { font-size: 52px; line-height: 1.08; font-weight: 700; letter-spacing: -0.02
 /* Quick actions */
 .quick { padding-top: 8px; padding-bottom: 8px; }
 .quick-title { font-size: 18px; margin-bottom: 14px; }
-.quick-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; padding: 18px; border-radius: 18px; border: 1px solid var(--border); background: var(--quick-bg); }
+.quick-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding: 18px; border-radius: 18px; border: 1px solid var(--border); background: var(--quick-bg); }
 .quick-item { display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); transition: all .15s; }
 .quick-item:hover { border-color: color-mix(in srgb, var(--c) 50%, transparent); }
 .quick-icon { width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--c); background: color-mix(in srgb, var(--c) 14%, transparent); }
@@ -395,7 +395,8 @@ h1, h2, h3, .brand, .footer-brand-name, .hero-stats strong { font-family: 'Be Vi
 .block-note { margin-top: 0; }
 
 /* Tra cứu nhanh: nổi lên trên dải hero */
-.quick { position: relative; z-index: 2; margin-top: -36px; padding-top: 0; }
+/* Keep the quick links below the health education expand control. */
+.quick { margin-top: 12px; padding-top: 0; }
 .quick-title { display: none; }
 .quick > .kicker { display: none; }
 .quick-grid { background: #fff; border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(16,40,80,.10); border-radius: 14px; padding: 8px; gap: 0; }
@@ -463,7 +464,6 @@ a.news-card:hover, .news-card:hover { border-color: var(--brand); background: #f
   .hero-art { order: 2; }
   .brand-logo { height: 34px; }
   .brand-text { font-size: 14px; padding-left: 10px; }
-  .quick { margin-top: -32px; }
   .quick-grid { grid-template-columns: 1fr 1fr; padding: 6px; }
   .quick-item { padding: 14px 10px; }
   .quick-item + .quick-item { border-left: none; }
