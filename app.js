@@ -1563,6 +1563,13 @@
   }
   function articlePoster(source, topicSlug) {
     var p = choosePoster(source, false, topicSlug);
+    if (!topicSlug && (state.lang === "en" || state.lang === "km") && source && typeof source.img === "string" &&
+        /^img\/gdsk\/poster-tiem-insulin-bang-but(?:-km)?\.(?:jpg|webp)$/.test(source.img.split("?")[0])) {
+      p = {
+        img: "img/gdsk/insulin-pen-en-km-20261216/" + state.lang + "-tiem-insulin-bang-but.webp",
+        caption: state.lang === "en" ? "Poster: Using an insulin pen safely" : "ផ្ទាំងព័ត៌មាន៖ ការប្រើប៊ិចចាក់អាំងស៊ុយលីនដោយសុវត្ថិភាព"
+      };
+    }
     return el("figure", { class: "art-poster" }, [
       el("a", { href: p.img, target: "_blank", rel: "noopener" }, [el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
