@@ -1477,6 +1477,12 @@
   var hfmdIllustratedEnKm = {"en":["en-tay-chan-mieng-o-tre.webp","Poster: Hand, foot and mouth disease"],"km":["km-tay-chan-mieng-o-tre.webp","ផ្ទាំងព័ត៌មាន៖ ជំងឺដៃ ជើង និងមាត់"]};
   var skinWideIllustratedEnKm = {"nam-da":{"en":["en-nam-da.webp","Poster: Fungal skin infection"],"km":["km-nam-da.webp","ផ្ទាំងព័ត៌មាន៖ ការឆ្លងផ្សិតលើស្បែក"]},"mun-trung-ca":{"en":["en-mun-trung-ca.webp","Poster: Taking care of acne"],"km":["km-mun-trung-ca.webp","ផ្ទាំងព័ត៌មាន៖ ការថែទាំស្បែកដែលមានមុន"]}};
   function choosePoster(source, thumb, topicSlug) {
+    if (topicSlug === "sot-xuat-huyet" && (state.lang === "en" || state.lang === "km")) {
+      return {
+        img: "img/gdsk/dengue-illustrated-en-km-20261216/" + state.lang + "-sot-xuat-huyet.webp",
+        caption: state.lang === "en" ? "Poster: Dengue, watch for warning signs" : "ផ្ទាំងព័ត៌មាន៖ ជំងឺគ្រុនឈាម និងសញ្ញាព្រមាន"
+      };
+    }
     if ((state.lang === "en" || state.lang === "km") && Object.prototype.hasOwnProperty.call(skinWideIllustratedEnKm, topicSlug)) {
       var skinWidePoster = skinWideIllustratedEnKm[topicSlug][state.lang];
       return { img: "img/gdsk/skin-wide-en-km-20261216/" + skinWidePoster[0], caption: skinWidePoster[1] };
