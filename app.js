@@ -832,6 +832,7 @@
     if (tm && DATA.categories[tm[1].toUpperCase()]) return "topic:" + tm[1].toUpperCase();
     var gm = GDSK_RE.exec(location.hash);
     if (gm && DATA.gdsk.topics.some(function (x) { return x.slug === gm[1]; })) return "gdsk:" + gm[1];
+    if (gm && gdskViSupplement.some(function (x) { return x.slug === gm[1]; })) return "gdsk-vi-only";
     if (/^#\/chon-phong-kham\/?$/.test(location.hash) && DATA.trolyPK) return "chonpk";
     if (/^#\/reel\/?$/.test(location.hash)) return "reel";
     var pm = PK_RE.exec(location.hash);
@@ -1869,11 +1870,18 @@
         (DATA.huongdan && (DATA.huongdan.show.all.indexOf(owner.g.group) >= 0 || DATA.huongdan.show.all.indexOf(owner.g.group + ":" + owner.u.page) >= 0)) ? el("p", { class: "unit-card-note", text: L("Trang giới thiệu có: nội quy khoa, quyền lợi bảo hiểm y tế, hướng dẫn khi nhập viện, trong khi nằm viện và khi ra viện.", "The unit page includes ward rules, health insurance benefits and admission, inpatient and discharge guidance.") }) : null,
       ]));
     }
+    var qrImg = el("img", { alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(tp.title), width: "180", height: "180" });
+    var qrHint = el("p", { text: L("Quét mã để mở lại trang này trên điện thoại. Khoa có thể in mã này lên tờ bướm, poster.", "Scan to reopen this page on your phone. Wards can print this code on leaflets and posters.") });
+    qrImg.addEventListener("error", function () { qrImg.remove(); qrHint.remove(); });
+    qrImg.src = "img/qr/gdsk-" + tp.slug + ".png?v=20261216-share-qr";
+    var qrLinkText = {vi:"Mở hoặc chia sẻ bài này", en:"Open or share this article", km:"បើក ឬចែករំលែកអត្ថបទនេះ"};
+    var topicLink = new URL("#/gdsk/" + tp.slug, location.origin + location.pathname).href;
     pageView.appendChild(el("section", { class: "page-section gdsk-qr" }, [
       el("h2", { text: L("Mã QR của chủ đề", "QR code for this topic") }),
-      el("img", { src: "img/qr/gdsk-" + tp.slug + ".png?v=20261130a", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(tp.title), width: "180", height: "180" }),
+      qrImg,
+      qrHint,
+      el("p", {}, [el("a", { href: topicLink, text: qrLinkText[state.lang] })]),
       el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
-      el("p", { text: L("Quét mã để mở lại trang này trên điện thoại. Khoa có thể in mã này lên tờ bướm, poster.", "Scan to reopen this page on your phone. Wards can print this code on leaflets and posters.") }),
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: afterVax ? afterVax.footer : L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
     pageView.appendChild(chooserNav(false));
@@ -2204,7 +2212,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     if (name) {
       homeView.hidden = true;
       pageView.hidden = false;
-      if (name.indexOf("topic:") === 0) renderTopicPage(name.slice(6)); else if (name.indexOf("khoa:") === 0) renderKhoaPage(name.slice(5)); else if (name.indexOf("gdsk:") === 0) renderGdskPage(name.slice(5)); else if (name.indexOf("pk:") === 0) renderPhongKham(name.slice(3)); else if (name === "chonpk") renderChonPK(); else if (name === "reel") renderReelPage(); else renderPage(name);
+      if (name.indexOf("topic:") === 0) renderTopicPage(name.slice(6)); else if (name.indexOf("khoa:") === 0) renderKhoaPage(name.slice(5)); else if (name.indexOf("gdsk:") === 0) renderGdskPage(name.slice(5)); else if (name.indexOf("pk:") === 0) renderPhongKham(name.slice(3)); else if (name === "gdsk-vi-only") renderGdskViOnly(); else if (name === "chonpk") renderChonPK(); else if (name === "reel") renderReelPage(); else renderPage(name);
       addCollapse(pageView);
       pageView.appendChild(el("div", { class: "page-home" }, [el("a", { class: "back-link home-btn", href: "#top", text: L("← Về trang chủ", "← Back to home") })]));
       if (location.hash === "#/nguoibenh/chuan-bi") {
@@ -2566,9 +2574,24 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
 ];
   function syncGdskLanguage() {
     DATA.gdsk.topics = state.lang === "vi" ? gdskCoreTopics.concat(gdskViSupplement) : gdskCoreTopics.slice();
-    if (state.lang !== "vi" && gdskViSupplement.some(function (tp) { return location.hash === "#/gdsk/" + tp.slug; })) {
-      window.history.replaceState(null, "", "#/gdsk");
-    }
+  }
+  function renderGdskViOnly() {
+    var copy = {
+      en: ["This article is available in Vietnamese only.", "Open in Vietnamese", "Back to health education"],
+      km: ["អត្ថបទនេះមានតែជាភាសាវៀតណាមប៉ុណ្ណោះ។", "បើកអត្ថបទជាភាសាវៀតណាម", "ត្រឡប់ទៅការអប់រំសុខភាព"]
+    }[state.lang];
+    pageView.textContent = "";
+    pageView.classList.remove("art-v2");
+    pageView.appendChild(el("h1", { class: "page-title", text: copy[0] }));
+    var open = el("button", { class: "btn btn-primary", type: "button", text: copy[1] });
+    open.addEventListener("click", function () {
+      state.lang = "vi";
+      renderAll();
+      window.scrollTo(0, 0);
+    });
+    pageView.appendChild(open);
+    pageView.appendChild(el("p", {}, [el("a", { href: "#/gdsk", text: copy[2] })]));
+    document.title = copy[0];
   }
   function renderAll() {
     syncGdskLanguage();
