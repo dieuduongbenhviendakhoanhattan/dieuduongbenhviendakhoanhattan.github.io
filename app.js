@@ -1477,6 +1477,12 @@
   var hfmdIllustratedEnKm = {"en":["en-tay-chan-mieng-o-tre.webp","Poster: Hand, foot and mouth disease"],"km":["km-tay-chan-mieng-o-tre.webp","ផ្ទាំងព័ត៌មាន៖ ជំងឺដៃ ជើង និងមាត់"]};
   var skinWideIllustratedEnKm = {"nam-da":{"en":["en-nam-da.webp","Poster: Fungal skin infection"],"km":["km-nam-da.webp","ផ្ទាំងព័ត៌មាន៖ ការឆ្លងផ្សិតលើស្បែក"]},"mun-trung-ca":{"en":["en-mun-trung-ca.webp","Poster: Taking care of acne"],"km":["km-mun-trung-ca.webp","ផ្ទាំងព័ត៌មាន៖ ការថែទាំស្បែកដែលមានមុន"]}};
   function choosePoster(source, thumb, topicSlug) {
+    if (topicSlug === "nhoi-mau-co-tim" && (state.lang === "en" || state.lang === "km")) {
+      return {
+        img: "img/gdsk/heart-attack-illustrated-en-km-20261216/" + state.lang + "-nhoi-mau-co-tim.webp",
+        caption: state.lang === "en" ? "Poster: Suspected heart attack" : "ផ្ទាំងព័ត៌មាន៖ សង្ស័យគាំងបេះដូង"
+      };
+    }
     if (topicSlug === "nhan-biet-som-dot-quy" && (state.lang === "en" || state.lang === "km")) {
       return {
         img: "img/gdsk/stroke-illustrated-en-km-20261216/" + state.lang + "-nhan-biet-som-dot-quy.webp",
