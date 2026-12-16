@@ -795,7 +795,11 @@ a.cite { cursor: pointer; }
 /* Trang chủ GDSK: lưới poster */
 .gdsk-pgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 @media (max-width: 900px) { .gdsk-pgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 640px) { .gdsk-pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+@media (max-width: 640px) {
+  #gdsk-list.gdsk-pgrid { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-inline: -8px; }
+  #gdsk-list .gdsk-pimg:not(.gdsk-pph) { margin-inline: -8px; margin-top: -8px; aspect-ratio: auto; border-radius: 8px 8px 0 0; }
+  #gdsk-list .gdsk-pimg img { height: auto; object-fit: contain; }
+}
 .gdsk-pcard { display: flex; flex-direction: column; gap: 4px; padding: 8px 8px 12px; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--c); border-radius: 12px; box-shadow: var(--shadow); color: inherit; text-decoration: none; transition: transform .15s, box-shadow .15s; }
 .gdsk-pcard:hover, .gdsk-pcard:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(11,79,156,.18); }
 .gdsk-pimg { display: block; aspect-ratio: 440 / 622; border-radius: 8px; overflow: hidden; background: #f1f5fb; margin-bottom: 6px; }
