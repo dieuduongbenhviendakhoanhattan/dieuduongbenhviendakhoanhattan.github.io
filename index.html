@@ -36,6 +36,22 @@
 .pq-correct{background:#e1f5e9;color:#145331}.pq-incorrect{background:#fde9ec;color:#821e2b}
 .pq-anchor{display:block;scroll-margin-top:6rem}.pq-card h2,.pq-score{scroll-margin-top:6rem}
 </style>
+<style>
+.art-unit-pagination.view-choices { display:block; }
+.art-unit-pagination .art-meta { margin:0 0 .4rem; }
+.art-nav-controls { display:flex; flex-wrap:wrap; gap:.5rem; }
+.art-unit-pagination .art-nav-control {
+  display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box; padding:.45rem .8rem;
+  border-radius:10px; border:1px solid #305d7a; background:#12344a; color:#fff;
+  font-weight:650; text-decoration:none; line-height:1.35;
+}
+.art-unit-pagination .art-nav-secondary { background:#eff6ff; color:#12344a; }
+[data-theme="dark"] .art-unit-pagination .art-nav-control { background:#12344a; color:#fff; border-color:#7eb4d9; }
+[data-theme="dark"] .art-unit-pagination .art-nav-secondary { background:#243548; color:#f3f8ff; }
+.art-unit-pagination .art-nav-control:hover { text-decoration:underline; }
+.art-unit-pagination .art-nav-control:focus-visible { outline:2px solid #1673c4; outline-offset:2px; }
+[data-theme="dark"] .art-unit-pagination .art-nav-control:focus-visible { outline-color:#a1d6ff; }
+</style>
 </head>
 <body>
 
@@ -399,7 +415,7 @@
 <script src="localize-en-20261214.js?v=3"></script>
 <script src="poster-reel-sync-20261214.js?v=20261214-reel-sync-v1"></script>
   <script src="gdsk-five-20261217.js?v=1"></script>
-  <script src="app.js?v=20261217-unit-article-nav-v1"></script>
+  <script src="app.js?v=20261217-article-prev-next-v2"></script>
 </body>
 </html>
 

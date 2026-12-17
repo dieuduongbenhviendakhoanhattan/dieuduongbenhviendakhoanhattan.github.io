@@ -1738,33 +1738,49 @@
   function unitArticleHref(slug, key) {
     return "#/gdsk/" + slug + "?khoa=" + key;
   }
-  function unitArticleNav(slug) {
+  function unitArticleNav(tp) {
     var match = GDSK_RE.exec(location.hash);
     var key = match && match[2];
-    if (!key) return null;
-    var unit = unitByCode(key), profile = DATA.khoa && DATA.khoa[key];
+    var unit = key && unitByCode(key), profile = key && DATA.khoa && DATA.khoa[key];
     var name = unit ? unit.u.name : profile && profile.name;
-    if (!name) return null;
-    var list = unitGdskList(name);
-    var at = list.findIndex(function (tp) { return tp.slug === slug; });
+    var list = name ? unitGdskList(name) : [];
+    if (!list.some(function (item) { return item.slug === tp.slug; })) {
+      name = tp.khoa;
+      key = name ? unitCodeOf(name) : null;
+      list = key ? unitGdskList(name) : DATA.gdsk.topics;
+    }
+    var at = list.findIndex(function (item) { return item.slug === tp.slug; });
     if (at < 0) return null;
-    var label = chooseCopy("Mục lục của khoa", "Department article index", "បញ្ជីអត្ថបទរបស់ផ្នែក");
+    var label = key ? chooseCopy("Mục lục của khoa", "Department article index", "បញ្ជីអត្ថបទរបស់ផ្នែក") :
+      chooseCopy("Mục lục bài viết", "Article index", "បញ្ជីអត្ថបទ");
     var p = el("p", { class: "art-meta", text: chooseCopy("Bài ", "Article ", "អត្ថបទ ") + (at + 1) + "/" + list.length });
-    var links = [el("a", { class: "btn", href: "#/khoa/" + key, "data-unit-article-index": "", text: label })];
+    var links = [];
     function adjacent(offset, text) {
       var item = list[at + offset];
-      return el("a", { class: "btn", href: unitArticleHref(item.slug, key), rel: offset < 0 ? "prev" : "next", "data-unit-article-step": offset < 0 ? "prev" : "next", text: text + " " + (at + 1 + offset), "aria-label": text + " " + (at + 1 + offset) + ": " + tr(item.title) });
+      var number = at + 1 + offset;
+      var visible = offset < 0 ? "‹ " + text + " " + number : text + " " + number + " ›";
+      return el("a", {
+        class: "art-nav-control",
+        href: key ? unitArticleHref(item.slug, key) : "#/gdsk/" + item.slug,
+        rel: offset < 0 ? "prev" : "next",
+        "data-unit-article-step": offset < 0 ? "prev" : "next",
+        text: visible,
+        "aria-label": text + " " + number + ": " + tr(item.title)
+      });
     }
-    if (at > 0) links.unshift(adjacent(-1, chooseCopy("‹ Bài trước", "‹ Previous article", "‹ អត្ថបទមុន")));
-    if (at + 1 < list.length) links.push(adjacent(1, chooseCopy("Bài tiếp", "Next article", "អត្ថបទបន្ទាប់")));
-    return el("nav", { class: "art-unit-pagination", "aria-label": label + ": " + tr(name) }, [p, el("div", { style: "display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem" }, links)]);
+    if (at > 0) links.push(adjacent(-1, chooseCopy("Bài trước", "Previous article", "អត្ថបទមុន")));
+    if (at + 1 < list.length) links.push(adjacent(1, chooseCopy("Bài sau", "Next article", "អត្ថបទបន្ទាប់")));
+    links.push(el("a", { class: "art-nav-control art-nav-secondary", href: key ? "#/khoa/" + key : "#gdsk-section", "data-unit-article-index": "", text: label }));
+    links.push(el("a", { class: "art-nav-control art-nav-secondary", href: "#/reel", text: chooseCopy("Xem Reel khác", "Browse more reels", "មើលវីដេអូខ្លីផ្សេងទៀត") }));
+    return el("nav", { class: "view-choices art-unit-pagination", "aria-label": key ? label + ": " + tr(name) : label }, [p, el("div", { class: "art-nav-controls" }, links)]);
   }
   function renderGdskPage(slug) {
     var tp = DATA.gdsk.topics.filter(function (x) { return x.slug === slug; })[0];
     var g = DATA.gdsk.groups[tp.group];
     pageView.textContent = "";
     pageView.classList.remove("art-v2");
-    pageView.appendChild(chooserNav(false));
+    var unitNav = unitArticleNav(tp);
+    if (unitNav) pageView.appendChild(unitNav);
     pageView.appendChild(el("span", { class: "tag", style: "--c:" + g.color, text: tr(g.label) }));
     pageView.appendChild(el("h1", Object.assign({ class: "page-title", text: tr(tp.title) }, exactHandwashVietnamese(slug))));
     var owner = unitByName(tp.khoa);
@@ -1772,8 +1788,6 @@
       document.createTextNode(L("Khoa, phòng phụ trách: ", "Responsible department: ")),
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
-    var unitNav = unitArticleNav(slug);
-    if (unitNav) pageView.appendChild(unitNav);
     var approvedFive = fiveGdskArticle(slug);
     var art = approvedFive || tp.article;
     var neonatal = window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[slug] && window.PULSE_NEONATAL_ARTICLES[slug][state.lang];
@@ -1913,7 +1927,6 @@
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: afterVax ? afterVax.footer : L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
     if (unitNav) pageView.appendChild(unitNav.cloneNode(true));
-    pageView.appendChild(chooserNav(false));
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
