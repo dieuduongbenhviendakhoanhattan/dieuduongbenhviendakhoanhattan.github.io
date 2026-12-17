@@ -1477,7 +1477,22 @@
   var finalIllustratedEnKm = {"ha-canxi-mau":{"en":["en-ha-canxi-mau.webp","Poster: Low calcium in kidney disease"],"km":["km-ha-canxi-mau.webp","ផ្ទាំងព័ត៌មាន៖ កាល់ស្យូមក្នុងឈាមទាបនៅអ្នកមានជំងឺតម្រងនោម"]},"phu-phoi-va-qua-tai-dich":{"en":["en-phu-phoi-va-qua-tai-dich.webp","Poster: Sudden breathlessness and fluid overload"],"km":["km-phu-phoi-va-qua-tai-dich.webp","ផ្ទាំងព័ត៌មាន៖ ពិបាកដកដង្ហើមភ្លាមៗ និងជាតិទឹកលើស"]},"suy-than-man-va-chay-than":{"en":["en-suy-than-man-va-chay-than.webp","Poster: Care between haemodialysis sessions"],"km":["km-suy-than-man-va-chay-than.webp","ផ្ទាំងព័ត៌មាន៖ ការថែទាំរវាងពេលលាងឈាម"]},"tao-bon-khi-chay-than":{"en":["en-tao-bon-khi-chay-than.webp","Poster: Constipation during haemodialysis"],"km":["km-tao-bon-khi-chay-than.webp","ផ្ទាំងព័ត៌មាន៖ ទល់លាមកពេលលាងឈាម"]},"chuan-bi-truoc-mo":{"en":["en-chuan-bi-truoc-mo.webp","Poster: Getting ready for surgery"]},"nuoi-con-bang-sua-me":{"en":["en-nuoi-con-bang-sua-me.webp","Poster: Breastfeeding your baby"]},"chuan-bi-sieu-am-chup-phim":{"en":["en-chuan-bi-sieu-am-chup-phim.webp","Poster: Before an ultrasound, X-ray or CT scan"]},"dung-khang-sinh-dung-cach":{"en":["en-dung-khang-sinh-dung-cach.webp","Poster: Using antibiotics safely"]},"tiem-chung-dung-lich":{"en":["en-tiem-chung-dung-lich.webp","Poster: Keep vaccinations on schedule"]},"tam-soat-som-ung-thu-vu":{"en":["en-tam-soat-som-ung-thu-vu.webp","Poster: Breast cancer screening"]},"tam-soat-som-ung-thu-dai-truc-trang":{"en":["en-tam-soat-som-ung-thu-dai-truc-trang.webp","Poster: Bowel cancer screening"]},"tam-soat-ung-thu-co-tu-cung-pap-smear":{"en":["en-tam-soat-ung-thu-co-tu-cung-pap-smear.webp","Poster: Cervical screening"]},"hiem-muon-khi-nao-nen-di-kham":{"en":["en-hiem-muon-khi-nao-nen-di-kham.webp","Poster: Trouble getting pregnant: when to seek help"]},"mat-ngu-ngu-du-ngu-ngon":{"en":["en-mat-ngu-ngu-du-ngu-ngon.webp","Poster: Insomnia: habits that can help"]},"tram-cam-lo-au-nhan-biet-va-tim-ho-tro":{"en":["en-tram-cam-lo-au-nhan-biet-va-tim-ho-tro.webp","Poster: Depression and anxiety: finding support"]},"zona-than-kinh-gioi-leo":{"en":["en-zona-than-kinh-gioi-leo.webp","Poster: Shingles: what to look for"]},"thoat-vi-ben":{"en":["en-thoat-vi-ben.webp","Poster: Inguinal hernia: a lump in the groin"]},"so-cuu-gay-xuong-bong-gan":{"en":["en-so-cuu-gay-xuong-bong-gan.webp","Poster: First aid for a suspected fracture or sprain"]},"cham-soc-vet-thuong-nho-va-ngay-cat-chi":{"en":["en-cham-soc-vet-thuong-nho-va-ngay-cat-chi.webp","Poster: Minor wound care and stitch removal"]},"ngo-doc-thuoc-tru-sau":{"en":["en-ngo-doc-thuoc-tru-sau.webp","Poster: Suspected pesticide poisoning"]},"ngo-doc-ruou-thuc-pham":{"en":["en-ngo-doc-ruou-thuc-pham.webp","Poster: Alcohol poisoning and food poisoning"]}};
   var hfmdIllustratedEnKm = {"en":["en-tay-chan-mieng-o-tre.webp","Poster: Hand, foot and mouth disease"],"km":["km-tay-chan-mieng-o-tre.webp","ផ្ទាំងព័ត៌មាន៖ ជំងឺដៃ ជើង និងមាត់"]};
   var skinWideIllustratedEnKm = {"nam-da":{"en":["en-nam-da.webp","Poster: Fungal skin infection"],"km":["km-nam-da.webp","ផ្ទាំងព័ត៌មាន៖ ការឆ្លងផ្សិតលើស្បែក"]},"mun-trung-ca":{"en":["en-mun-trung-ca.webp","Poster: Taking care of acne"],"km":["km-mun-trung-ca.webp","ផ្ទាំងព័ត៌មាន៖ ការថែទាំស្បែកដែលមានមុន"]}};
+  var approvedPosterFolderDec17 = "img/gdsk/approved-en-km-20261217/";
+  var approvedPosterLabelsDec17 = {"dau-bung-thay-doi-di-tieu":["Abdominal pain and changes in bowel habits","ឈឺពោះ និងទម្លាប់បន្ទោរបង់ប្រែប្រួល"],"dau-thai-con-cao-cuoi-thai-ky":["Baby’s head still high in late pregnancy","ក្បាលទារកនៅខ្ពស់នៅចុងគភ៌"],"nghi-nhiem-vi-rut-duong-ho-hap":["Suspected respiratory viral infection","សង្ស័យឆ្លងវីរុសផ្លូវដង្ហើម"],"te-quanh-mieng-co-quap-tay-chan":["Mouth tingling and hand or foot spasms","ស្ពឹកជុំវិញមាត់ និងកន្ត្រាក់ដៃឬជើង"],"xet-nghiem-ure-tang":["High blood urea","លទ្ធផលអ៊ុយរ៉េក្នុងឈាមខ្ពស់"],"nhan-biet-som-dot-quy":["Recognise a stroke early","សម្គាល់ជំងឺដាច់សរសៃឈាមខួរក្បាលឱ្យបានឆាប់"],"ngung-tim-ep-tim-trong-benh-vien":["Adult cardiac arrest in hospital (for trained healthcare staff)","ការសង្គ្រោះអ្នកជំងឺពេញវ័យដែលបេះដូងឈប់ក្នុងមន្ទីរពេទ្យ (សម្រាប់បុគ្គលិកសុខាភិបាល)"],"tang-huyet-ap":["High blood pressure","ជំងឺលើសសម្ពាធឈាម"],"tay-chan-mieng-o-tre":["Hand, foot and mouth disease in children","ជំងឺដៃ ជើង និងមាត់លើកុមារ"],"nam-da":["Fungal skin infection","ការឆ្លងផ្សិតលើស្បែក"]};
   function choosePoster(source, thumb, topicSlug) {
+    if (state.lang === "en" || state.lang === "km") {
+      var approvedKey = topicSlug;
+      if (!approvedKey && source.img.split("?")[0] === "img/gdsk/info-cap-cuu-ngung-tim-trong-benh-vien.jpg") {
+        approvedKey = "ngung-tim-ep-tim-trong-benh-vien";
+      }
+      if (Object.prototype.hasOwnProperty.call(approvedPosterLabelsDec17, approvedKey)) {
+        var approvedLabel = approvedPosterLabelsDec17[approvedKey];
+        return {
+          img: approvedPosterFolderDec17 + state.lang + "-" + approvedKey + ".webp",
+          caption: state.lang === "en" ? "Poster: " + approvedLabel[0] : "ផ្ទាំងព័ត៌មាន៖ " + approvedLabel[1]
+        };
+      }
+    }
     if ((state.lang === "en" || state.lang === "km") && (topicSlug === "rua-tay-dung-cach" || topicSlug === "cac-buoc-di-kham-benh")) {
       var pilotPosterLabel = topicSlug === "rua-tay-dung-cach" ?
         chooseCopy("Poster: Rửa tay đúng cách", "Poster: How to wash your hands", "ផ្ទាំងព័ត៌មាន៖ លាងដៃឱ្យបានត្រឹមត្រូវ") :
@@ -1605,7 +1620,7 @@
         caption: state.lang === "en" ? "Poster: Using an insulin pen safely" : "ផ្ទាំងព័ត៌មាន៖ ការប្រើប៊ិចចាក់អាំងស៊ុយលីនដោយសុវត្ថិភាព"
       };
     }
-    if (fiveGdskArticle(topicSlug)) p = Object.assign({}, p, { caption: chooseCopy(p.caption, "Poster in Vietnamese", "ផ្ទាំងព័ត៌មានជាភាសាវៀតណាម") });
+    if (fiveGdskArticle(topicSlug) && p.img.indexOf(approvedPosterFolderDec17) !== 0) p = Object.assign({}, p, { caption: chooseCopy(p.caption, "Poster in Vietnamese", "ផ្ទាំងព័ត៌មានជាភាសាវៀតណាម") });
     return el("figure", { class: "art-poster" }, [
       el("a", { href: p.img, target: "_blank", rel: "noopener" }, [el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
