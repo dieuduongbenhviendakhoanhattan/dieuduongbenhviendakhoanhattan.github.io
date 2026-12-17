@@ -1480,6 +1480,12 @@
   var approvedPosterFolderDec17 = "img/gdsk/approved-en-km-20261217/";
   var approvedPosterLabelsDec17 = {"dau-bung-thay-doi-di-tieu":["Abdominal pain and changes in bowel habits","ឈឺពោះ និងទម្លាប់បន្ទោរបង់ប្រែប្រួល"],"dau-thai-con-cao-cuoi-thai-ky":["Baby’s head still high in late pregnancy","ក្បាលទារកនៅខ្ពស់នៅចុងគភ៌"],"nghi-nhiem-vi-rut-duong-ho-hap":["Suspected respiratory viral infection","សង្ស័យឆ្លងវីរុសផ្លូវដង្ហើម"],"te-quanh-mieng-co-quap-tay-chan":["Mouth tingling and hand or foot spasms","ស្ពឹកជុំវិញមាត់ និងកន្ត្រាក់ដៃឬជើង"],"xet-nghiem-ure-tang":["High blood urea","លទ្ធផលអ៊ុយរ៉េក្នុងឈាមខ្ពស់"],"nhan-biet-som-dot-quy":["Recognise a stroke early","សម្គាល់ជំងឺដាច់សរសៃឈាមខួរក្បាលឱ្យបានឆាប់"],"ngung-tim-ep-tim-trong-benh-vien":["Adult cardiac arrest in hospital (for trained healthcare staff)","ការសង្គ្រោះអ្នកជំងឺពេញវ័យដែលបេះដូងឈប់ក្នុងមន្ទីរពេទ្យ (សម្រាប់បុគ្គលិកសុខាភិបាល)"],"tang-huyet-ap":["High blood pressure","ជំងឺលើសសម្ពាធឈាម"],"tay-chan-mieng-o-tre":["Hand, foot and mouth disease in children","ជំងឺដៃ ជើង និងមាត់លើកុមារ"],"nam-da":["Fungal skin infection","ការឆ្លងផ្សិតលើស្បែក"],"ngung-tim-ep-tim":["Cardiac arrest and CPR outside hospital","ការគាំងបេះដូង និងការសង្គ្រោះដោយសង្កត់ទ្រូងនៅក្រៅមន្ទីរពេទ្យ"],"nhoi-mau-co-tim":["Recognizing a suspected heart attack","សម្គាល់សញ្ញាសង្ស័យគាំងបេះដូង"],"dung-thuoc-an-toan":["Using medicines safely","ការប្រើប្រាស់ថ្នាំដោយសុវត្ថិភាព"],"an-toan-nguoi-benh":["Patient safety","សុវត្ថិភាពអ្នកជំងឺ"],"chuan-bi-truoc-mo":["Preparing for surgery","ការត្រៀមខ្លួនមុនវះកាត់"],"hen-phe-quan":["Asthma","ជំងឺហឺត"],"dai-thao-duong":["Diabetes","ជំងឺទឹកនោមផ្អែម"],"viem-phoi":["Pneumonia","ជំងឺរលាកសួត"]};
   function choosePoster(source, thumb, topicSlug) {
+    if (topicSlug === "cham-soc-cau-noi-fav") {
+      return {
+        img: "img/gdsk/fav-reviewed-20261217/" + state.lang + "-cham-soc-cau-noi-fav.webp",
+        caption: chooseCopy("Poster: Chăm sóc cầu nối động tĩnh mạch (FAV)", "Poster: Caring for a dialysis fistula (AVF)", "ផ្ទាំងព័ត៌មាន៖ ថែទាំសរសៃឈាមតភ្ជាប់សម្រាប់លាងឈាម")
+      };
+    }
     if (topicSlug === "so-cuu-bong") {
       return {
         img: "img/gdsk/burns-reviewed-20261217/" + state.lang + "-so-cuu-bong.webp",
@@ -1687,13 +1693,13 @@
         return value;
       }
       artBlocks(u, warningCopy(art.urgent.blocks));
-      if (tp.viFirst || (state.lang === "en" && art.link115 === true) || tp.slug === "theo-doi-tre-sau-tiem-chung" || tp.slug === "sot-xuat-huyet" || tp.slug === "ngo-doc-thuoc-tru-sau" || tp.slug === "so-cuu-bong") {
+      if (tp.viFirst || (state.lang === "en" && art.link115 === true) || tp.slug === "theo-doi-tre-sau-tiem-chung" || tp.slug === "sot-xuat-huyet" || tp.slug === "ngo-doc-thuoc-tru-sau" || tp.slug === "so-cuu-bong" || tp.slug === "cham-soc-cau-noi-fav") {
         u.querySelectorAll("p").forEach(function (paragraph) {
           var text = paragraph.textContent;
           if (!/\b115\b/.test(text)) return;
           paragraph.textContent = "";
           text.split(/(\b115\b)/).forEach(function (part) {
-            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": (tp.slug === "theo-doi-tre-sau-tiem-chung" || tp.slug === "sot-xuat-huyet" || tp.slug === "ngo-doc-thuoc-tru-sau" || tp.slug === "so-cuu-bong") ? chooseCopy("Gọi cấp cứu 115","Call emergency services 115","ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : state.lang === "en" && art.link115 === true ? "Call emergency services 115" : (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
+            if (part === "115") paragraph.appendChild(el("a", { class: "tel-inline", href: "tel:115", text: part, "aria-label": (tp.slug === "theo-doi-tre-sau-tiem-chung" || tp.slug === "sot-xuat-huyet" || tp.slug === "ngo-doc-thuoc-tru-sau" || tp.slug === "so-cuu-bong" || tp.slug === "cham-soc-cau-noi-fav") ? chooseCopy("Gọi cấp cứu 115","Call emergency services 115","ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : state.lang === "en" && art.link115 === true ? "Call emergency services 115" : (window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[tp.slug]) ? chooseCopy("Gọi cấp cứu 115", "Call emergency services 115", "ទូរសព្ទទៅលេខសង្គ្រោះបន្ទាន់ 115") : "Gọi cấp cứu 115" }));
             else if (part) paragraph.appendChild(document.createTextNode(part));
           });
         });
