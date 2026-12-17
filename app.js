@@ -1478,6 +1478,12 @@
   var hfmdIllustratedEnKm = {"en":["en-tay-chan-mieng-o-tre.webp","Poster: Hand, foot and mouth disease"],"km":["km-tay-chan-mieng-o-tre.webp","ផ្ទាំងព័ត៌មាន៖ ជំងឺដៃ ជើង និងមាត់"]};
   var skinWideIllustratedEnKm = {"nam-da":{"en":["en-nam-da.webp","Poster: Fungal skin infection"],"km":["km-nam-da.webp","ផ្ទាំងព័ត៌មាន៖ ការឆ្លងផ្សិតលើស្បែក"]},"mun-trung-ca":{"en":["en-mun-trung-ca.webp","Poster: Taking care of acne"],"km":["km-mun-trung-ca.webp","ផ្ទាំងព័ត៌មាន៖ ការថែទាំស្បែកដែលមានមុន"]}};
   function choosePoster(source, thumb, topicSlug) {
+    if ((state.lang === "en" || state.lang === "km") && (topicSlug === "rua-tay-dung-cach" || topicSlug === "cac-buoc-di-kham-benh")) {
+      var pilotPosterLabel = topicSlug === "rua-tay-dung-cach" ?
+        chooseCopy("Poster: Rửa tay đúng cách", "Poster: How to wash your hands", "ផ្ទាំងព័ត៌មាន៖ លាងដៃឱ្យបានត្រឹមត្រូវ") :
+        chooseCopy("Poster: Các bước đi khám bệnh", "Poster: Steps for an outpatient visit", "ផ្ទាំងព័ត៌មាន៖ ជំហាននៃការទៅពិនិត្យជំងឺ");
+      return { img: "img/gdsk/pilot-illustrated-en-km-20261217/" + state.lang + "-" + topicSlug + ".webp", caption: pilotPosterLabel };
+    }
     if (topicSlug === "nhoi-mau-co-tim" && (state.lang === "en" || state.lang === "km")) {
       return {
         img: "img/gdsk/heart-attack-illustrated-en-km-20261216/" + state.lang + "-nhoi-mau-co-tim.webp",
