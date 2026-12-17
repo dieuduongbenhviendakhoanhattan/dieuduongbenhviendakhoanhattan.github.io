@@ -19,10 +19,13 @@
   window.PULSE_KNOWLEDGE = function (slug, lang) {
     lang = lang || 'vi';
     var selected = lang === 'vi' ? BANK : lang === 'en' ? window.PULSE_QUIZ_EN : lang === 'km' ? window.PULSE_QUIZ_KM : null;
-    if (!selected) return null;
+    var extra = window.PULSE_FIVE_GDSK;
+    var extraTopic = extra && Object.prototype.hasOwnProperty.call(extra, slug) ? extra[slug] : null;
+    var extraQuiz = extraTopic && extraTopic.quiz[lang];
+    if (!selected && !extraQuiz) return null;
     var ui = function (vi) { return (UI[lang] && UI[lang][vi]) || vi; };
-    if (!Object.prototype.hasOwnProperty.call(selected, slug)) return null;
-    var qs = selected[slug], baseline = null;
+    if (!extraQuiz && !Object.prototype.hasOwnProperty.call(selected, slug)) return null;
+    var qs = extraQuiz || selected[slug], baseline = null;
     var beforeOrder = qs.map(function () {
       var a = [0,1,2]; for (var i=2; i>0; i--) {var j=Math.floor(Math.random()*(i+1)); var k=a[i]; a[i]=a[j]; a[j]=k;} return a;
     });

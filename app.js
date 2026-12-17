@@ -1599,6 +1599,7 @@
         caption: state.lang === "en" ? "Poster: Using an insulin pen safely" : "ផ្ទាំងព័ត៌មាន៖ ការប្រើប៊ិចចាក់អាំងស៊ុយលីនដោយសុវត្ថិភាព"
       };
     }
+    if (fiveGdskArticle(topicSlug)) p = Object.assign({}, p, { caption: chooseCopy(p.caption, "Poster in Vietnamese", "ផ្ទាំងព័ត៌មានជាភាសាវៀតណាម") });
     return el("figure", { class: "art-poster" }, [
       el("a", { href: p.img, target: "_blank", rel: "noopener" }, [el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
@@ -1747,7 +1748,8 @@
       document.createTextNode(L("Khoa, phòng phụ trách: ", "Responsible department: ")),
       owner ? el("a", { href: "#/khoa/" + owner.u.page, text: tr(tp.khoa) + L(" (xem giới thiệu)", " (view intro)") }) : document.createTextNode(tr(tp.khoa)),
     ]));
-    var art = tp.article;
+    var approvedFive = fiveGdskArticle(slug);
+    var art = approvedFive || tp.article;
     var neonatal = window.PULSE_NEONATAL_ARTICLES && window.PULSE_NEONATAL_ARTICLES[slug] && window.PULSE_NEONATAL_ARTICLES[slug][state.lang];
     if (state.lang === "vi" && window.PULSE_PHCN_ARTICLES_VI && Object.prototype.hasOwnProperty.call(window.PULSE_PHCN_ARTICLES_VI, tp.slug)) art = window.PULSE_PHCN_ARTICLES_VI[tp.slug];
     var lab = window.PULSE_LAB_UPDATE;
@@ -1780,7 +1782,7 @@
       art = revisedEnglish.article;
       pageView.querySelector(".page-title").textContent = revisedEnglish.title;
     }
-    if (state.lang === "en" && art && !labArt && !neonatal && !revisedEnglish) {
+    if (state.lang === "en" && art && !labArt && !neonatal && !revisedEnglish && !approvedFive) {
       var ens = window.PULSE_GDSK_EN_URGENT && window.PULSE_GDSK_EN_URGENT[tp.slug];
       var hasEnUrgent = !!(strokeUrgent || (ens && art.urgent && ens[0] === JSON.stringify(art.urgent)));
       pageView.appendChild(el("p", { class: "art-pending", lang: "en", text: hasEnUrgent ?
@@ -1788,7 +1790,7 @@
         "This article is not fully translated into English. The main text and any untranslated emergency advice are in Vietnamese. If you need help understanding it, ask your care team." }));
       if (hasEnUrgent && !strokeUrgent) art = Object.assign({}, art, { urgent: ens[1] });
     }
-    if (state.lang === "km" && art && !kmArt && !neonatal) {
+    if (state.lang === "km" && art && !kmArt && !neonatal && !approvedFive) {
       pageView.appendChild(el("p", { class: "art-pending", lang: "km", text: KM["Bản tiếng Khmer đầy đủ của bài này chưa có. Nội dung bên dưới bằng tiếng Việt. Nếu cần hỗ trợ, xin hỏi điều dưỡng hoặc gọi 0296 3562 357."] }));
     }
     if (art && strokeUrgent) art = Object.assign({}, art, { urgent: strokeUrgent });
@@ -2572,8 +2574,21 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     }
   }
 ];
+  function fiveGdskTopic(slug) {
+    var set = window.PULSE_FIVE_GDSK;
+    return set && Object.prototype.hasOwnProperty.call(set, slug) ? set[slug] : null;
+  }
+  function fiveGdskArticle(slug) {
+    var entry = fiveGdskTopic(slug);
+    return entry && entry.articles[state.lang];
+  }
   function syncGdskLanguage() {
-    DATA.gdsk.topics = state.lang === "vi" ? gdskCoreTopics.concat(gdskViSupplement) : gdskCoreTopics.slice();
+    var supplements = gdskViSupplement;
+    if (state.lang !== "vi") supplements = supplements.filter(function (t) { return !!fiveGdskArticle(t.slug); }).map(function (t) {
+      var a = fiveGdskArticle(t.slug);
+      return Object.assign({}, t, { title: a.heading, points: a.sections.map(function (s) { return s.blocks[0].p; }), article: a });
+    });
+    DATA.gdsk.topics = gdskCoreTopics.concat(supplements);
   }
   function renderGdskViOnly() {
     var copy = {
