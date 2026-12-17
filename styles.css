@@ -1257,3 +1257,8 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
 @media (max-width:400px) {
   .brand-logo.nt-hospital-logo { width:80px; padding:3px 4px; }
 }
+
+/* Specialty clinic cards: preserve readable text and focus in dark mode. */
+:root[data-theme="dark"] .pk-list .pk-name { color: #f5f5f7; }
+:root[data-theme="dark"] .pk-list .pk-li > a:is(:hover, :focus-visible) { border-color: #93c5fd; }
+:root[data-theme="dark"] .pk-list .pk-li > a:focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
