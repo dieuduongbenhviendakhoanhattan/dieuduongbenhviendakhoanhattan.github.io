@@ -1677,6 +1677,42 @@
       "ផ្នែកសង្គ្រោះបន្ទាន់នៃមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân ទទួលអ្នកជំងឺ 24 ម៉ោងក្នុងមួយថ្ងៃ។"
     );
   }
+  var ntPilotChapterCopy = {"cac-buoc-di-kham-benh":{"vi":["Trước khi đi","Khi đến bệnh viện","Trước khi ra về"],"en":["Before you leave home","At the hospital","Before you leave the hospital"],"km":["មុនពេលមកមន្ទីរពេទ្យ","ពេលមកដល់មន្ទីរពេទ្យ","មុនពេលត្រឡប់ទៅផ្ទះ"]},"chuan-bi-lay-mau-xet-nghiem":{"vi":["Có cần nhịn ăn?","Trước khi lấy máu","Sau khi lấy máu","Nếu cần lấy mẫu nước tiểu"],"en":["Do I need to fast?","Before the blood draw","After the blood draw","If a urine sample is needed"],"km":["តើត្រូវតមអាហារឬទេ?","មុនពេលយកឈាម","ក្រោយពេលយកឈាម","បើត្រូវផ្តល់សំណាកទឹកនោម"]},"rua-tay-dung-cach":{"vi":["Vì sao và khi nào cần vệ sinh tay","Chọn cách vệ sinh tay phù hợp","Sáu bước vệ sinh tay","Giữ tay sạch"],"en":["Why and when to clean your hands","Choose the right method","Six steps to clean your hands","Keep your hands clean"],"km":["ហេតុអ្វី និងពេលណាត្រូវសម្អាតដៃ?","ជ្រើសវិធីសម្អាតដៃឱ្យសមស្រប","ជំហានទាំងប្រាំមួយនៃការសម្អាតដៃ","រក្សាដៃឱ្យស្អាត"]}};
+
+  function addNtPilotChapters(slug, sections) {
+    var local = ntPilotChapterCopy[slug];
+    if (!local || !Array.isArray(sections) || !sections.length) return;
+    var clinic = slug === "cac-buoc-di-kham-benh";
+    var clinicViKm = clinic && state.lang !== "en";
+    var indices = clinic ? (clinicViKm ? [0, 2, 2] : [0, 1, 2]) : (slug === "rua-tay-dung-cach" ? [0, 2, 3, 4] : [0, 1, 2, 3]);
+    var nodes = indices.map(function (j, i) {
+      if (clinicViKm && i === 2) return sections[j] && sections[j].querySelector("ol.art-steps > li:nth-child(5)");
+      return sections[j];
+    });
+    if (nodes.some(function (x) { return !x; })) return;
+    var lang = state.lang;
+    var labels = local[lang] || local.vi;
+    var toc = el("nav", { class: "nt-pilot-toc nt-pilot-add", "aria-label": chooseCopy("Mục lục bài viết", "On this page", "មាតិកាអត្ថបទ") });
+    sections[0].before(toc);
+    nodes.forEach(function (target, i) {
+      var number = lang === "km" ? "១២៣៤"[i] : String(i + 1);
+      var text = number + ". " + labels[i];
+      var inline = clinicViKm && i === 2;
+      var tag = inline ? "div" : "h2";
+      var h = el(tag, { class: "nt-pilot-chapter nt-pilot-add", id:"nt-pilot-chapter-" + (i + 1), tabindex:"-1", text: text });
+      if (inline) target.prepend(h); else target.before(h);
+      var button = el("button", { type:"button", text:text, "aria-controls":h.id });
+      button.addEventListener("click", function () {
+        if (inline) {
+          var collapsed = target.closest(".art-section").querySelector('.sec-toggle[aria-expanded="false"]');
+          if (collapsed) collapsed.click();
+        }
+        h.focus({preventScroll:true});
+        h.scrollIntoView({block:"start"});
+      });
+      toc.appendChild(button);
+    });
+  }
   function renderArticleV2(tp, art, g, knowledge) {
     var strokeEmergency = tp.slug === "nhan-biet-som-dot-quy";
     var emergencyAvailabilityInWarning = false;
@@ -1743,11 +1779,13 @@
       pageView.appendChild(r);
     }
     if (tp.video) pageView.appendChild(el("section", { class: "page-section art-section" }, [el("h2", { text: L("Xem video ngắn", "Short video") })].concat([].concat(tp.video).map(function (x) { return reelFigure(x, tp.slug); }))));
-    art.sections.forEach(function (sec) {
+    var pilotSections = art.sections.map(function (sec) {
       var box = el("section", { class: "page-section art-section" + (sec.cls ? " " + sec.cls : "") }, [el("h2", { text: sec.h })]);
       artBlocks(box, sec.blocks);
       pageView.appendChild(box);
+      return box;
     });
+    addNtPilotChapters(tp.slug, pilotSections);
     if (tp.poster) pageView.appendChild(el("section", { class: "page-section art-section" }, [
       el("h2", { text: L("Poster tóm tắt", "Summary poster") }),
       articlePoster(tp.poster, tp.slug)

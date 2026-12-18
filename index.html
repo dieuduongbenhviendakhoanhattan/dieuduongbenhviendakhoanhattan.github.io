@@ -52,6 +52,14 @@
 .art-unit-pagination .art-nav-control:focus-visible { outline:2px solid #1673c4; outline-offset:2px; }
 [data-theme="dark"] .art-unit-pagination .art-nav-control:focus-visible { outline-color:#a1d6ff; }
 </style>
+<style id="nt-pilot-layout-style">
+#page-view .nt-pilot-toc{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border:1px solid #b9d3de;border-radius:14px;background:#e8f4f5;margin:1.25rem 0 1rem}
+#page-view .nt-pilot-toc button{background:#f9ffff;color:#164e56;border:1px solid #497780;border-radius:9px;font:inherit;font-weight:650;min-height:44px;padding:8px 12px;cursor:pointer;text-align:start}
+#page-view .nt-pilot-toc button:focus-visible,#page-view .nt-pilot-chapter:focus-visible{outline:3px solid #d68b27;outline-offset:3px}
+#page-view .nt-pilot-chapter{background:#143c5a;color:#fff;padding:12px 15px;border-radius:11px;margin:1.1rem 0 .65rem;line-height:1.45;font-size:clamp(1rem,2.4vw,1.25rem);font-weight:750;scroll-margin-top:8rem}
+#page-view li>.nt-pilot-chapter{margin-top:.5rem}
+@media(max-width:520px){#page-view .nt-pilot-toc{display:grid}#page-view .nt-pilot-toc button{width:100%}}
+</style>
 </head>
 <body>
 
@@ -422,7 +430,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261218-comm-sources-final"></script>
+  <script src="app.js?v=20261218-pilot-layout"></script>
 </body>
 </html>
 
