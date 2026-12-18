@@ -116,6 +116,21 @@
 :root[data-theme="dark"] .nt-access-grid li:nth-child(5){--qa-bg:#553d15;--qa-edge:#d9b162;--qa-ink:#ffe4a2}
 :root[data-theme="dark"] .nt-access-grid li:nth-child(6){--qa-bg:#60252d;--qa-edge:#df9296;--qa-ink:#ffe0df}
 </style>
+<style id="nt-language-style">
+.nt-language{position:relative;display:inline-flex;flex:none;align-items:center;color:#fff}
+#lang-btn{appearance:none;display:block;box-sizing:border-box;width:126px;min-height:44px;margin:0;padding:5px 24px 5px 33px;border:2px solid #0a5196;border-radius:11px;background:#075598;color:#fff;font-size:14px;line-height:1.4;font-weight:800;cursor:pointer;text-align:left}
+#lang-btn:hover{background:#064378}
+#lang-btn:focus-visible{outline:3px solid #b95700;outline-offset:2px}
+#lang-btn option{color:#172d43;background:#fff}
+.nt-language svg{position:absolute;width:18px;height:18px;left:10px;pointer-events:none}
+.nt-language::after{content:"";position:absolute;right:12px;top:calc(50% - 5px);width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);pointer-events:none}
+:root[data-theme="dark"] .nt-language{color:#09233f}
+:root[data-theme="dark"] #lang-btn{border-color:#b8deff;background:#c7e7ff;color:#09233f}
+:root[data-theme="dark"] #lang-btn:hover{background:#e3f2ff}
+:root[data-theme="dark"] #lang-btn:focus-visible{outline-color:#ffd477}
+@media(max-width:560px){#lang-btn{width:128px;font-size:13px;padding-left:30px}.nt-language svg{width:16px;height:16px;left:9px}}
+@media(max-width:440px){.header-inner .brand-text{display:none}}
+</style>
 </head>
 <body>
 
@@ -141,7 +156,7 @@
         <svg class="i-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="i-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
-      <select id="lang-btn" class="pill-btn lang-btn" aria-label="Ngôn ngữ / Language / ភាសា"><option value="vi">VI</option><option value="en">EN</option><option value="km" lang="km">ខ្មែរ</option></select>
+      <div class="nt-language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/></svg><select id="lang-btn" class="pill-btn lang-btn" aria-label="Ngôn ngữ / Language / ភាសា"><option value="vi" lang="vi">Tiếng Việt</option><option value="en" lang="en">English</option><option value="km" lang="km">ខ្មែរ</option></select></div>
       <button id="search-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="search-panel" data-i18n-aria="searchLabel">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       </button>
