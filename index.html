@@ -131,6 +131,28 @@
 @media(max-width:560px){#lang-btn{width:128px;font-size:13px;padding-left:30px}.nt-language svg{width:16px;height:16px;left:9px}}
 @media(max-width:440px){.header-inner .brand-text{display:none}}
 </style>
+<style id="nt-mobile-hospital">
+@media(max-width:640px){
+  .hero .hero-intro{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:12px}
+  .hero .hero-intro>.eyebrow{grid-column:1;grid-row:1}
+  .hero .hero-intro>.hero-title{grid-column:1;grid-row:2}
+  .hero .hero-hospital{grid-column:1;grid-row:3;justify-self:stretch;width:100%;min-width:0}
+  .hero .hero-hospital img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:12px}
+}
+</style>
+<style id="nt-header-logo-size">
+.site-header .brand-logo.nt-hospital-logo{box-sizing:border-box;width:160px;height:auto;flex:none}
+@media(max-width:640px){.site-header .brand-logo.nt-hospital-logo{width:138px}}
+@media(max-width:510px){.site-header .brand-text{display:none}}
+@media(max-width:440px){
+  .site-header .brand-logo.nt-hospital-logo{width:min(138px,calc(100vw - 254px));padding:3px 4px}
+}
+@media(max-width:350px){
+  .site-header .header-inner{padding-inline:10px;gap:6px}
+  .site-header .header-actions{gap:4px}
+  .site-header .brand-logo.nt-hospital-logo{width:min(104px,calc(100vw - 232px))}
+}
+</style>
 </head>
 <body>
 
