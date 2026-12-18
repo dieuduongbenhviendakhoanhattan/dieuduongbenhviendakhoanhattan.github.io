@@ -160,6 +160,22 @@
 @media(min-width:901px){.hero .hero-intro>.eyebrow{font-size:16px;padding:.43em .8em}}
 @media(min-width:901px){.hero .hero-title .hero-name{font-size:clamp(40px,4vw,42px)}.hero .hero-intro{grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px)}}
 </style>
+<style id="nt-poster-labels">
+.nt-poster-label{display:block;box-sizing:border-box;padding:.45em .65em;background:#102e4b;color:#f4fbff;text-align:right;font-size:clamp(15px,2.3vw,21px);line-height:1.5;font-weight:800;overflow-wrap:anywhere}
+.nt-poster-label[lang="km"]{font-family:"Noto Sans Khmer","Be Vietnam Pro",sans-serif;line-height:1.65}
+.art-poster .nt-poster-sheet{display:block;max-width:760px;margin-inline:auto;border:1px solid #7797b1;border-radius:12px;overflow:hidden;text-decoration:none}
+.art-poster .nt-poster-sheet img{display:block;box-sizing:border-box;border:0;border-radius:0;box-shadow:none}
+.art-poster .nt-poster-sheet:focus-visible{outline:3px solid #d47927;outline-offset:2px}
+#gdsk-list .nt-poster-preview{aspect-ratio:auto}
+#gdsk-list .nt-poster-preview img{height:auto;aspect-ratio:440/622;object-fit:contain}
+#gdsk-list .nt-poster-preview .nt-poster-label{font-size:clamp(12px,1.65vw,16px)}
+@media(min-width:901px){
+  .hero .hero-intro{grid-template-rows:minmax(0,1fr) auto auto minmax(0,1fr);row-gap:12px}
+  .hero .hero-intro>.eyebrow{grid-row:2}
+  .hero .hero-intro>.hero-title{grid-row:3}
+  .hero .hero-intro>.hero-hospital{grid-row:1/-1;align-self:center}
+}
+</style>
 </head>
 <body>
 
@@ -475,7 +491,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261218-access-grid"></script>
+  <script src="app.js?v=20261218-poster-labels"></script>
 <script id="nt-nav-script">
 (function(){
  var nav=document.getElementById("nt-nav");

@@ -578,7 +578,7 @@
       var a = el("a", { class: "gdsk-pcard", href: "#/gdsk/" + tp.slug, style: "--c:" + g.color, "aria-label": L("Đọc bài ", "Read ") + tr(tp.title) });
       if (tp.poster) {
         var thumb = choosePoster(tp.poster, true, tp.slug);
-        a.appendChild(el("span", { class: "gdsk-pimg" }, [el("img", { src: thumb.img, alt: thumb.caption, loading: "lazy", width: "440", height: "622" })]));
+        a.appendChild(el("span", { class: "gdsk-pimg nt-poster-preview" }, [posterEducationLabel(), el("img", { src: thumb.img, alt: thumb.caption, loading: "lazy", width: "440", height: "622" })]));
       } else {
         var ph = el("span", { class: "gdsk-pimg gdsk-pph" }, [el("span", { class: "gdsk-pph-ico" }), el("span", { class: "gdsk-pph-t", text: tr(tp.title) }), el("span", { class: "gdsk-pph-s", text: L("Poster đang cập nhật", "Poster coming soon") })]);
         ph.firstChild.innerHTML = gIcon(tp.icon, 44);
@@ -1645,6 +1645,9 @@
     var km = state.lang === "km" && Object.prototype.hasOwnProperty.call(copies, key) ? copies[key] : null;
     return { img: km ? (thumb ? km.thumb : km.img) : (thumb ? (source.thumb || source.img.replace("img/gdsk/", "img/gdsk/thumb/")) : source.img), caption: km ? km.caption : tr(source.caption) };
   }
+  function posterEducationLabel() {
+    return el("span", { class: "nt-poster-label", lang: state.lang, text: chooseCopy("Giáo dục sức khỏe", "Health education", "ការអប់រំសុខភាព") });
+  }
   function articlePoster(source, topicSlug) {
     var p = choosePoster(source, false, topicSlug);
     if (!topicSlug && (state.lang === "en" || state.lang === "km") && source && typeof source.img === "string" &&
@@ -1656,7 +1659,7 @@
     }
     if (fiveGdskArticle(topicSlug) && p.img.indexOf(approvedPosterFolderDec17) !== 0) p = Object.assign({}, p, { caption: chooseCopy(p.caption, "Poster in Vietnamese", "ផ្ទាំងព័ត៌មានជាភាសាវៀតណាម") });
     return el("figure", { class: "art-poster" }, [
-      el("a", { href: p.img, target: "_blank", rel: "noopener" }, [el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
+      el("a", { class: "nt-poster-sheet", href: p.img, target: "_blank", rel: "noopener", "aria-label": p.caption }, [posterEducationLabel(), el("img", { src: p.img, alt: p.caption, loading: "lazy" })]),
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
     ]);
   }
