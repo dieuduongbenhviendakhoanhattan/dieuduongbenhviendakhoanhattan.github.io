@@ -14,6 +14,15 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css?v=20261217-room-contrast">
 <style>
+@media (max-width: 640px) {
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-col, .footer-brand-name { min-width: 0; overflow-wrap: anywhere; }
+  .footer-col a { white-space: normal; }
+  .footer-contact { grid-column: 1 / -1; }
+  .footer-contact a[href^="tel:"] { display: inline-block; max-width: 100%; }
+}
+</style>
+<style>
 #roles-list .seg-tabs { display:flex; flex-wrap:wrap; gap:.5rem; }
 #roles-list .role-story { margin-top:.75rem; border-inline-start:4px solid #1762a6; }
 .role-story-head { display:flex; align-items:center; gap:.65rem; margin-bottom:.55rem; }
@@ -521,7 +530,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261218-reel-references"></script>
+  <script src="app.js?v=20261218-mobile-footer-rsv"></script>
 <script id="nt-nav-script">
 (function(){
  var nav=document.getElementById("nt-nav");

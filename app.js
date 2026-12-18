@@ -2313,6 +2313,18 @@
     }
     art = updateArticleSourcesDec18(art, slug, state.lang);
     art = applyNtReferenceAlternativesDec18(art, slug, state.lang);
+    if (slug === "cum" && art && Array.isArray(art.refs) && (state.lang === "en" || state.lang === "km")) {
+      var rsvUrl = "https://www.cdc.gov/rsv/infants-young-children/index.html";
+      var rsvTitle = state.lang === "en" ? "CDC: RSV in infants and young children" : "CDC៖ RSV នៅទារក និងកុមារតូច";
+      var hasRsv = false;
+      var fluRefs = art.refs.map(function (ref) {
+        if (!ref || ref.url !== rsvUrl) return ref;
+        hasRsv = true;
+        return Object.assign({}, ref, {t:rsvTitle});
+      });
+      if (!hasRsv) fluRefs.push({url:rsvUrl,t:rsvTitle,org:"CDC"});
+      art = Object.assign({}, art, {refs:fluRefs});
+    }
     if (state.lang === "km" && slug === "tre-moc-rang" && art && Array.isArray(art.refs)) {
       art = Object.assign({}, art, {refs:art.refs.map(function (r) {
         if (!r || typeof r !== "object" || r.url !== "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/Publications/blue-book-khmer-2017.pdf#page=87") return r;
