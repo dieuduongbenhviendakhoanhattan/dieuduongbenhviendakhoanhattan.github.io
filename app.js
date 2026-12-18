@@ -829,7 +829,7 @@
   var homeView = $("home-view"), pageView = $("page-view");
 
   function currentPage() {
-    if (location.hash === "#/nguoibenh/chuan-bi") return "nguoibenh";
+    if (location.hash === "#/nguoibenh/chuan-bi" || location.hash === "#/nguoibenh/bhyt") return "nguoibenh";
     var m = PAGE_RE.exec(location.hash);
     if (m) return m[1];
     var tm = TOPIC_RE.exec(location.hash);
@@ -2280,7 +2280,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     page.sections.forEach(function (s, si) {
       if (name === "nguoibenh" && s.h.vi === "Quyền lợi bảo hiểm y tế") {
         var copy = sharedBHYT[state.lang];
-        pageView.appendChild(el("section",{class:"page-section","data-shared-bhyt":""},[
+        pageView.appendChild(el("section",{class:"page-section","data-shared-bhyt":"",id:"bhyt-guide",tabindex:"-1"},[
           el("h2",{text:copy.h}), el("p",{text:copy.intro}),
           el("ul",{},copy.items.map(function(p){return el("li",{text:p});})), renderBhytSources(copy)
         ]));
@@ -2413,8 +2413,8 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
       if (name.indexOf("topic:") === 0) renderTopicPage(name.slice(6)); else if (name.indexOf("khoa:") === 0) renderKhoaPage(name.slice(5)); else if (name.indexOf("gdsk:") === 0) renderGdskPage(name.slice(5)); else if (name.indexOf("pk:") === 0) renderPhongKham(name.slice(3)); else if (name === "gdsk-vi-only") renderGdskViOnly(); else if (name === "chonpk") renderChonPK(); else if (name === "reel") renderReelPage(); else renderPage(name);
       addCollapse(pageView);
       pageView.appendChild(el("div", { class: "page-home" }, [el("a", { class: "back-link home-btn", href: "#top", text: L("← Về trang chủ", "← Back to home") })]));
-      if (location.hash === "#/nguoibenh/chuan-bi") {
-        var target = $("chuan-bi-khi-den-kham");
+      if (location.hash === "#/nguoibenh/chuan-bi" || location.hash === "#/nguoibenh/bhyt") {
+        var target = $(location.hash === "#/nguoibenh/bhyt" ? "bhyt-guide" : "chuan-bi-khi-den-kham");
         if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
       } else if (scroll) window.scrollTo(0, 0);
     } else {
