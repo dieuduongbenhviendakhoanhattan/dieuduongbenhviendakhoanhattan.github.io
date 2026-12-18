@@ -2280,6 +2280,81 @@
     if (name === "daotao-hanh-nghe") {
       var framework = kmTrainingPage(DATA.pages.daotao).sections.slice(1,9);
       if (state.lang === "en" && window.PULSE_EN_PRACTICE) framework=framework.map(function(s,i){return window.PULSE_EN_PRACTICE[i+1]?Object.assign({},s,{items:Object.assign({},s.items,{en:window.PULSE_EN_PRACTICE[i+1]})}):s;});
+      framework.push({
+  "h": {
+    "vi": "Khoa Nội Tiêu hóa: 18 nội dung, 176 giờ",
+    "en": "Gastroenterology: 18 topics, 176 hours",
+    "km": "ផ្នែកជំងឺប្រព័ន្ធរំលាយអាហារ៖ ១៨ ប្រធានបទ ១៧៦ ម៉ោង"
+  },
+  "ordered": true,
+  "items": {
+    "vi": [
+      "Tiếp nhận, nhận định ban đầu và bàn giao: 6 giờ, cầm tay chỉ việc.",
+      "Ghi chép và hoàn tất hồ sơ bệnh án điện tử: 40 giờ, cầm tay chỉ việc.",
+      "Tư vấn GDSK trong điều trị và trước ra viện: 8 giờ, cầm tay chỉ việc.",
+      "Hoàn tất thủ tục ra viện và hẹn tái khám: 40 giờ, cầm tay chỉ việc.",
+      "Phòng ngừa nhiễm khuẩn tại khoa: 8 giờ, cầm tay chỉ việc.",
+      "Báo cáo và theo dõi sự cố y khoa: 4 giờ, cầm tay chỉ việc.",
+      "Cho ăn qua ống mở thông dạ dày hoặc hỗng tràng: 4 giờ, cầm tay chỉ việc.",
+      "Thụt tháo phân: 4 giờ, cầm tay chỉ việc.",
+      "Viêm dạ dày cấp: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Viêm loét dạ dày - tá tràng: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Trào ngược dạ dày - thực quản: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Viêm dạ dày, ruột và đại tràng do nhiễm trùng: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Viêm tụy cấp: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Xơ gan có cổ trướng: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Nhiễm trùng đường mật: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Táo bón: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Xuất huyết tiêu hóa trên do loét dạ dày - tá tràng: 6 giờ, bên giường bệnh, ca ngắn.",
+      "Chăm sóc người bệnh nội soi cắt polyp tiêu hóa: 8 giờ, bên giường bệnh, ca ngắn."
+    ],
+    "en": [
+      "Admission, initial nursing assessment and handover: 6 hours, hands-on instruction.",
+      "Documenting and completing electronic medical records: 40 hours, hands-on instruction.",
+      "Health education during treatment and before discharge: 8 hours, hands-on instruction.",
+      "Completing discharge procedures and arranging follow-up: 40 hours, hands-on instruction.",
+      "Infection prevention in the department: 8 hours, hands-on instruction.",
+      "Reporting and following up on clinical incidents: 4 hours, hands-on instruction.",
+      "Feeding through a gastrostomy or jejunostomy tube: 4 hours, hands-on instruction.",
+      "Administering a cleansing enema: 4 hours, hands-on instruction.",
+      "Acute gastritis: 6 hours, bedside teaching with a short case.",
+      "Gastric and duodenal ulcers: 6 hours, bedside teaching with a short case.",
+      "Gastro-oesophageal reflux: 6 hours, bedside teaching with a short case.",
+      "Infectious inflammation of the stomach, intestines and colon: 6 hours, bedside teaching with a short case.",
+      "Acute pancreatitis: 6 hours, bedside teaching with a short case.",
+      "Cirrhosis with ascites: 6 hours, bedside teaching with a short case.",
+      "Biliary tract infection: 6 hours, bedside teaching with a short case.",
+      "Constipation: 6 hours, bedside teaching with a short case.",
+      "Upper gastrointestinal bleeding due to gastric or duodenal ulcers: 6 hours, bedside teaching with a short case.",
+      "Nursing care for patients undergoing endoscopic removal of gastrointestinal polyps: 8 hours, bedside teaching with a short case."
+    ],
+    "km": [
+      "ទទួលអ្នកជំងឺ វាយតម្លៃដំបូង និងប្រគល់ការថែទាំ៖ 6 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "កត់ត្រា និងបំពេញឯកសារវេជ្ជសាស្ត្រអេឡិចត្រូនិក៖ 40 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "ការអប់រំសុខភាពអំឡុងពេលព្យាបាល និងមុនចេញពីមន្ទីរពេទ្យ៖ 8 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "បំពេញបែបបទចេញពីមន្ទីរពេទ្យ និងណាត់ជួបពិនិត្យឡើងវិញ៖ 40 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "ការបង្ការការឆ្លងរោគនៅក្នុងផ្នែក៖ 8 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "រាយការណ៍ និងតាមដានឧប្បត្តិហេតុវេជ្ជសាស្ត្រ៖ 4 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "ផ្ដល់អាហារតាមបំពង់បើកចូលក្រពះ ឬពោះវៀនតូចផ្នែកកណ្ដាល៖ 4 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "ការសម្អាតលាមកដោយបញ្ចូលទឹកតាមរន្ធគូថ៖ 4 ម៉ោង។ ណែនាំផ្ទាល់ពេលអនុវត្ត។",
+      "រលាកក្រពះស្រួចស្រាវ៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ដំបៅក្រពះ និងពោះវៀនតូចផ្នែកដំបូង៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ការច្រាលពីក្រពះឡើងបំពង់អាហារ៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "រលាកក្រពះ ពោះវៀនតូច និងពោះវៀនធំដោយការឆ្លងរោគ៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "រលាកលំពែងស្រួចស្រាវ៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ជំងឺក្រិនថ្លើមដែលមានទឹកក្នុងពោះ៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ការឆ្លងរោគផ្លូវទឹកប្រមាត់៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ការទល់លាមក៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ការហូរឈាមក្នុងប្រព័ន្ធរំលាយអាហារផ្នែកខាងលើដោយដំបៅក្រពះ ឬពោះវៀនតូចផ្នែកដំបូង៖ 6 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។",
+      "ការថែទាំអ្នកជំងឺដែលកាត់ដុំសាច់ប៉ូលីបក្នុងប្រព័ន្ធរំលាយអាហារដោយការឆ្លុះ៖ 8 ម៉ោង។ បង្រៀនក្បែរគ្រែអ្នកជំងឺតាមករណីខ្លី។"
+    ]
+  },
+  "p": {
+    "vi": "Nguồn: Phụ lục bổ sung khung chương trình thực hành lâm sàng của bệnh viện, ngày 11/12/2026.",
+    "en": "Source: Hospital clinical practice curriculum supplement, 11 December 2026.",
+    "km": "ប្រភព៖ ឧបសម្ព័ន្ធបន្ថែមនៃគ្រោងកម្មវិធីអនុវត្តគ្លីនិករបស់មន្ទីរពេទ្យ ថ្ងៃទី ១១ ខែធ្នូ ឆ្នាំ ២០២៦។"
+  }
+});
       page = {
         title: {vi:"Thực hành để đề nghị cấp giấy phép hành nghề",en:"Supervised practice for a licence application",km:"ការអនុវត្តក្រោមការណែនាំ ដើម្បីស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈ"},
         intro: {
