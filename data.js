@@ -12930,10 +12930,6 @@ window.PULSE_DATA = {
     [
      "Buồng khám Mắt",
      "Thứ Hai – Thứ Sáu: 7g00 – 11g00, 13g00 – 17g00; Thứ Bảy: 7g00 – 11g00; nghỉ chiều Thứ Bảy và Chủ nhật"
-    ],
-    [
-     "Nhân lực chuyên khoa Mắt",
-     "11 điều dưỡng, trong đó 5 điều dưỡng chuyên khoa Mắt; 2 kỹ thuật y khúc xạ"
     ]
    ],
    "sections": [
@@ -14951,7 +14947,11 @@ window.PULSE_DATA = {
     "Điều dưỡng trưởng",
     "CNĐD. Huỳnh Thị Cẩm Tú"
    ],
-   "nhanluc": "17 người khối điều dưỡng"
+   "nhanluc": "17 nhân sự toàn khoa (chốt ngày 17/12/2026), đã bao gồm 2 kỹ thuật y khúc xạ. Có 10 điều dưỡng bố trí tại chuyên khoa Mắt.",
+   "nhanlucI18n": {
+    "en": "17 staff across the department as of 17 December 2026, including 2 refraction technicians. 10 nurses are assigned to Ophthalmology.",
+    "km": "គិតត្រឹមថ្ងៃទី ១៧ ខែធ្នូ ឆ្នាំ ២០២៦ ផ្នែកនេះមានបុគ្គលិកសរុប ១៧ នាក់ ក្នុងនោះមានអ្នកបច្ចេកទេសវាស់ចំណាំងបែរភ្នែក ២ នាក់។ មានគិលានុបដ្ឋាក ១០ នាក់បម្រើការនៅផ្នែកភ្នែក។"
+   }
   },
   "yhct": {
    "head": [
