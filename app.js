@@ -1326,6 +1326,209 @@
   var reelKhmerTitles = {
   "video/khoa/noi-th.mp4": "វីដេអូណែនាំផ្នែកជំងឺប្រព័ន្ធរំលាយអាហារ"
 };
+  var reelReferenceSources = {
+  "reel-an-toan-nguoi-benh.mp4": [
+    [
+      "https://www.who.int/campaigns/world-patient-safety-day/world-patient-safety-day-2024/practical-advice-for-stakeholders",
+      "WHO: Hướng dẫn thực hành an toàn người bệnh",
+      "WHO: Practical advice on patient safety",
+      "WHO៖ ការណែនាំអំពីសុវត្ថិភាពអ្នកជំងឺ"
+    ]
+  ],
+  "reel-nao-mo-cau.mp4": [
+    [
+      "https://www.cdc.gov/meningococcal/symptoms/",
+      "CDC: Dấu hiệu bệnh do não mô cầu",
+      "CDC: Meningococcal disease symptoms",
+      "CDC៖ រោគសញ្ញានៃជំងឺមេនីងហ្គោកុក"
+    ]
+  ],
+  "reel-cum-mua.mp4": [
+    [
+      "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
+      "WHO: Cúm mùa",
+      "WHO: Seasonal influenza",
+      "WHO៖ ជំងឺផ្តាសាយតាមរដូវ"
+    ]
+  ],
+  "reel-rsv-cum-o-tre.mp4": [
+    [
+      "https://www.cdc.gov/rsv/infants-young-children/index.html",
+      "CDC: RSV ở trẻ sơ sinh và trẻ nhỏ",
+      "CDC: RSV in infants and young children",
+      "CDC៖ RSV នៅទារក និងកុមារតូច"
+    ],
+    [
+      "https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)",
+      "WHO: Cúm mùa",
+      "WHO: Seasonal influenza",
+      "WHO៖ ជំងឺផ្តាសាយតាមរដូវ"
+    ]
+  ],
+  "reel-an-toan-tiem-chung.mp4": [
+    [
+      "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-vaccine-safety",
+      "WHO: An toàn vắc xin",
+      "WHO: Vaccine safety",
+      "WHO៖ សុវត្ថិភាពវ៉ាក់សាំង"
+    ]
+  ],
+  "reel-theo-doi-30-phut-sau-tiem.mp4": [
+    [
+      "https://bvdkbaclieu.gov.vn/upload/1000079/20260613/760_Thong-tu-13-2026-TT-BYT_92335354fb.pdf#page=6",
+      "Bộ Y tế: Thông tư 13/2026/TT-BYT, Điều 12 (theo dõi sau tiêm)",
+      "Vietnam Ministry of Health: Circular 13/2026/TT-BYT, Article 12 (post-vaccination observation)",
+      "ក្រសួងសុខាភិបាលវៀតណាម៖ សារាចរលេខ 13/2026/TT-BYT មាត្រា ១២ (តាមដានក្រោយចាក់វ៉ាក់សាំង)"
+    ]
+  ],
+  "reel-rua-tay-dung-cach.mp4": [
+    [
+      "https://www.who.int/publications/i/item/9789241597906",
+      "WHO: Vệ sinh tay trong chăm sóc y tế",
+      "WHO: Hand hygiene in health care",
+      "WHO៖ អនាម័យដៃក្នុងការថែទាំសុខភាព"
+    ]
+  ],
+  "reel-phong-te-nga-dien-thoai-noi-bo.mp4": [
+    [
+      "https://www.guysandstthomas.nhs.uk/health-information/falls-awareness-and-safety-while-staying-hospital",
+      "NHS: Phòng té ngã khi nằm viện",
+      "NHS: Falls prevention during a hospital stay",
+      "NHS៖ ការបង្ការការដួលពេលសម្រាកនៅមន្ទីរពេទ្យ"
+    ]
+  ],
+  "reel-dung-thuoc-an-toan.mp4": [
+    [
+      "https://www.who.int/publications/i/item/WHO-HIS-SDS-2019.4",
+      "WHO: 5 thời điểm cần lưu ý để dùng thuốc an toàn",
+      "WHO: 5 Moments for Medication Safety",
+      "WHO៖ ៥ ពេលសំខាន់សម្រាប់ការប្រើថ្នាំដោយសុវត្ថិភាព"
+    ]
+  ],
+  "reel-phong-loet-ti-de.mp4": [
+    [
+      "https://www.internationalguideline.com/repositioning",
+      "Hướng dẫn quốc tế: Đổi tư thế để phòng tổn thương do tì đè",
+      "International Guideline: Repositioning to prevent pressure injuries",
+      "គោលការណ៍ណែនាំអន្តរជាតិ៖ ការផ្លាស់ប្តូរឥរិយាបថដើម្បីបង្ការរបួសដោយសម្ពាធ"
+    ]
+  ],
+  "reel-giam-muoi.mp4": [
+    [
+      "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "WHO: Chế độ ăn lành mạnh",
+      "WHO: Healthy diet",
+      "WHO៖ របបអាហារដែលល្អសម្រាប់សុខភាព"
+    ],
+    [
+      "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+      "WHO: Giảm lượng natri",
+      "WHO: Sodium reduction",
+      "WHO៖ ការកាត់បន្ថយជាតិសូដ្យូម"
+    ]
+  ],
+  "reel-dinh-duong-cho-nguoi-benh.mp4": [
+    [
+      "https://www.nice.org.uk/guidance/cg32/chapter/Recommendations",
+      "NICE: Hỗ trợ dinh dưỡng cho người lớn",
+      "NICE: Nutrition support for adults",
+      "NICE៖ ការគាំទ្រអាហារូបត្ថម្ភសម្រាប់មនុស្សពេញវ័យ"
+    ]
+  ],
+  "reel-sau-mo-duc-thuy-tinh-the.mp4": [
+    [
+      "https://www.nhs.uk/tests-and-treatments/cataract-surgery/",
+      "NHS: Phẫu thuật đục thủy tinh thể và chăm sóc sau mổ",
+      "NHS: Cataract surgery and recovery",
+      "NHS៖ ការវះកាត់ភ្នែកឡើងបាយ និងការថែទាំក្រោយវះកាត់"
+    ]
+  ],
+  "reel-sau-mo-mong-thit.mp4": [
+    [
+      "https://www.leedsth.nhs.uk/patients/resources/pterygium-surgery-post-operative-advice/",
+      "Leeds Teaching Hospitals NHS: Chăm sóc sau mổ mộng thịt",
+      "Leeds Teaching Hospitals NHS: Pterygium surgery aftercare",
+      "Leeds Teaching Hospitals NHS៖ ការថែទាំក្រោយវះកាត់សាច់ដុះលើភ្នែក"
+    ]
+  ],
+  "reel-cac-buoc-di-kham-benh.mp4": [
+    [
+      "#/gdsk/cac-buoc-di-kham-benh",
+      "Bệnh viện Đa khoa Nhật Tân: Các bước đi khám bệnh",
+      "Nhat Tan General Hospital: Steps for an outpatient visit",
+      "មន្ទីរពេទ្យពហុព្យាបាល ញ៉ាត់តឹន៖ ជំហាននៃការមកពិនិត្យជំងឺ"
+    ],
+    [
+      "https://bvyhoccotruyenhatinh.vn/images/vanban/QD1313BYT%20%281%29.pdf",
+      "Bộ Y tế: Quy trình khám bệnh (Quyết định 1313/QĐ-BYT)",
+      "Vietnam Ministry of Health: Outpatient examination process (Decision 1313/QĐ-BYT)",
+      "ក្រសួងសុខាភិបាលវៀតណាម៖ ដំណើរការពិនិត្យជំងឺ (សេចក្តីសម្រេចលេខ 1313/QĐ-BYT)"
+    ]
+  ],
+  "reel-so-cuu-ngung-tim-cong-dong.mp4": [
+    [
+      "https://cpr.heart.org/en/resources/what-is-cpr",
+      "AHA: Hồi sức tim phổi ngoài cộng đồng",
+      "AHA: CPR for the public",
+      "AHA៖ ការសង្គ្រោះបេះដូង និងសួតក្នុងសហគមន៍"
+    ]
+  ],
+  "reel-cap-cuu-ngung-tim-trong-benh-vien.mp4": [
+    [
+      "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-BLS-Adult-Healthcare-250701.pdf#page=1",
+      "AHA (2025): Lưu đồ hồi sức cơ bản người lớn dành cho nhân viên y tế",
+      "AHA (2025): Adult BLS algorithm for healthcare professionals",
+      "AHA (2025)៖ គំនូសតាងការសង្គ្រោះមូលដ្ឋានមនុស្សពេញវ័យសម្រាប់បុគ្គលិកសុខាភិបាល"
+    ],
+    [
+      "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "Hội đồng Hồi sức Vương quốc Anh (2025): Hồi sức nâng cao và quy trình ngừng tim trong bệnh viện",
+      "Resuscitation Council UK (2025): Adult advanced life support and in-hospital cardiac arrest",
+      "Resuscitation Council UK (2025)៖ ការសង្គ្រោះកម្រិតខ្ពស់ និងការគាំងបេះដូងក្នុងមន្ទីរពេទ្យ"
+    ]
+  ],
+  "reel-phuong-cham-giao-tiep.mp4": [
+    [
+      "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html",
+      "AHRQ TeamSTEPPS: Công cụ bàn giao SBAR",
+      "AHRQ TeamSTEPPS: SBAR communication tool",
+      "AHRQ TeamSTEPPS៖ ឧបករណ៍ទំនាក់ទំនង SBAR"
+    ],
+    [
+      "https://www.sharp.com/about/sharp-experience/aidet",
+      "Sharp HealthCare: Giao tiếp theo AIDET",
+      "Sharp HealthCare: AIDET communication",
+      "Sharp HealthCare៖ ការទំនាក់ទំនងតាម AIDET"
+    ]
+  ],
+  "reel-hoc-di-vat-tre-em-20261216-vi.mp4": [
+    [
+      "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support",
+      "AHA/AAP (2025): Hóc dị vật ở trẻ em (mục 6.3)",
+      "AHA/AAP (2025): Foreign-body airway obstruction in children (section 6.3)",
+      "AHA/AAP (2025)៖ ការស្ទះផ្លូវដង្ហើមដោយវត្ថុបរទេសនៅកុមារ (ផ្នែក ៦.៣)"
+    ],
+    [
+      "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/",
+      "NHS: Sơ cứu trẻ bị hóc dị vật",
+      "NHS: First aid for a choking child",
+      "NHS៖ ការសង្គ្រោះបឋមកុមារដែលស្លាក់វត្ថុ"
+    ]
+  ]
+};
+  function reelReferences(reelPath) {
+    var key = reelPath.indexOf("video/gdsk/") === 0 ? reelPath.slice("video/gdsk/".length) : reelPath;
+    if (!Object.prototype.hasOwnProperty.call(reelReferenceSources, key)) return null;
+    var links = reelReferenceSources[key].map(function (r) {
+      var attrs = {href:r[0], text:chooseCopy(r[1], r[2], r[3])};
+      if (r[0].indexOf("https://") === 0) Object.assign(attrs, {target:"_blank", rel:"noopener noreferrer"});
+      return el("li", {}, [el("a", attrs)]);
+    });
+    return el("details", {class:"reel-sources"}, [
+      el("summary", {text:chooseCopy("Nguồn tham khảo", "References", "ឯកសារយោង")}),
+      el("ul", {}, links)
+    ]);
+  }
   function reelFigure(vd, skip) {
     var v = el("video", { controls: "", playsinline: "", preload: "none", poster: vd.poster || "", src: vd.src });
     var reelPath = String(vd.src || "").split("?")[0];
@@ -1344,6 +1547,8 @@
       kids.push(el("p", { class: "reel-language-note", text: chooseCopy("", "Vietnamese audio · English subtitles", "សំឡេងជាភាសាវៀតណាម · អក្សររត់ជាភាសាខ្មែរ") }));
     }
     if (vd.homeCommunication) kids.push(el("a", { class: "reel-read-btn", href: "#comm-section", text: chooseCopy("Xem phương châm giao tiếp →", "See communication principles →", "មើលគោលការណ៍ទំនាក់ទំនង →") }));
+    var refs = reelReferences(reelPath);
+    if (refs) kids.push(refs);
     var tps = reelTopics(vd, skip);
     if (tps.length) kids.push(el("div", { class: "reel-read" }, tps.map(function (t) { return el("a", { class: "reel-read-btn", href: "#/gdsk/" + t.slug, text: chooseCopy("Đọc tiếp bài: ", "Read the article: ", "អានអត្ថបទ៖ ") + tr(t.title) + " →" }); })));
     return el("figure", { class: "reel" }, kids);
