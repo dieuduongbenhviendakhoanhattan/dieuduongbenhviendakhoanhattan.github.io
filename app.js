@@ -2350,9 +2350,9 @@
     ]
   },
   "p": {
-    "vi": "Nguồn: Phụ lục bổ sung khung chương trình thực hành lâm sàng của bệnh viện, ngày 11/12/2026.",
-    "en": "Source: Hospital clinical practice curriculum supplement, 11 December 2026.",
-    "km": "ប្រភព៖ ឧបសម្ព័ន្ធបន្ថែមនៃគ្រោងកម្មវិធីអនុវត្តគ្លីនិករបស់មន្ទីរពេទ្យ ថ្ងៃទី ១១ ខែធ្នូ ឆ្នាំ ២០២៦។"
+    "vi": "Người hướng dẫn thực hành: CNĐD. Võ Thị Ngọc Nhờ. Nguồn: Phụ lục bổ sung khung chương trình thực hành lâm sàng của bệnh viện, ngày 11/12/2026.",
+    "en": "Practice supervisor: Võ Thị Ngọc Nhờ (Bachelor of Nursing). Source: Hospital clinical practice curriculum supplement, 11 December 2026.",
+    "km": "អ្នកណែនាំការអនុវត្ត៖ Võ Thị Ngọc Nhờ (បរិញ្ញាបត្រគិលានុបដ្ឋាក)។ ប្រភព៖ ឧបសម្ព័ន្ធបន្ថែមនៃគ្រោងកម្មវិធីអនុវត្តគ្លីនិករបស់មន្ទីរពេទ្យ ថ្ងៃទី ១១ ខែធ្នូ ឆ្នាំ ២០២៦។"
   }
 });
       page = {
