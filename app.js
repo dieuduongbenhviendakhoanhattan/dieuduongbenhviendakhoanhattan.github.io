@@ -19,7 +19,10 @@
   function tr(s) {
     if (typeof s !== "string") return s;
     var advice = unitAdvice(s); if (advice) return advice;
-    if (state.lang === "en") return EN[s] || s;
+    if (state.lang === "en") {
+      if (s === "Video: Phương châm giao tiếp – SBAR và AIDET") return "Video: Communication principles: SBAR and AIDET";
+      return EN[s] || s;
+    }
     if (state.lang === "km") { var reviewed = kmReviewedUnitCopy[location.hash.replace(/\/$/, "")]; if (reviewed && Object.prototype.hasOwnProperty.call(reviewed, s)) return reviewed[s]; var gi = /^#\/khoa\/noi-th\/?$/.test(location.hash) ? window.PULSE_GI_KM_COPY || {} : {}; return gi[s] || KM[s] || s; }
     return s;
   }
@@ -116,12 +119,12 @@
         n.setAttribute(a, state.lang === "en" ? ea : (state.lang === "km" ? (n.getAttribute("data-km-" + a) || KMS[ea] || n.dataset[k]) : n.dataset[k]));
       });
     });
-    // Switch both artwork and its printable A4 file when Khmer is selected.
+    // Select communication artwork and the matching A4 file in the current language.
     ["src", "href"].forEach(function (key) {
-      document.querySelectorAll("[data-comm-km-" + key + "]").forEach(function (n) {
+      document.querySelectorAll("[data-comm-km-" + key + "], [data-comm-en-" + key + "]").forEach(function (n) {
         var base = "data-comm-base-" + key;
         if (!n.hasAttribute(base)) n.setAttribute(base, n.getAttribute(key));
-        var next = n.getAttribute(state.lang === "km" ? "data-comm-km-" + key : base);
+        var next = n.getAttribute("data-comm-" + state.lang + "-" + key) || n.getAttribute(base);
         if (next !== n.getAttribute(key)) n.setAttribute(key, next);
       });
     });
