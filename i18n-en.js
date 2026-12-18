@@ -651,3 +651,4 @@ Object.assign(window.PULSE_EN, {
   "Phụ khoa": "Gynaecology",
   "Hiếm muộn": "Fertility care"
 });
+window.PULSE_EN["Tờ bướm Đái tháo đường (PDF, 2 trang, bản 03)"] = "Diabetes leaflet (Vietnamese, 2-page PDF, version 03)";
