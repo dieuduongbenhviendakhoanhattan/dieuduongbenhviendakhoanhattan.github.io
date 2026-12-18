@@ -2280,6 +2280,7 @@
     if (name === "daotao-hanh-nghe") {
       var framework = kmTrainingPage(DATA.pages.daotao).sections.slice(1,9);
       if (state.lang === "en" && window.PULSE_EN_PRACTICE) framework=framework.map(function(s,i){return window.PULSE_EN_PRACTICE[i+1]?Object.assign({},s,{items:Object.assign({},s.items,{en:window.PULSE_EN_PRACTICE[i+1]})}):s;});
+      framework[0] = Object.assign({}, framework[0], {p:{"vi": "Khung thực hành lâm sàng do các khoa xây dựng, Phòng Điều dưỡng tổng hợp (cập nhật 18/12/2026), gồm 8 chương trình, 210 nội dung, tổng 1.802 giờ. Hai hình thức dạy - học: cầm tay chỉ việc và dạy - học bên giường bệnh, ca ngắn.", "en": "The departments developed this clinical practice framework, compiled by the Nursing Department (updated 18 December 2026). It covers 8 programmes, 210 topics and 1,802 hours. Teaching methods: hands-on coaching and short bedside teaching sessions.", "km": "គ្រោងអនុវត្តគ្លីនិកនេះរៀបចំដោយផ្នែកនានា និងចងក្រងដោយផ្នែកគិលានុបដ្ឋាក (ធ្វើបច្ចុប្បន្នភាពថ្ងៃទី ១៨ ខែធ្នូ ឆ្នាំ ២០២៦)។ គ្រោងនេះមាន ៨ កម្មវិធី ២១០ ប្រធានបទ សរុប ១.៨០២ ម៉ោង។ វិធីបង្រៀនមានពីរ៖ ការណែនាំផ្ទាល់ពេលអនុវត្ត និងវគ្គបង្រៀនខ្លីនៅក្បែរគ្រែអ្នកជំងឺ។"}});
       framework.push({
   "h": {
     "vi": "Khoa Nội Tiêu hóa: 18 nội dung, 176 giờ",
