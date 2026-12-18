@@ -60,6 +60,34 @@
 #page-view li>.nt-pilot-chapter{margin-top:.5rem}
 @media(max-width:520px){#page-view .nt-pilot-toc{display:grid}#page-view .nt-pilot-toc button{width:100%}}
 </style>
+<style id="nt-nav-styles">
+.site-header .header-actions{margin-inline-start:auto}
+#top,#gdsk-section,#roles-section,#comm-section,#news-section{scroll-margin-top:182px}
+@media(max-width:900px){#top,#gdsk-section,#roles-section,#comm-section,#news-section{scroll-margin-top:153px}}
+#nt-nav{position:relative;z-index:5;background:#143b59;color:#fff;border-top:1px solid #234f70}
+#nt-nav [hidden]{display:none!important}
+#nt-nav ul{padding:0;margin:0;list-style:none}
+#nt-nav .nt-nav-top{display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+#nt-nav .nt-nav-top>li{position:relative}
+#nt-nav .nt-nav-top>li>a,#nt-nav .nt-nav-top>li>button,#nt-nav .nt-nav-mobile{color:#fff;font:inherit;font-weight:650;border:0;background:transparent;border-radius:0;min-height:50px;text-align:start;line-height:1.3;padding:10px 14px;text-decoration:none;display:flex;align-items:center;gap:8px}
+#nt-nav button{cursor:pointer}
+#nt-nav .nt-nav-top>li>a:hover,#nt-nav .nt-nav-top>li>button:hover,#nt-nav .nt-nav-top>li>button[aria-expanded=true]{background:#0b625c;color:#fff}
+#nt-nav .nt-nav-sub{position:absolute;top:100%;left:0;min-width:240px;width:285px;max-width:min(80vw,360px);color:#112e43;background:#fff;border:1px solid #bdd3dc;border-top:4px solid #298579;border-radius:0 0 12px 12px;box-shadow:0 12px 26px #112c4730}
+#nt-nav .nt-nav-group:nth-last-child(2) .nt-nav-sub{left:auto;right:0}
+#nt-nav .nt-nav-sub li+li{border-top:1px solid #d8e6eb}
+#nt-nav .nt-nav-sub a{color:#112e43;display:flex;align-items:center;min-height:44px;padding:9px 13px;font-weight:550;text-decoration:none;line-height:1.4;white-space:normal}
+#nt-nav .nt-nav-sub a:hover,#nt-nav .nt-nav-sub a:focus-visible{background:#dff1f0;text-decoration:underline}
+#nt-nav :is(a,button):focus-visible{outline:3px solid #f0ac42;outline-offset:-3px}
+#nt-nav .nt-nav-mobile{display:none}
+@media(max-width:900px){
+  #nt-nav .nt-nav-mobile{display:flex;width:100%;min-height:44px;padding-inline:4px}
+  #nt-nav #nt-nav-top{display:none}
+  #nt-nav #nt-nav-top.is-open{display:block;max-height:min(63vh,480px);overflow-y:auto;padding-bottom:8px}
+  #nt-nav .nt-nav-top>li+li{border-top:1px solid #ffffff40}
+  #nt-nav .nt-nav-top>li>a,#nt-nav .nt-nav-top>li>button{width:100%;justify-content:space-between;min-height:44px;padding:9px 8px}
+  #nt-nav .nt-nav-sub{position:static;width:100%;max-width:none;min-width:0;box-shadow:none;border-radius:0}
+}
+</style>
 </head>
 <body>
 
@@ -80,16 +108,6 @@
       <img class="brand-logo nt-hospital-logo" src="logo-nhattan.png?v=20261204brand1" alt="Bệnh viện Đa khoa Nhật Tân" data-en-alt="Nhat Tan General Hospital" data-km-alt="និមិត្តសញ្ញាមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân" width="990" height="320">
       <span class="brand-text" data-en="Nursing<small>Nhat Tan Hospital</small>">Điều dưỡng<small>BV Đa khoa Nhật Tân</small></span>
     </a>
-    <nav class="main-nav" aria-label="Main">
-      <a href="#gdsk-section" class="focus-nav" data-en="Health education" data-km="អប់រំសុខភាព">Truyền thông GDSK</a>
-      <a href="#hoat-dong-chuyen-mon" class="focus-nav" data-en="Professional activities" data-km="សកម្មភាពវិជ្ជាជីវៈ">Hoạt động chuyên môn</a>
-      <a href="#/about" data-i18n="navAbout">About</a>
-      <a href="#roles-section" data-en="Roles and duties" data-km="តួនាទី និងភារកិច្ច">Vai trò và nhiệm vụ</a>
-      
-      
-      <a href="#news-section" data-i18n="navNews">News</a>
-      <a id="studio-link" href="#" data-i18n="navStudio" hidden>Studio</a>
-    </nav>
     <div class="header-actions">
       <button id="theme-btn" class="icon-btn theme-btn" type="button" data-i18n-aria="switchTheme">
         <svg class="i-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -102,15 +120,7 @@
       <a class="btn-primary header-subscribe" href="#/privacy" data-i18n="subscribeBtn">Subscribe</a>
     </div>
   </div>
-  <nav class="container mobile-nav" data-i18n-aria="mainNav">
-    <a href="#gdsk-section" class="focus-nav" data-en="Health education" data-km="អប់រំសុខភាព">Truyền thông GDSK</a>
-      <a href="#hoat-dong-chuyen-mon" class="focus-nav" data-en="Professional activities" data-km="សកម្មភាពវិជ្ជាជីវៈ">Hoạt động chuyên môn</a>
-      <a href="#/about" data-i18n="navAbout">About</a>
-    <a href="#roles-section" data-en="Roles and duties" data-km="តួនាទី និងភារកិច្ច">Vai trò và nhiệm vụ</a>
-      
-    
-    <a href="#news-section" data-i18n="navNews">News</a>
-  </nav>
+  <nav class="nt-nav" id="nt-nav" data-en-aria-label="Main navigation" data-km-aria-label="មឺនុយមេ" aria-label="Điều hướng chính"><div class="container nt-nav-inner"><button type="button" class="nt-nav-mobile" aria-controls="nt-nav-top" aria-expanded="false"><span aria-hidden="true">☰</span><span data-en="Menu" data-km="មឺនុយ">Danh mục</span></button><ul class="nt-nav-top" id="nt-nav-top"><li><a href="#top"><span data-en="Home" data-km="ទំព័រដើម">Trang chủ</span></a></li><li class="nt-nav-group"><button type="button" aria-expanded="false" aria-controls="nt-nav-group-1"><span data-en="About" data-km="អំពីយើង">Giới thiệu</span><span class="nt-nav-chevron" aria-hidden="true">▾</span></button><ul class="nt-nav-sub" id="nt-nav-group-1" hidden><li><a href="#/about"><span data-en="About Nursing" data-km="អំពីការងារគិលានុបដ្ឋាក">Giới thiệu Điều dưỡng</span></a></li><li><a href="#roles-section"><span data-en="Roles and duties" data-km="តួនាទី និងភារកិច្ច">Vai trò và nhiệm vụ</span></a></li><li><a href="#comm-section"><span data-en="Communication principles" data-km="គោលការណ៍ទំនាក់ទំនង">Phương châm giao tiếp</span></a></li><li><a href="#/privacy"><span data-en="Contact" data-km="ទំនាក់ទំនង">Liên hệ</span></a></li></ul></li><li><a href="#news-section"><span data-en="News" data-km="ព័ត៌មាន">Tin tức</span></a></li><li class="nt-nav-group"><button type="button" aria-expanded="false" aria-controls="nt-nav-group-3"><span data-en="Patient support" data-km="ជំនួយអ្នកជំងឺ">Hỗ trợ người bệnh</span><span class="nt-nav-chevron" aria-hidden="true">▾</span></button><ul class="nt-nav-sub" id="nt-nav-group-3" hidden><li><a href="#/nguoibenh"><span data-en="Patient and health insurance guide" data-km="ការណែនាំអ្នកជំងឺ និងធានារ៉ាប់រងសុខភាព">Hướng dẫn người bệnh và BHYT</span></a></li><li><a href="#/gdsk/cac-buoc-di-kham-benh"><span data-en="Steps for your clinic visit" data-km="ជំហានមកពិនិត្យជំងឺ">Các bước đi khám bệnh</span></a></li><li><a href="#/hoidap"><span data-en="Questions and answers" data-km="សំណួរ និងចម្លើយ">Hỏi đáp</span></a></li></ul></li><li class="nt-nav-group"><button type="button" aria-expanded="false" aria-controls="nt-nav-group-4"><span data-en="Health education" data-km="អប់រំសុខភាព">Truyền thông GDSK</span><span class="nt-nav-chevron" aria-hidden="true">▾</span></button><ul class="nt-nav-sub" id="nt-nav-group-4" hidden><li><a href="#gdsk-section"><span data-en="Health education by department" data-km="អប់រំសុខភាពតាមផ្នែក">Bài truyền thông theo khoa</span></a></li><li><a href="#/gdsk"><span data-en="All health topics" data-km="ប្រធានបទសុខភាពទាំងអស់">Tất cả chủ đề</span></a></li></ul></li><li class="nt-nav-group"><button type="button" aria-expanded="false" aria-controls="nt-nav-group-5"><span data-en="Professional activities" data-km="សកម្មភាពវិជ្ជាជីវៈ">Hoạt động chuyên môn</span><span class="nt-nav-chevron" aria-hidden="true">▾</span></button><ul class="nt-nav-sub" id="nt-nav-group-5" hidden><li><a href="#/daotao"><span data-en="In-service training" data-km="ការបណ្តុះបណ្តាលផ្ទៃក្នុង">Đào tạo nội bộ</span></a></li><li><a href="#/daotao-hanh-nghe"><span data-en="Practice for a licence application" data-km="ការអនុវត្តដើម្បីស្នើសុំអាជ្ញាបណ្ណប្រកបវិជ្ជាជីវៈ">Thực hành để đề nghị cấp giấy phép hành nghề</span></a></li><li><a href="#/cai-tien-chat-luong"><span data-en="Projects and initiatives" data-km="គម្រោង និងគំនិតផ្តួចផ្តើម">Đề án và sáng kiến</span></a></li><li><a href="#/nghien-cuu-khoa-hoc"><span data-en="Scientific research" data-km="ការស្រាវជ្រាវវិទ្យាសាស្ត្រ">Nghiên cứu khoa học</span></a></li></ul></li><li class="nt-nav-studio"><a id="studio-link" href="#" data-i18n="navStudio" hidden>Studio</a></li></ul></div></nav>
   <div class="container search-wrap">
     <div id="search-panel" class="search-panel" hidden>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -431,6 +441,24 @@
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
   <script src="app.js?v=20261218-pilot-layout"></script>
+<script id="nt-nav-script">
+(function(){
+ var nav=document.getElementById("nt-nav");
+ var togg=nav.querySelector(".nt-nav-mobile"),top=nav.querySelector(".nt-nav-top");
+ var controls=Array.from(nav.querySelectorAll(".nt-nav-group>button"));
+ var mq=window.matchMedia("(min-width:901px)");
+ function sub(b,on){b.setAttribute("aria-expanded",String(on));document.getElementById(b.getAttribute("aria-controls")).hidden=!on;}
+ function shut(except){controls.forEach(function(b){if(b!==except)sub(b,false);});}
+ function mobile(on){togg.setAttribute("aria-expanded",String(on));top.classList.toggle("is-open",on);if(!on)shut();}
+ controls.forEach(function(b){b.addEventListener("click",function(){var on=b.getAttribute("aria-expanded")!=="true";shut(b);sub(b,on);});});
+ togg.addEventListener("click",function(){mobile(togg.getAttribute("aria-expanded")!=="true");});
+ nav.addEventListener("click",function(e){var a=e.target.closest("a");if(a && a.getAttribute("href")!=="#"){if(!mq.matches){mobile(false);togg.focus({preventScroll:true});}else {var group=a.closest(".nt-nav-group");shut();if(group)group.querySelector("button").focus({preventScroll:true});}}});
+ document.addEventListener("pointerdown",function(e){if(!nav.contains(e.target)){if(!mq.matches)mobile(false);else shut();}});
+ document.addEventListener("keydown",function(e){if(e.key!=="Escape"||!nav.contains(document.activeElement))return;var open=controls.find(function(b){return b.getAttribute("aria-expanded")==="true";});if(open){sub(open,false);open.focus();}else if(togg.getAttribute("aria-expanded")==="true"){mobile(false);togg.focus();}});
+ window.addEventListener("hashchange",function(){mobile(false);});
+ if(mq.addEventListener)mq.addEventListener("change",function(){mobile(false);});else mq.addListener(function(){mobile(false);});
+})();
+</script>
 </body>
 </html>
 
