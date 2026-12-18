@@ -128,6 +128,7 @@
         if (next !== n.getAttribute(key)) n.setAttribute(key, next);
       });
     });
+    document.querySelectorAll(".comm-toggle").forEach(updateCommToggleLabel);
     var lb = $("lang-btn");
     lb.value = state.lang;
     lb.setAttribute("aria-label", "Ngôn ngữ / Language / ភាសា");
@@ -1960,6 +1961,12 @@
     }
     art = updateArticleSourcesDec18(art, slug, state.lang);
     art = applyNtReferenceAlternativesDec18(art, slug, state.lang);
+    if (state.lang === "km" && slug === "tre-moc-rang" && art && Array.isArray(art.refs)) {
+      art = Object.assign({}, art, {refs:art.refs.map(function (r) {
+        if (!r || typeof r !== "object" || r.url !== "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/Publications/blue-book-khmer-2017.pdf#page=87") return r;
+        return {org:"Oral Health Victoria",t:"ពាក្យអំពីការដុះធ្មេញដំបូង — Tooth Tips 0–12 months (Khmer), p. 2",url:"https://www.ohv.org.au/__data/assets/pdf_file/0006/156948/DHSV_toothtips_0-12-months_Khmer.pdf#page=2"};
+      })});
+    }
     var knowledge = typeof window.PULSE_KNOWLEDGE === "function" ? window.PULSE_KNOWLEDGE(tp.slug, state.lang) : null;
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g, knowledge);
@@ -2301,6 +2308,13 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
   })();
 
   // SBAR, AIDET trên trang chủ: giữ hình, phần chữ thu gọn mặc định, bấm để mở.
+  function updateCommToggleLabel(btn) {
+    var n = btn.closest(".comm-card").querySelectorAll(".comm-steps li").length;
+    var open = btn.getAttribute("aria-expanded") === "true";
+    if (state.lang === "km") btn.textContent = open ? "បង្រួម" : "មើល " + String(n).replace(/[0-9]/g, function (d) { return "០១២៣៤៥៦៧៨៩"[Number(d)]; }) + " ជំហាន";
+    else if (state.lang === "en") btn.textContent = open ? "Collapse" : "Show " + n + " steps";
+    else btn.textContent = open ? "Thu gọn" : "Xem " + n + " bước";
+  }
   (function commToggles() {
     Array.prototype.forEach.call(document.querySelectorAll(".comm-card"), function (card, idx) {
       var parts = card.querySelectorAll(".comm-use, .comm-steps");
@@ -2308,15 +2322,14 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
       var body = el("div", { class: "comm-body", id: "commb-" + idx });
       card.insertBefore(body, parts[0]);
       Array.prototype.forEach.call(parts, function (p) { body.appendChild(p); });
-      var n = card.querySelectorAll(".comm-steps li").length;
-      var lbl = function (open) { return open ? L("Thu gọn", "Collapse") : L("Xem " + n + " bước", "Show " + n + " steps"); };
-      var btn = el("button", { class: "sec-toggle comm-toggle", type: "button", "aria-expanded": "false", "aria-controls": body.id, text: lbl(false) });
+      var btn = el("button", { class: "sec-toggle comm-toggle", type: "button", "aria-expanded": "false", "aria-controls": body.id });
       body.hidden = true;
       btn.addEventListener("click", function () {
         var open = btn.getAttribute("aria-expanded") !== "true";
-        body.hidden = !open; btn.setAttribute("aria-expanded", String(open)); btn.textContent = lbl(open);
+        body.hidden = !open; btn.setAttribute("aria-expanded", String(open)); updateCommToggleLabel(btn);
       });
       card.insertBefore(btn, body);
+      updateCommToggleLabel(btn);
     });
   })();
 
