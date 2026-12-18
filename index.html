@@ -105,6 +105,16 @@
 :root[data-theme="dark"] .nt-access-grid a:hover{background:#22435f;color:#fff}
 #bhyt-guide{scroll-margin-top:182px}
 @media(max-width:900px){#tra-cuu-nhanh,#bhyt-guide,#hoat-dong-chuyen-mon{scroll-margin-top:153px}}
+/* Prominent icon badges; links and labels stay unchanged. */
+.nt-access-grid a{justify-content:flex-start;gap:9px;min-height:128px}
+.nt-access-grid svg{box-sizing:border-box;width:clamp(58px,8vw,86px);height:clamp(58px,8vw,86px);padding:clamp(7px,1.15vw,11px);border-radius:22%;border:1px solid var(--qa-edge,#9ebede);background:var(--qa-bg,#dfedff);color:var(--qa-ink,#08477d);stroke-width:1.95}
+.nt-access-grid li:nth-child(2n){--qa-bg:#d9f5ee;--qa-edge:#88c9ba;--qa-ink:#075a4b}
+.nt-access-grid li:nth-child(5){--qa-bg:#fff1cf;--qa-edge:#d5ac57;--qa-ink:#764500}
+.nt-access-grid li:nth-child(6){--qa-bg:#ffe2df;--qa-edge:#d38583;--qa-ink:#91252b}
+:root[data-theme="dark"] .nt-access-grid svg{color:var(--qa-ink,#d4edff);background:var(--qa-bg,#1d4771);border-color:var(--qa-edge,#74a9dc)}
+:root[data-theme="dark"] .nt-access-grid li:nth-child(2n){--qa-bg:#164a44;--qa-edge:#62bcab;--qa-ink:#c8fff0}
+:root[data-theme="dark"] .nt-access-grid li:nth-child(5){--qa-bg:#553d15;--qa-edge:#d9b162;--qa-ink:#ffe4a2}
+:root[data-theme="dark"] .nt-access-grid li:nth-child(6){--qa-bg:#60252d;--qa-edge:#df9296;--qa-ink:#ffe0df}
 </style>
 </head>
 <body>
@@ -164,12 +174,8 @@
         <span class="hero-name" data-en="Nhat Tan <span class=&quot;nw&quot;>Nursing</span>">Điều dưỡng <span class="nw">Nhật Tân</span></span>
         <span class="hero-slogan"><span data-en="Safe">An toàn</span><i aria-hidden="true"></i><span data-en="Caring">Tận tâm</span><i aria-hidden="true"></i><span data-en="Professional">Chuyên nghiệp</span></span>
       </h1>
-      <p class="lead" data-i18n="heroSubtitle">The latest AI news, hand-picked tools, and no-fluff analysis — delivered every morning so you never have to go hunting for it again.</p>
       </div>
 
-      <div class="hero-actions">
-        <p class="hero-booking-note" data-en="First visit or changing clinic: call 0296 3562 357 for advice on which clinic to choose. Follow-up: choose your previous clinic.">Khám lần đầu hoặc đổi phòng khám: gọi 0296 3562 357 để được tư vấn chọn phòng khám. Tái khám: chọn lại phòng khám cũ.</p>
-      </div>
       <div id="email-capture" class="capture" hidden>
         <form id="subscribe-form" novalidate>
           <input id="email-input" name="email" type="email">
