@@ -467,13 +467,72 @@
     "phu-san": "Mẹ tròn con vuông - an tâm vượt cạn",
     "dinh-duong": "Dinh dưỡng hợp lý, nâng cao điều trị"
   };
+  var unitSloganLocales = {
+  "noi-tq": [
+    "Serving patients and their families with kindness",
+    "បម្រើអ្នកជំងឺ និងក្រុមគ្រួសារដោយយកចិត្តទុកដាក់"
+  ],
+  "tc": [
+    "Vaccination protects individuals and strengthens communities",
+    "ការចាក់វ៉ាក់សាំងការពារសុខភាពបុគ្គល និងពង្រឹងសុខភាពសហគមន៍"
+  ],
+  "ptgmhs": [
+    "Strict sterility - striving for near-zero errors",
+    "រក្សាភាពគ្មានមេរោគយ៉ាងតឹងរ៉ឹង - ខិតខំកាត់បន្ថយកំហុសឱ្យជិតសូន្យ"
+  ],
+  "noi-th": [
+    "Attentive care - wholeheartedly serving our patients",
+    "ថែទាំដោយយកចិត្តទុកដាក់ - បម្រើអ្នកជំងឺអស់ពីចិត្ត"
+  ],
+  "nhi": [
+    "Healthy children, happy parents - a dedicated team helping children thrive",
+    "កុមារមានសុខភាពល្អ ឪពុកម្តាយរីករាយ - ក្រុមគ្រូពេទ្យខិតខំដើម្បីឱ្យកុមារលូតលាស់បានល្អ"
+  ],
+  "ngoai-tq": [
+    "Specialist surgical techniques to support faster recovery",
+    "បច្ចេកទេសវះកាត់ឯកទេស ជួយឱ្យអ្នកជំងឺឆាប់ជាសះស្បើយ"
+  ],
+  "tnt": [
+    "Dedication - attentiveness - safety - effectiveness",
+    "ការប្តេជ្ញាចិត្ត - ការយកចិត្តទុកដាក់ - សុវត្ថិភាព - ប្រសិទ្ធភាព"
+  ],
+  "cap-cuu": [
+    "Prompt response - wholehearted care",
+    "ឆ្លើយតបឆាប់រហ័ស និងទាន់ពេល - ថែទាំអស់ពីកម្លាំងកាយចិត្ត"
+  ],
+  "truyen-nhiem": [
+    "Preventing infections - a shared responsibility",
+    "រួមគ្នាបង្ការជំងឺឆ្លង - ចែករំលែកការទទួលខុសត្រូវ"
+  ],
+  "ngoai-ct": [
+    "Recovering from injury - improving quality of life",
+    "ស្តារសុខភាពក្រោយរបួស - លើកកម្ពស់គុណភាពជីវិត"
+  ],
+  "cdha": [
+    "Advanced techniques - accurate and timely",
+    "បច្ចេកទេសទំនើប - ត្រឹមត្រូវ - ទាន់ពេល"
+  ],
+  "yhct": [
+    "Knowledge and hard work - restoring health",
+    "ចំណេះដឹង និងការខិតខំប្រឹងប្រែង - ស្តារសុខភាពឡើងវិញ"
+  ],
+  "phu-san": [
+    "A healthy mother and baby - peace of mind through childbirth",
+    "ម្តាយនិងទារកមានសុខភាពល្អ - មានទំនុកចិត្តពេលសម្រាលកូន"
+  ],
+  "dinh-duong": [
+    "Good nutrition supports better treatment",
+    "អាហារូបត្ថម្ភសមស្រប ជួយលើកកម្ពស់ប្រសិទ្ធភាពនៃការព្យាបាល"
+  ]
+};
   function gdskUnitSlogan(code) {
     if (!Object.prototype.hasOwnProperty.call(gdskUnitSlogans, code)) return null;
+    var translated = unitSloganLocales[code];
     return el("p", {
       class: "unit-slogan",
-      lang: state.lang === "en" && code === "cdha" ? "en" : state.lang === "km" && code === "cdha" ? "km" : "vi",
+      lang: state.lang,
       style: "white-space: pre-line; overflow-wrap: anywhere; border-inline-start: 4px solid var(--brand, #0b4f9c); padding: .45rem .8rem; font-weight: 700; line-height: 1.5;",
-      text: state.lang === "en" && code === "cdha" ? enUnitDetail(gdskUnitSlogans[code]) : state.lang === "km" && code === "cdha" ? tr(gdskUnitSlogans[code]) : gdskUnitSlogans[code]
+      text: chooseCopy(gdskUnitSlogans[code], translated[0], translated[1])
     });
   }
   function unitStaffRows(code, rich) {
@@ -1105,6 +1164,8 @@
     ]));
     pageView.appendChild(el("h1", { class: "page-title", text: tr(u.name) }));
     pageView.appendChild(el("p", { class: "page-intro", text: tr(u.desc) }));
+    var slogan = gdskUnitSlogan(u.page);
+    if (slogan) pageView.appendChild(slogan);
     var facts = [
       [L("Thuộc", "Part of"), L("Bệnh viện Đa khoa Nhật Tân", "Nhat Tan General Hospital")],
       [L("Nhóm đơn vị", "Unit group"), tr(g.groupLabel)],
@@ -1225,10 +1286,51 @@
     });
   }
   var subtitledEducationReels = new Set(["reel-phong-te-nga-dien-thoai-noi-bo.mp4", "video/gdsk/reel-an-toan-nguoi-benh.mp4", "video/gdsk/reel-an-toan-tiem-chung.mp4", "video/gdsk/reel-cac-buoc-di-kham-benh.mp4", "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4", "video/gdsk/reel-cum-mua.mp4", "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4", "video/gdsk/reel-dung-thuoc-an-toan.mp4", "video/gdsk/reel-giam-muoi.mp4", "video/gdsk/reel-nao-mo-cau.mp4", "video/gdsk/reel-phong-loet-ti-de.mp4", "video/gdsk/reel-rsv-cum-o-tre.mp4", "video/gdsk/reel-rua-tay-dung-cach.mp4", "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.mp4", "video/gdsk/reel-sau-mo-mong-thit.mp4", "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4", "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4", "reel-khoa-kham-benh-da-sua.mp4", "video/gdsk/reel-hoc-di-vat-tre-em-20261216-vi.mp4", "video/gdsk/reel-phuong-cham-giao-tiep.mp4", "video/khoa/cap-cuu.mp4", "video/khoa/cdha.mp4", "video/khoa/lien-ck-mat.mp4", "video/khoa/ngoai-ct.mp4", "video/khoa/ngoai-tq.mp4", "video/khoa/nhi.mp4", "video/khoa/noi-th.mp4", "video/khoa/noi-tq.mp4", "video/khoa/phu-san.mp4", "video/khoa/ptgmhs.mp4", "video/khoa/tc.mp4", "video/khoa/tnt.mp4", "video/khoa/truyen-nhiem.mp4", "video/khoa/yhct.mp4"]);
+  var reelEnglishTitles = {
+  "reel-khoa-kham-benh-da-sua.mp4": "Introducing the Outpatient Department",
+  "video/khoa/cap-cuu.mp4": "Introducing Emergency, Intensive Care and Toxicology",
+  "video/khoa/noi-tq.mp4": "Introducing General Internal Medicine",
+  "video/khoa/noi-th.mp4": "Introducing Gastroenterology",
+  "video/khoa/truyen-nhiem.mp4": "Introducing Infectious Diseases",
+  "video/khoa/nhi.mp4": "Introducing Paediatrics",
+  "video/khoa/phu-san.mp4": "Introducing Obstetrics and Gynaecology",
+  "video/khoa/ngoai-tq.mp4": "Introducing General Surgery",
+  "video/khoa/ngoai-ct.mp4": "Introducing Trauma Surgery",
+  "video/khoa/ptgmhs.mp4": "Introducing Surgery and Anaesthesiology",
+  "video/khoa/lien-ck-mat.mp4": "Introducing the Eye Clinic",
+  "video/khoa/yhct.mp4": "Introducing Traditional Medicine and Rehabilitation (about 1 minute)",
+  "video/khoa/cdha.mp4": "Introducing Diagnostic Imaging and Functional Testing",
+  "video/khoa/tnt.mp4": "Introducing the Haemodialysis Unit",
+  "video/khoa/tc.mp4": "Introducing the Vaccination Unit",
+  "video/gdsk/reel-an-toan-nguoi-benh.mp4": "Patient safety: five small actions",
+  "video/gdsk/reel-nao-mo-cau.mp4": "Meningococcal disease",
+  "video/gdsk/reel-cum-mua.mp4": "Seasonal influenza",
+  "video/gdsk/reel-rsv-cum-o-tre.mp4": "RSV and influenza in children as seasons change",
+  "video/gdsk/reel-an-toan-tiem-chung.mp4": "Vaccination safety and opening hours",
+  "video/gdsk/reel-theo-doi-30-phut-sau-tiem.mp4": "Observation for 30 minutes after vaccination",
+  "video/gdsk/reel-rua-tay-dung-cach.mp4": "How to wash your hands properly",
+  "reel-phong-te-nga-dien-thoai-noi-bo.mp4": "Preventing falls during a hospital stay",
+  "video/gdsk/reel-dung-thuoc-an-toan.mp4": "Using medicines safely",
+  "video/gdsk/reel-phong-loet-ti-de.mp4": "Preventing pressure injuries",
+  "video/gdsk/reel-giam-muoi.mp4": "Video: Today's meal, a little less salty (20 seconds, under 5 g of salt a day; AI illustrations; source WHO)",
+  "video/gdsk/reel-dinh-duong-cho-nguoi-benh.mp4": "Nutrition for patients",
+  "video/gdsk/reel-sau-mo-duc-thuy-tinh-the.mp4": "Eye care after cataract surgery (about 1 minute)",
+  "video/gdsk/reel-sau-mo-mong-thit.mp4": "Eye care after pterygium surgery",
+  "video/gdsk/reel-cac-buoc-di-kham-benh.mp4": "How to attend an outpatient appointment",
+  "video/gdsk/reel-so-cuu-ngung-tim-cong-dong.mp4": "First aid for cardiac arrest in the community",
+  "video/gdsk/reel-cap-cuu-ngung-tim-trong-benh-vien.mp4": "In-hospital cardiac arrest response (for healthcare professionals)",
+  "video/gdsk/reel-phuong-cham-giao-tiep.mp4": "Video: Communication principles: SBAR and AIDET",
+  "video/gdsk/reel-hoc-di-vat-tre-em-20261216-vi.mp4": "Choking in children",
+  "video/khoa/kham-benh.mp4": "Introducing the Outpatient Department"
+};
+  var reelKhmerTitles = {
+  "video/khoa/noi-th.mp4": "វីដេអូណែនាំផ្នែកជំងឺប្រព័ន្ធរំលាយអាហារ"
+};
   function reelFigure(vd, skip) {
     var v = el("video", { controls: "", playsinline: "", preload: "none", poster: vd.poster || "", src: vd.src });
-    v.setAttribute("aria-label", tr(vd.caption));
     var reelPath = String(vd.src || "").split("?")[0];
+    var title = state.lang === "en" ? (reelEnglishTitles[reelPath] || tr(vd.caption)) : state.lang === "km" ? (reelKhmerTitles[reelPath] || tr(vd.caption)) : vd.caption;
+    v.setAttribute("aria-label", title);
     if (subtitledEducationReels.has(reelPath)) {
       var stem = reelPath.split("/").pop().replace(/\.mp4$/, "");
       [["en", "English"], ["km", "ខ្មែរ"]].forEach(function (pair) {
@@ -1237,10 +1339,13 @@
         v.appendChild(el("track", attrs));
       });
     }
-    var kids = [v, el("figcaption", { text: tr(vd.caption) })];
+    var kids = [v, el("figcaption", { text: title })];
+    if (state.lang !== "vi" && subtitledEducationReels.has(reelPath)) {
+      kids.push(el("p", { class: "reel-language-note", text: chooseCopy("", "Vietnamese audio · English subtitles", "សំឡេងជាភាសាវៀតណាម · អក្សររត់ជាភាសាខ្មែរ") }));
+    }
     if (vd.homeCommunication) kids.push(el("a", { class: "reel-read-btn", href: "#comm-section", text: chooseCopy("Xem phương châm giao tiếp →", "See communication principles →", "មើលគោលការណ៍ទំនាក់ទំនង →") }));
     var tps = reelTopics(vd, skip);
-    if (tps.length) kids.push(el("div", { class: "reel-read" }, tps.map(function (t) { return el("a", { class: "reel-read-btn", href: "#/gdsk/" + t.slug, text: L("Đọc tiếp bài: ", "Read the article: ") + tr(t.title) + " →" }); })));
+    if (tps.length) kids.push(el("div", { class: "reel-read" }, tps.map(function (t) { return el("a", { class: "reel-read-btn", href: "#/gdsk/" + t.slug, text: chooseCopy("Đọc tiếp bài: ", "Read the article: ", "អានអត្ថបទ៖ ") + tr(t.title) + " →" }); })));
     return el("figure", { class: "reel" }, kids);
   }
 
@@ -1307,10 +1412,10 @@
   function renderReelPage() {
     pageView.textContent = ""; pageView.classList.remove("art-v2");
     pageView.appendChild(el("a", { class: "back-link", href: "#top", text: L("← Về trang chủ", "← Back to home") }));
-    pageView.appendChild(el("h1", { class: "page-title", id: "reel-list-title", tabindex: "-1", text: "Reel" }));
+    pageView.appendChild(el("h1", { class: "page-title", id: "reel-list-title", tabindex: "-1", text: chooseCopy("Reel", "Reels", "វីដេអូខ្លី") }));
     pageView.appendChild(chooserNav(true));
     var R = collectReels();
-    pageView.appendChild(el("p", { class: "page-intro", text: L(R.length + " video ngắn giới thiệu khoa, bộ phận và giáo dục sức khỏe. Bấm tên khoa, bộ phận dưới mỗi video để xem trang của khoa, bộ phận đó.", R.length + " short videos. Tap the department name under each video to open its page.") }));
+    pageView.appendChild(el("p", { class: "page-intro", text: chooseCopy(R.length + " video ngắn giới thiệu khoa, bộ phận và giáo dục sức khỏe. Bấm tên khoa, bộ phận dưới mỗi video để xem trang của khoa, bộ phận đó.", R.length + " short videos. Tap the department name under each video to open its page.", "មានវីដេអូខ្លី " + R.length + " ស្ដីពីផ្នែកនានា និងការអប់រំសុខភាព។ ចុចឈ្មោះផ្នែកក្រោមវីដេអូ ដើម្បីបើកទំព័ររបស់ផ្នែកនោះ។") }));
     function card(r) {
       var links = r.units.map(function (c) { var h = unitByCode(c); return el("a", { class: "reel-unit", href: "#/khoa/" + c, text: tr(h.u.name) + " →" }); });
       var fig = reelFigure(r.vd);
@@ -1387,7 +1492,8 @@
     pageView.appendChild(el("h1", { class: "page-title", text: tr(k.name) }));
     pageView.appendChild(el("p", { class: "page-intro", text: unitText(k.intro) }));
     var profileCode = k.page || currentKhoa;
-    if (profileCode === "dinh-duong" || profileCode === "cdha") pageView.appendChild(gdskUnitSlogan(profileCode));
+    var slogan = gdskUnitSlogan(profileCode);
+    if (slogan) pageView.appendChild(slogan);
     if (k.photos && k.photos[0]) {
       pageView.appendChild(el("figure", { class: "khoa-hero" }, [
         el("img", { src: k.photos[0][0], alt: unitText(k.photos[0][1]), loading: "eager" }),
