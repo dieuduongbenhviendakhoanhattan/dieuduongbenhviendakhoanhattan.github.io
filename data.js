@@ -8716,7 +8716,7 @@ window.PULSE_DATA = {
     "title": "Viêm mũi xoang",
     "points": [
      "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
-     "Không tự dùng thuốc xịt co mạch quá 3 đến 5 ngày.",
+     "Dùng thuốc xịt co mạch đúng số ngày ghi trên nhãn hoặc theo bác sĩ dặn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
      "Tránh khói thuốc, bụi; đeo khẩu trang."
     ],
     "slug": "viem-mui-xoang",
@@ -8740,7 +8740,7 @@ window.PULSE_DATA = {
      },
      "remember": [
       "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
-      "Không tự dùng thuốc xịt co mạch quá 3 đến 5 ngày.",
+      "Dùng thuốc xịt co mạch đúng số ngày ghi trên nhãn hoặc theo bác sĩ dặn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
       "Tránh khói thuốc, bụi; đeo khẩu trang."
      ],
      "sections": [
@@ -8813,6 +8813,11 @@ window.PULSE_DATA = {
        "t": "CDC. How to Safely Rinse Sinuses.",
        "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
        "org": "CDC"
+      },
+      {
+       "t": "MHRA (Cơ quan quản lý thuốc Vương quốc Anh). Thuốc xịt co mạch chứa xylometazoline, oxymetazoline: giới hạn dùng tối đa 5 ngày (30/4/2026).",
+       "url": "https://www.gov.uk/government/news/recommended-use-of-some-nasal-decongestant-sprays-limited-to-five-days-by-uk-regulator",
+       "org": "MHRA"
       }
      ],
      "unit": "Khoa Liên chuyên khoa · Phòng Điều dưỡng"
@@ -10850,7 +10855,7 @@ window.PULSE_DATA = {
        "h": "Cho uống từng ngụm",
        "blocks": [
         {
-         "p": "Cho trẻ uống từng thìa hoặc ngụm nhỏ, thường xuyên. Tiếp tục cho bú và ăn phù hợp tuổi."
+         "p": "Cho trẻ uống từng thìa hoặc ngụm nhỏ, thường xuyên. Tiếp tục cho bú và ăn phù hợp tuổi. Hỏi bác sĩ về việc cho trẻ uống thêm kẽm trong 10 đến 14 ngày, giúp trẻ mau hết tiêu chảy."
         }
        ]
       },
