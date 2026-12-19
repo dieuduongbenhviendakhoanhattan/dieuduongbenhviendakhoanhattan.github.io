@@ -171,6 +171,12 @@
 @media(min-width:901px){.hero .hero-title .hero-name{font-size:clamp(40px,4vw,42px)}.hero .hero-intro{grid-template-columns:minmax(0,1fr) clamp(300px,34vw,400px)}}
 </style>
 <style id="nt-poster-labels">
+.nt-poster-picture{display:block;position:relative;width:100%}
+.nt-poster-cover{position:absolute;display:block;pointer-events:none}
+.nt-poster-dialog{width:min(94vw,760px);max-width:none;max-height:94dvh;padding:0;border:1px solid #7797b1;border-radius:.75rem;background:#102e4b;color:white;overscroll-behavior:contain}
+.nt-poster-dialog::backdrop{background:#0009}
+.nt-poster-dialog .nt-poster-picture img{display:block;width:100%;height:auto}
+.nt-poster-close{position:sticky;top:0;z-index:2;display:block;margin:.3rem auto .3rem .4rem;padding:.3rem .6rem;border-radius:.3rem;border:1px solid #7797b1;background:#102e4b;color:white;cursor:pointer}
 .nt-poster-label{display:block;box-sizing:border-box;padding:.45em .65em;background:#102e4b;color:#f4fbff;text-align:right;font-size:clamp(15px,2.3vw,21px);line-height:1.5;font-weight:800;overflow-wrap:anywhere}
 .nt-poster-label[lang="km"]{font-family:"Noto Sans Khmer","Be Vietnam Pro",sans-serif;line-height:1.65}
 .art-poster .nt-poster-sheet{display:block;max-width:760px;margin-inline:auto;border:1px solid #7797b1;border-radius:12px;overflow:hidden;text-decoration:none}
@@ -531,7 +537,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261219-muc-luc-va-nguon"></script>
+  <script src="app.js?v=20261219-poster-va-muc-luc"></script>
 <script id="nt-nav-script">
 (function(){
  var nav=document.getElementById("nt-nav");
