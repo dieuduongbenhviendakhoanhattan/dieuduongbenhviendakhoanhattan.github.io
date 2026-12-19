@@ -2483,7 +2483,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Khó thở, sưng môi, mặt, lưỡi, nổi mẩn toàn thân sau khi dùng thuốc; uống nhầm, quá liều hoặc trẻ nuốt phải thuốc. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Mang theo vỏ thuốc."
+        "p": "Khó thở, sưng môi, mặt, lưỡi, nổi mẩn toàn thân sau khi dùng thuốc; uống nhầm, quá liều hoặc trẻ nuốt phải thuốc. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Mang theo vỏ thuốc."
        }
       ]
      },
@@ -2751,7 +2751,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Huyết áp từ 180/110 mmHg trở lên kèm đau đầu dữ dội, đau ngực, khó thở, nhìn mờ; hoặc yếu, tê nửa người, méo miệng, nói khó. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Không tự uống thêm nhiều viên thuốc hạ áp."
+        "p": "Huyết áp từ 180/110 mmHg trở lên kèm đau đầu dữ dội, đau ngực, khó thở, nhìn mờ; hoặc yếu, tê nửa người, méo miệng, nói khó. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Không tự uống thêm nhiều viên thuốc hạ áp."
        }
       ]
      },
@@ -2894,7 +2894,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Người bệnh lơ mơ, bất tỉnh, co giật, khó thở hoặc không nuốt an toàn: không cho ăn uống, không đổ đường vào miệng. Đưa ngay đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Nếu đã được kê glucagon, người hỗ trợ dùng theo hướng dẫn đã được huấn luyện. [1]"
+        "p": "Người bệnh lơ mơ, bất tỉnh, co giật, khó thở hoặc không nuốt an toàn: không cho ăn uống, không đổ đường vào miệng. Gọi ngay 115 hoặc đưa ngay đến bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Nếu đã được kê glucagon, người hỗ trợ dùng theo hướng dẫn đã được huấn luyện. [1]"
        },
        {
         "p": "Nôn nhiều, không giữ được thức ăn hoặc nước uống, đau bụng kèm thở nhanh, sâu hay hơi thở mùi trái cây có thể là dấu hiệu nhiễm toan ceton. Đến cấp cứu ngay, không chờ lịch tái khám. [4]"
@@ -3094,7 +3094,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Khó thở nhiều, chỉ nói được từng từ, môi hoặc đầu ngón tay tím, dùng thuốc cắt cơn không đỡ, lơ mơ, mệt lả. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Khó thở nhiều, chỉ nói được từng từ, môi hoặc đầu ngón tay tím, dùng thuốc cắt cơn không đỡ, lơ mơ, mệt lả. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -3259,7 +3259,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Méo miệng, yếu tay chân một bên, nói khó, mất thăng bằng, nhìn mờ đột ngột: đưa người bệnh đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt, hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Ghi nhớ giờ khởi phát. Không cho ăn uống, không cạo gió, không chích máu đầu ngón tay."
+        "p": "Méo miệng, yếu tay chân một bên, nói khó, mất thăng bằng, nhìn mờ đột ngột: gọi ngay 115 để được đưa đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Ghi nhớ giờ khởi phát. Không cho ăn uống, không cạo gió, không chích máu đầu ngón tay."
        }
       ]
      },
@@ -3301,7 +3301,7 @@ window.PULSE_DATA = {
        "blocks": [
         {
          "items": [
-          "Bước 1. Đưa người bệnh đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt; có thể gọi tổng đài bệnh viện để được hướng dẫn.",
+          "Bước 1. Gọi ngay 115 để được đưa đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt; có thể gọi tổng đài bệnh viện để được hướng dẫn.",
           "Bước 2. Trong lúc chờ, để người bệnh nằm nghiêng nếu nôn hoặc lơ mơ, nới lỏng quần áo.",
           "Bước 3. Ghi nhớ giờ khởi phát, các thuốc đang dùng (nhất là thuốc chống đông), mang theo đơn thuốc."
          ],
@@ -3766,7 +3766,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Trẻ sốt cao từ 39 độ C, giật mình chới với, run tay chân, li bì, co giật, nôn nhiều, thở nhanh, thở khó, da nổi vân tím. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Trẻ sốt cao từ 39 độ C, giật mình chới với, run tay chân, li bì, co giật, nôn nhiều, thở nhanh, thở khó, da nổi vân tím. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -4731,7 +4731,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Khó thở tăng nhiều, khó thở cả khi nghỉ; môi, đầu ngón tay tím; lơ mơ; dùng thuốc như thường lệ không đỡ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Khó thở tăng nhiều, khó thở cả khi nghỉ; môi, đầu ngón tay tím; lơ mơ; dùng thuốc như thường lệ không đỡ. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -4869,7 +4869,7 @@ window.PULSE_DATA = {
       "h": "Cần cấp cứu ngay",
       "blocks": [
        {
-        "p": "Khó thở nhiều, tím môi, lơ mơ, ho ra máu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Khó thở nhiều, tím môi, lơ mơ, ho ra máu. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -5879,7 +5879,7 @@ window.PULSE_DATA = {
       "h": "Ngưng tập và đến bệnh viện ngay khi",
       "blocks": [
        {
-        "p": "Đau ngực, khó thở, choáng váng, vã mồ hôi; sưng đau bắp chân một bên; yếu liệt nặng thêm, méo miệng, nói khó mới xuất hiện. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Đau ngực, khó thở, choáng váng, vã mồ hôi; sưng đau bắp chân một bên; yếu liệt nặng thêm, méo miệng, nói khó mới xuất hiện. Gọi cấp cứu 115 ngay, không tự lái xe đến viện. Có thể gọi thêm tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
@@ -6373,7 +6373,7 @@ window.PULSE_DATA = {
       "h": "Ngưng thuốc và đến bệnh viện ngay khi",
       "blocks": [
        {
-        "p": "Nổi mẩn, ngứa toàn thân, sưng môi, mắt, khó thở, choáng váng; da phồng rộp, bong tróc; tiêu chảy nhiều lần, phân có máu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Nổi mẩn, ngứa toàn thân, sưng môi, mắt, khó thở, choáng váng; da phồng rộp, bong tróc; tiêu chảy nhiều lần, phân có máu. Nếu khó thở, sưng môi, lưỡi, choáng váng: gọi cấp cứu 115 ngay, không để người bệnh đứng hoặc tự đi. Các trường hợp khác: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },

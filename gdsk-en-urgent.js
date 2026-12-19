@@ -1,11 +1,11 @@
 window.PULSE_GDSK_EN_URGENT = {
   "dai-thao-duong": [
-    "{\"h\":\"Cần cấp cứu ngay\",\"blocks\":[{\"p\":\"Người bệnh lơ mơ, bất tỉnh, co giật, khó thở hoặc không nuốt an toàn: không cho ăn uống, không đổ đường vào miệng. Đưa ngay đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Nếu đã được kê glucagon, người hỗ trợ dùng theo hướng dẫn đã được huấn luyện. [1]\"},{\"p\":\"Nôn nhiều, không giữ được thức ăn hoặc nước uống, đau bụng kèm thở nhanh, sâu hay hơi thở mùi trái cây có thể là dấu hiệu nhiễm toan ceton. Đến cấp cứu ngay, không chờ lịch tái khám. [4]\"},{\"fig\":{\"img\":\"img/gdsk/dai-thao-duong/hinh-1.jpg\",\"small\":true,\"cap\":\"Hình 1. Khi có dấu hiệu nguy hiểm, đưa người bệnh đến cơ sở y tế gần nhất ngay.\"}}]}",
+    "{\"h\":\"Cần cấp cứu ngay\",\"blocks\":[{\"p\":\"Người bệnh lơ mơ, bất tỉnh, co giật, khó thở hoặc không nuốt an toàn: không cho ăn uống, không đổ đường vào miệng. Gọi ngay 115 hoặc đưa ngay đến bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Nếu đã được kê glucagon, người hỗ trợ dùng theo hướng dẫn đã được huấn luyện. [1]\"},{\"p\":\"Nôn nhiều, không giữ được thức ăn hoặc nước uống, đau bụng kèm thở nhanh, sâu hay hơi thở mùi trái cây có thể là dấu hiệu nhiễm toan ceton. Đến cấp cứu ngay, không chờ lịch tái khám. [4]\"},{\"fig\":{\"img\":\"img/gdsk/dai-thao-duong/hinh-1.jpg\",\"small\":true,\"cap\":\"Hình 1. Khi có dấu hiệu nguy hiểm, đưa người bệnh đến cơ sở y tế gần nhất ngay.\"}}]}",
     {
       "h": "Get emergency help now",
       "blocks": [
         {
-          "p": "If the person is drowsy, unconscious, having a seizure, having trouble breathing, or unable to swallow safely, do not give them anything to eat or drink or put sugar in their mouth. Take them to the nearest hospital or health facility immediately, or call Nhat Tan Hospital at 0296 3562 357 (24/7). If glucagon has been prescribed, a helper who has been trained should give it as instructed. [1]"
+          "p": "If the person is drowsy, unconscious, having a seizure, having trouble breathing, or unable to swallow safely, do not give them anything to eat or drink or put sugar in their mouth. Call 115 now or take them to the nearest hospital or health facility immediately; you can also call Nhat Tan Hospital at 0296 3562 357 (24/7) for advice. If glucagon has been prescribed, a helper who has been trained should give it as instructed. [1]"
         },
         {
           "p": "Repeated vomiting, inability to keep food or fluids down, abdominal pain with rapid, deep breathing, or fruity-smelling breath can be signs of diabetic ketoacidosis. Get emergency care now. Do not wait for a follow-up appointment. [4]"
@@ -32,12 +32,12 @@ window.PULSE_GDSK_EN_URGENT = {
     }
   ],
   "nhan-biet-som-dot-quy": [
-    "{\"h\":\"Cần cấp cứu ngay\",\"blocks\":[{\"p\":\"Méo miệng, yếu tay chân một bên, nói khó, mất thăng bằng, nhìn mờ đột ngột: đưa người bệnh đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt, hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Ghi nhớ giờ khởi phát. Không cho ăn uống, không cạo gió, không chích máu đầu ngón tay.\"}]}",
+    "{\"h\":\"Cần cấp cứu ngay\",\"blocks\":[{\"p\":\"Méo miệng, yếu tay chân một bên, nói khó, mất thăng bằng, nhìn mờ đột ngột: gọi ngay 115 để được đưa đến bệnh viện có khả năng điều trị đột quỵ gần nhất càng sớm càng tốt; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Ghi nhớ giờ khởi phát. Không cho ăn uống, không cạo gió, không chích máu đầu ngón tay.\"}]}",
     {
       "h": "Get emergency help now",
       "blocks": [
         {
-          "p": "A drooping face, weakness on one side of the body, difficulty speaking, loss of balance, or sudden blurred vision: get the person to the nearest hospital that can treat stroke as soon as possible, or call Nhat Tan Hospital at 0296 3562 357 (24/7). Note when the symptoms started. Do not give them food or drink, scrape the skin, or prick their fingertips."
+          "p": "A drooping face, weakness on one side of the body, difficulty speaking, loss of balance, or sudden blurred vision: call 115 now so the person can be taken to the nearest hospital that can treat stroke as soon as possible; you can also call Nhat Tan Hospital at 0296 3562 357 (24/7) for advice. Note when the symptoms started. Do not give them food or drink, scrape the skin, or prick their fingertips."
         }
       ]
     }
