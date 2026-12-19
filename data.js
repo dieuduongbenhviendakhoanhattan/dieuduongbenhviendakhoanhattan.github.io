@@ -8716,7 +8716,7 @@ window.PULSE_DATA = {
     "title": "Viêm mũi xoang",
     "points": [
      "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
-     "Dùng thuốc xịt co mạch đúng số ngày ghi trên nhãn hoặc theo bác sĩ dặn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
+     "Dùng thuốc xịt co mạch theo hướng dẫn của bác sĩ điều trị hoặc số ngày ghi trên nhãn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
      "Tránh khói thuốc, bụi; đeo khẩu trang."
     ],
     "slug": "viem-mui-xoang",
@@ -8740,7 +8740,7 @@ window.PULSE_DATA = {
      },
      "remember": [
       "Rửa mũi đúng cách bằng nước muối sinh lý vô trùng.",
-      "Dùng thuốc xịt co mạch đúng số ngày ghi trên nhãn hoặc theo bác sĩ dặn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
+      "Dùng thuốc xịt co mạch theo hướng dẫn của bác sĩ điều trị hoặc số ngày ghi trên nhãn, thường không quá 3 đến 5 ngày tùy loại thuốc.",
       "Tránh khói thuốc, bụi; đeo khẩu trang."
      ],
      "sections": [
@@ -10855,7 +10855,7 @@ window.PULSE_DATA = {
        "h": "Cho uống từng ngụm",
        "blocks": [
         {
-         "p": "Cho trẻ uống từng thìa hoặc ngụm nhỏ, thường xuyên. Tiếp tục cho bú và ăn phù hợp tuổi. Hỏi bác sĩ về việc cho trẻ uống thêm kẽm trong 10 đến 14 ngày, giúp trẻ mau hết tiêu chảy."
+         "p": "Cho trẻ uống từng thìa hoặc ngụm nhỏ, thường xuyên. Tiếp tục cho bú và ăn phù hợp tuổi. Cho trẻ uống thêm kẽm trong 10 đến 14 ngày theo hướng dẫn của bác sĩ điều trị, giúp trẻ mau hết tiêu chảy."
         }
        ]
       },
