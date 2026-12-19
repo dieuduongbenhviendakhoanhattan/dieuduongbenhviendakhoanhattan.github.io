@@ -865,7 +865,7 @@
   var PAGE_RE = /^#\/(about|guides|privacy|terms|nguoibenh|daotao|daotao-hanh-nghe|hoidap|tuyendung|cai-tien-chat-luong|nghien-cuu-khoa-hoc)$/;
   var GDSK_RE = /^#\/gdsk\/([a-z0-9-]+)(?:\?khoa=([a-z0-9-]+))?$/;
   var TOPIC_RE = /^#\/topic\/([a-z]+)$/;
-  var KHOA_RE = /^#\/khoa\/([a-z0-9-]+)$/;
+  var KHOA_RE = /^#\/khoa\/([a-z0-9-]+)(?:\?muc-luc)?$/;
   var PK_RE = /^#\/phong-kham\/([a-z0-9-]+)$/;
   var TT_RE = /^#\/truyenthong\/([a-z0-9-]+)$/;
   function khoaSlug(name) {
@@ -1254,7 +1254,7 @@
     var name = hit && hit.u ? hit.u.name : "";
     var list = unitGdskList(name), ml = mucluc(name);
     var why = {}; if (ml) ml.items.forEach(function (it) { why[it.slug] = it.why; });
-    var sec = el("section", { class: "page-section unit-gdsk" }, [el("h2", { text: ml ? L("Mục lục bài giáo dục sức khỏe của " + (/^Khoa /.test(name) ? "khoa" : "đơn vị"), "Health education index") : L("Bài giáo dục sức khỏe của đơn vị", "Health education articles from this unit") })]);
+    var sec = el("section", { class: "page-section unit-gdsk", id: "unit-gdsk-index", tabindex: "-1" }, [el("h2", { text: ml ? L("Mục lục bài giáo dục sức khỏe của " + (/^Khoa /.test(name) ? "khoa" : "đơn vị"), "Health education index") : L("Bài giáo dục sức khỏe của đơn vị", "Health education articles from this unit") })]);
     if (ml) sec.appendChild(el("p", { class: "unit-guide-hint", text: (state.lang === "km" ? tr(ml.intro) : enUnitDetail(ml.intro)) || L("Sắp xếp theo bệnh, tình trạng thường gặp tại đơn vị trước. Bài dùng chung là bài của khoa khác, được đưa vào vì liên quan đến người bệnh của đơn vị.", "Ordered by the conditions most common in this unit. Shared articles come from other departments.") }));
     if (list.length) {
       sec.appendChild(el(ml ? "ol" : "ul", { class: "unit-gdsk-list" + (ml ? " unit-gdsk-ol" : "") }, list.map(function (tp, i) {
@@ -1382,6 +1382,7 @@
     ]
   ],
   "reel-rua-tay-dung-cach.mp4": [
+    ["https://syt.dongnai.gov.vn/vi/van-ban/detail/Huong-dan-thuc-hanh-ve-sinh-tay-trong-cac-co-so-kham-benh-chua-benh-735/","3916/QĐ-BYT · Bộ Y tế (2017): Hướng dẫn thực hành vệ sinh tay trong các cơ sở khám bệnh, chữa bệnh.","3916/QĐ-BYT · Viet Nam Ministry of Health (2017): Hand hygiene in healthcare facilities.","3916/QĐ-BYT · ក្រសួងសុខាភិបាលវៀតណាម (2017)៖ សេចក្តីណែនាំអំពីអនាម័យដៃក្នុងមូលដ្ឋានសុខាភិបាល។"],
     [
       "https://www.who.int/publications/i/item/9789241597906",
       "WHO: Vệ sinh tay trong chăm sóc y tế",
@@ -2177,7 +2178,7 @@
     }
     if (at > 0) links.push(adjacent(-1, chooseCopy("Bài trước", "Previous article", "អត្ថបទមុន")));
     if (at + 1 < list.length) links.push(adjacent(1, chooseCopy("Bài sau", "Next article", "អត្ថបទបន្ទាប់")));
-    links.push(el("a", { class: "art-nav-control art-nav-secondary", href: key ? "#/khoa/" + key : "#gdsk-section", "data-unit-article-index": "", text: label }));
+    links.push(el("a", { class: "art-nav-control art-nav-secondary", href: key ? "#/khoa/" + key + "?muc-luc" : "#gdsk-section", "data-unit-article-index": "", text: label }));
     links.push(el("a", { class: "art-nav-control art-nav-secondary", href: "#/reel", text: chooseCopy("Xem Reel khác", "Browse more reels", "មើលវីដេអូខ្លីផ្សេងទៀត") }));
     return el("nav", { class: "view-choices art-unit-pagination", "aria-label": key ? label + ": " + tr(name) : label }, [p, el("div", { class: "art-nav-controls" }, links)]);
   }
@@ -2229,6 +2230,20 @@
       push({url:next.url,t:next.t,org:next.org});
     });
     return result.length ? Object.assign({},art,{refs:result}) : art;
+  }
+  // Prefer the original documents for these pilot articles.
+  var ntPilotPrimaryReferences = {"rua-tay-dung-cach":[["https://syt.dongnai.gov.vn/vi/van-ban/detail/Huong-dan-thuc-hanh-ve-sinh-tay-trong-cac-co-so-kham-benh-chua-benh-735/","3916/QĐ-BYT","Bộ Y tế (2017): Hướng dẫn thực hành vệ sinh tay trong các cơ sở khám bệnh, chữa bệnh.","Viet Nam Ministry of Health (2017): Hand hygiene in healthcare facilities.","ក្រសួងសុខាភិបាលវៀតណាម (2017)៖ សេចក្តីណែនាំអំពីអនាម័យដៃក្នុងមូលដ្ឋានសុខាភិបាល។"]],"cac-buoc-di-kham-benh":[["https://bvyhoccotruyenhatinh.vn/images/vanban/QD1313BYT%20%281%29.pdf","1313/QĐ-BYT","Bộ Y tế (2013): Hướng dẫn quy trình khám bệnh tại Khoa Khám bệnh của bệnh viện.","Viet Nam Ministry of Health (2013): Guidance on hospital outpatient visit procedures.","ក្រសួងសុខាភិបាលវៀតណាម (2013)៖ សេចក្តីណែនាំអំពីដំណើរការពិនិត្យជំងឺនៅផ្នែកពិនិត្យជំងឺក្រៅនៃមន្ទីរពេទ្យ។"],["https://vanban.chinhphu.vn/?docid=207396&pageid=27160","15/2023/QH15","Quốc hội (2023): Luật Khám bệnh, chữa bệnh, Điều 3 về các trường hợp được ưu tiên.","National Assembly (2023): Law on Medical Examination and Treatment, Article 3 on priority groups.","រដ្ឋសភាវៀតណាម (2023)៖ ច្បាប់ស្តីពីការពិនិត្យ និងព្យាបាលជំងឺ មាត្រា 3 ស្តីពីក្រុមដែលមានអាទិភាព។"]]};
+  function addNtPilotPrimaryReferences(art, slug, lang) {
+    if (!art || !Array.isArray(art.refs) || !Object.prototype.hasOwnProperty.call(ntPilotPrimaryReferences, slug)) return art;
+    var sources = ntPilotPrimaryReferences[slug];
+    var labelIndex = {vi:2,en:3,km:4}[lang];
+    if (!labelIndex) return art;
+    return Object.assign({}, art, {refs:sources.map(function (source) {
+      return {url:source[0], t:source[1] + " · " + source[labelIndex], org:source[1]};
+    }).concat(art.refs.filter(function (r) {
+      var label = typeof r === "string" ? r : (r && r.t || "");
+      return !sources.some(function (source) { return (r && r.url === source[0]) || label.indexOf(source[1]) !== -1; });
+    }))});
   }
   function renderGdskPage(slug) {
     var tp = DATA.gdsk.topics.filter(function (x) { return x.slug === slug; })[0];
@@ -2313,6 +2328,7 @@
     }
     art = updateArticleSourcesDec18(art, slug, state.lang);
     art = applyNtReferenceAlternativesDec18(art, slug, state.lang);
+    art = addNtPilotPrimaryReferences(art, slug, state.lang);
     if (slug === "cum" && art && Array.isArray(art.refs) && (state.lang === "en" || state.lang === "km")) {
       var rsvUrl = "https://www.cdc.gov/rsv/infants-young-children/index.html";
       var rsvTitle = state.lang === "en" ? "CDC: RSV in infants and young children" : "CDC៖ RSV នៅទារក និងកុមារតូច";
@@ -2402,7 +2418,29 @@
       el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: afterVax ? afterVax.footer : L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
-    if (unitNav) pageView.appendChild(unitNav.cloneNode(true));
+    if (unitNav) {
+      var bottomNav = unitNav.cloneNode(true);
+      pageView.appendChild(bottomNav);
+      var referenceSection = pageView.querySelector(".art-refs");
+      if (referenceSection) {
+        referenceSection.id = "article-reference-section";
+        referenceSection.tabIndex = -1;
+        [unitNav, bottomNav].forEach(function (nav) {
+          var button = el("button", {type:"button", class:"art-nav-control art-nav-secondary",
+            "aria-controls":referenceSection.id, "data-article-source-jump":"",
+            text:chooseCopy("Nguồn tham khảo", "References", "ឯកសារយោង")});
+          var controls = nav.querySelector(".art-nav-controls");
+          controls.insertBefore(button, controls.lastElementChild);
+          button.addEventListener("click", function () {
+            var collapsed = referenceSection.querySelector('.sec-toggle[aria-expanded="false"]');
+            if (collapsed) collapsed.click();
+            var details = referenceSection.querySelector("details");
+            if (details) details.open = true;
+            scrollToPageTarget(referenceSection);
+          });
+        });
+      }
+    }
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
@@ -2793,6 +2831,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
       sec.appendChild(body);
     });
     Array.prototype.forEach.call(root.querySelectorAll(".unit-gdsk-list"), function (list) {
+      if (/\?muc-luc$/.test(location.hash) && list.closest("#unit-gdsk-index")) return;
       var items = list.children, N = 5;
       if (items.length <= N + 1 || list.getAttribute("data-more")) return;
       list.setAttribute("data-more", "1");
@@ -2807,6 +2846,12 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     });
   }
 
+  function scrollToPageTarget(target) {
+    target.focus({preventScroll:true});
+    var header = document.querySelector(".site-header");
+    var offset = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+    window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - offset - 14);
+  }
   function route(scroll) {
     var name = currentPage();
     if (name) {
@@ -2815,7 +2860,9 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
       if (name.indexOf("topic:") === 0) renderTopicPage(name.slice(6)); else if (name.indexOf("khoa:") === 0) renderKhoaPage(name.slice(5)); else if (name.indexOf("gdsk:") === 0) renderGdskPage(name.slice(5)); else if (name.indexOf("pk:") === 0) renderPhongKham(name.slice(3)); else if (name === "gdsk-vi-only") renderGdskViOnly(); else if (name === "chonpk") renderChonPK(); else if (name === "reel") renderReelPage(); else renderPage(name);
       addCollapse(pageView);
       pageView.appendChild(el("div", { class: "page-home" }, [el("a", { class: "back-link home-btn", href: "#top", text: L("← Về trang chủ", "← Back to home") })]));
-      if (location.hash === "#/nguoibenh/chuan-bi" || location.hash === "#/nguoibenh/bhyt") {
+      if (name.indexOf("khoa:") === 0 && /\?muc-luc$/.test(location.hash) && $("unit-gdsk-index")) {
+        scrollToPageTarget($("unit-gdsk-index"));
+      } else if (location.hash === "#/nguoibenh/chuan-bi" || location.hash === "#/nguoibenh/bhyt") {
         var target = $(location.hash === "#/nguoibenh/bhyt" ? "bhyt-guide" : "chuan-bi-khi-den-kham");
         if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: "start" }); }
       } else if (scroll) window.scrollTo(0, 0);
