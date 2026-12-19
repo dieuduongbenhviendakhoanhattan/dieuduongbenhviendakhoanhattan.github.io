@@ -135,7 +135,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "If you notice unusual bleeding",
+        "h": "Signs that need a check-up soon",
         "blocks": [
           {
             "p": "Arrange an appointment if you bleed after sex, between periods, or after menopause so a healthcare professional can check the cause. Do not wait for your next routine screening appointment."
@@ -199,7 +199,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "If you notice symptoms",
+        "h": "Signs that need a check-up soon",
         "blocks": [
           {
             "p": "Seek medical care promptly if you see blood in your stool, notice a lasting change in your bowel habits, or lose weight without a clear reason. If bleeding is heavy or does not stop, seek emergency care."
@@ -255,7 +255,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "Warning signs",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "Go to the nearest emergency department immediately if a groin bulge becomes more painful, no longer goes down, turns red or purple, or is accompanied by vomiting."

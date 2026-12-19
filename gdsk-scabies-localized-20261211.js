@@ -7,7 +7,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
       "version": "01",
       "lead": "Scabies often causes intense itching at night and can spread through prolonged skin contact. If several people in your home itch at night, get checked instead of buying a cream yourself.",
       "urgent": {
-        "h": "When to seek prompt care",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "Seek medical care promptly for pus, spreading redness, increasing pain or fever. These can be signs of a skin infection."
@@ -85,7 +85,7 @@ Object.assign(window.PULSE_GDSK_KM, {
     "version": "01",
     "lead": "ជំងឺកមរមាស់ច្រើនបង្កឱ្យរមាស់ខ្លាំងនៅពេលយប់ ហើយអាចឆ្លងតាមការប៉ះស្បែកជិតស្និទ្ធយូរ។ បើមនុស្សច្រើននាក់នៅផ្ទះតែមួយរមាស់ពេលយប់ គួរទៅពិនិត្យជាជាងទិញថ្នាំលាបដោយខ្លួនឯង។",
     "urgent": {
-      "h": "ពេលត្រូវទៅពិនិត្យឱ្យបានឆាប់",
+      "h": "សញ្ញាដែលត្រូវដោះស្រាយភ្លាមៗ",
       "blocks": [
         {
           "p": "ទៅពិនិត្យឆាប់ៗ បើស្បែកមានខ្ទុះ ក្រហមរាលដាល ឈឺកាន់តែខ្លាំង ឬមានគ្រុនក្តៅ។ សញ្ញាទាំងនេះអាចបង្ហាញពីការឆ្លងមេរោគលើស្បែក។"

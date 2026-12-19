@@ -205,7 +205,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "Tell the healthcare team right away",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "Tell staff immediately if you develop itching, a rash, trouble breathing, dizziness or nausea during or after a contrast injection. Before the scan, tell staff if you have ever had a reaction to contrast, have asthma or kidney disease, or are pregnant."
@@ -316,7 +316,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "Arrange an eye examination if",
+        "h": "Signs that need a check-up soon",
         "blocks": [
           {
             "p": "Arrange an eye examination if your child squints, tilts their head to see, holds things very close, complains of eye strain or headaches, or cannot see the board clearly."

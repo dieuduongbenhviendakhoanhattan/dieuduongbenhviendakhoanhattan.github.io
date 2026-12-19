@@ -9,7 +9,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
       "version": "01",
       "lead": "A stye is usually a tender bump near the edge of the eyelid. A chalazion is usually a firmer, less painful lump caused by a blocked eyelid gland. Get it checked if it does not look or feel like a small lump in one spot.",
       "urgent": {
-        "h": "Get urgent care",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "Get urgent care if eyelid redness and swelling spread quickly, or if you have a fever, pain inside the eye, pain when moving the eye or reduced vision."
@@ -96,7 +96,7 @@ Object.assign(window.PULSE_GDSK_KM, {
     "version": "01",
     "lead": "ពពែភ្នែក (stye) ជាធម្មតាជាដុំតូចឈឺនៅគែមត្របកភ្នែក។ ដុំដោយស្ទះក្រពេញត្របកភ្នែក (chalazion) ជាធម្មតារឹង និងមិនសូវឈឺ។ សូមទៅពិនិត្យ បើវាមិនដូចដុំតូចដែលនៅតែមួយកន្លែង។",
     "urgent": {
-      "h": "សញ្ញាដែលត្រូវទៅពិនិត្យបន្ទាន់",
+      "h": "សញ្ញាដែលត្រូវដោះស្រាយភ្លាមៗ",
       "blocks": [
         {
           "p": "សូមទៅពិនិត្យជាបន្ទាន់ បើត្របកភ្នែកហើមក្រហមរាលដាលលឿន មានគ្រុនក្តៅ ឈឺក្នុងភ្នែក ឈឺពេលក្រឡេក ឬមើលឃើញថយចុះ។"

@@ -54,7 +54,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "When to get emergency help",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "Get emergency help immediately for sudden confusion, facial droop, trouble speaking, or weakness in an arm or leg. Call 115 immediately for suspected stroke, even if the signs go away."
@@ -178,7 +178,7 @@ Object.assign(window.PULSE_EN_EMERGENCY_FULL, {
         }
       ],
       "urgent": {
-        "h": "When to get urgent care",
+        "h": "Signs that need urgent action",
         "blocks": [
           {
             "p": "If you cannot urinate at all, get medical care immediately, especially if your lower abdomen is swollen or painful. Go directly to the nearest hospital or healthcare facility."

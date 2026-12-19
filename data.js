@@ -2480,7 +2480,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh, người nhà trong thời gian nằm viện và khi về nhà.",
      "heading": "Dùng thuốc an toàn: hiểu thuốc mình dùng, hỏi khi chưa rõ",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở, sưng môi, mặt, lưỡi, nổi mẩn toàn thân sau khi dùng thuốc; uống nhầm, quá liều hoặc trẻ nuốt phải thuốc. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Mang theo vỏ thuốc."
@@ -2614,7 +2614,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người nhà chăm sóc người bệnh nằm lâu, ngồi xe lăn, liệt, hôn mê, người cao tuổi yếu.",
      "heading": "Phòng loét tì đè cho người nằm lâu",
      "urgent": {
-      "h": "Báo ngay nhân viên y tế khi",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Vùng da đỏ không mất đi sau khi bỏ đè ép, da phồng rộp, rỉ dịch, có mùi hôi, hoặc người bệnh sốt, đau nhiều tại vùng tì đè. Báo ngay điều dưỡng, bác sĩ đang chăm sóc; khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -2748,7 +2748,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người trưởng thành bị tăng huyết áp và người chăm sóc.",
      "heading": "Tăng huyết áp: đo đều, uống thuốc đều, sống lành mạnh",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Huyết áp từ 180/110 mmHg trở lên kèm đau đầu dữ dội, đau ngực, khó thở, nhìn mờ; hoặc yếu, tê nửa người, méo miệng, nói khó. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Không tự uống thêm nhiều viên thuốc hạ áp."
@@ -2891,7 +2891,7 @@ window.PULSE_DATA = {
      "issued": true,
      "lead": "Dành cho người trưởng thành mắc đái tháo đường típ 2 và người chăm sóc.",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Người bệnh lơ mơ, bất tỉnh, co giật, khó thở hoặc không nuốt an toàn: không cho ăn uống, không đổ đường vào miệng. Gọi ngay 115 hoặc đưa ngay đến bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn. Nếu đã được kê glucagon, người hỗ trợ dùng theo hướng dẫn đã được huấn luyện. [1]"
@@ -3091,7 +3091,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh hen phế quản người lớn, trẻ từ 12 tuổi và người chăm sóc.",
      "heading": "Hen phế quản: dùng thuốc đúng, tránh cơn hen nặng",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở nhiều, chỉ nói được từng từ, môi hoặc đầu ngón tay tím, dùng thuốc cắt cơn không đỡ, lơ mơ, mệt lả. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -3376,7 +3376,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh nằm viện và người nhà chuẩn bị bữa ăn.",
      "heading": "Dinh dưỡng cho người bệnh: ăn đúng để mau hồi phục",
      "urgent": {
-      "h": "Báo ngay nhân viên y tế khi",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Người bệnh ăn dưới một nửa suất ăn trong nhiều ngày, sụt cân; ho, sặc khi ăn uống; nôn, tiêu chảy, đầy bụng khi ăn qua ống thông. Báo ngay điều dưỡng, bác sĩ đang chăm sóc; khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -3633,7 +3633,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh lao phổi, người nhà, người tiếp xúc và người dân.",
      "heading": "Lao phổi: chữa khỏi được nếu điều trị đủ và đúng",
      "urgent": {
-      "h": "Cần đến bệnh viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đang uống thuốc lao mà vàng da, vàng mắt, nôn nhiều, nổi mẩn ngứa toàn thân, nhìn mờ, ù tai: ngưng thuốc và đến bệnh viện. Ho ra máu nhiều, khó thở: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -3763,7 +3763,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ, người chăm sóc trẻ dưới 5 tuổi, giáo viên mầm non.",
      "heading": "Tay chân miệng ở trẻ: chăm sóc tại nhà và dấu hiệu phải đi viện",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ sốt cao từ 39 độ C, giật mình chới với, run tay chân, li bì, co giật, nôn nhiều, thở nhanh, thở khó, da nổi vân tím. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -3884,7 +3884,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho bà mẹ mang thai, bà mẹ sau sinh và người thân trong gia đình.",
      "heading": "Nuôi con bằng sữa mẹ: khởi đầu tốt nhất cho trẻ",
      "urgent": {
-      "h": "Cần đưa trẻ đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ bỏ bú, bú yếu, li bì, sốt, vàng da tăng, tiểu rất ít. Mẹ sốt, vú sưng đau, đỏ nóng. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -4014,7 +4014,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bị đau mắt đỏ, cha mẹ có trẻ bị bệnh, người dân.",
      "heading": "Viêm kết mạc: chăm sóc đúng, không để lây lan",
      "urgent": {
-      "h": "Cần khám mắt ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau nhức mắt nhiều, nhìn mờ, sợ ánh sáng; ghèn xanh vàng đặc, sưng mí kèm sốt; trẻ sơ sinh đỏ mắt, có ghèn. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -4139,7 +4139,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người cao tuổi nhìn mờ, người bệnh chuẩn bị hoặc vừa mổ đục thủy tinh thể và người chăm sóc.",
      "heading": "Đục thủy tinh thể: phẫu thuật đúng lúc, chăm sóc đúng sau mổ",
      "urgent": {
-      "h": "Cần đến bệnh viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sau mổ mà đau nhức mắt tăng dần, thị lực giảm đột ngột, mắt đỏ nhiều, có ghèn, thấy chớp sáng hoặc như màn che. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -4312,7 +4312,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh vừa mổ mộng thịt (mộng mắt) và người chăm sóc.",
      "heading": "Sau mổ mộng thịt: chăm sóc đúng, tái khám đúng hẹn, hạn chế mọc lại",
      "urgent": {
-      "h": "Cần đến bệnh viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau nhức mắt tăng dần, nhìn mờ đi rõ, mắt đỏ nhiều, chảy ghèn vàng xanh, sưng nề mi hoặc bị va đập vào mắt mổ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -4484,7 +4484,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ, học sinh và giáo viên.",
      "heading": "Tật khúc xạ ở trẻ em: phát hiện sớm, đeo kính đúng",
      "urgent": {
-      "h": "Nên đưa trẻ đi khám mắt khi",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Trẻ nheo mắt, nghiêng đầu khi nhìn, đến gần ti vi, cúi sát sách vở, kêu mỏi mắt, đau đầu, nhìn bảng không rõ. Khám mắt trước khi vào lớp 1 và kiểm tra mỗi năm."
@@ -4600,7 +4600,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người nhiễm virus viêm gan B, người nhà và người dân.",
      "heading": "Viêm gan B: tiêm phòng, theo dõi đều để bảo vệ lá gan",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Vàng da, vàng mắt, bụng to nhanh, nôn ra máu, đi cầu phân đen, lơ mơ, ngủ gà, nói lẫn lộn. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -4728,7 +4728,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh phổi tắc nghẽn mạn tính và người chăm sóc.",
      "heading": "COPD: bỏ thuốc lá, dùng thuốc hít đúng, thở đúng cách",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở tăng nhiều, khó thở cả khi nghỉ; môi, đầu ngón tay tím; lơ mơ; dùng thuốc như thường lệ không đỡ. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -4866,7 +4866,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người lớn bị ho do viêm phế quản cấp và người chăm sóc.",
      "heading": "Viêm phế quản cấp: nghỉ ngơi, uống đủ nước, không lạm dụng kháng sinh",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở nhiều, tím môi, lơ mơ, ho ra máu. Gọi ngay 115 hoặc đến ngay bệnh viện, cơ sở y tế gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -4982,7 +4982,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người dân, người cao tuổi, người có bệnh mạn tính, phụ nữ mang thai, cha mẹ có con nhỏ.",
      "heading": "Cúm mùa: tiêm vắc xin hằng năm, nhận biết sớm dấu hiệu nặng",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở, thở nhanh, đau tức ngực, môi tím, lơ mơ, co giật; trẻ bỏ bú, li bì. Nếu trẻ khó thở rõ, tím môi hoặc ngừng thở, gọi cấp cứu 115 ngay. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24. Cần đi cấp cứu ngay khi có các dấu hiệu trên."
@@ -5137,7 +5137,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ, người chăm sóc trẻ, phụ nữ trong độ tuổi sinh đẻ và người dân.",
      "heading": "Bệnh sởi: tiêm đủ 2 mũi vắc xin để bảo vệ trẻ",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ thở nhanh, khó thở, rút lõm lồng ngực, sốt cao liên tục, li bì, co giật, tiêu chảy hoặc nôn nhiều. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -5252,7 +5252,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh và người nhà đến khám ngoại trú tại Bệnh viện Đa khoa Nhật Tân.",
      "heading": "Đi khám bệnh thuận lợi: chuẩn bị gì, làm theo thứ tự nào",
      "urgent": {
-      "h": "Vào thẳng Khoa Cấp cứu khi",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau ngực, khó thở, yếu liệt nửa người, méo miệng, chảy máu nhiều, chấn thương nặng, bất tỉnh, co giật, trẻ nhỏ bỏ bú, thở nhanh: không xếp hàng khám, vào thẳng Khoa Cấp cứu. Ở xa: đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài 0296 3562 357 (24/24)."
@@ -5507,7 +5507,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh sau mổ ra viện và người chăm sóc.",
      "heading": "Chăm sóc vết mổ tại nhà: sạch, khô và theo dõi dấu hiệu nhiễm trùng",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Chảy máu nhiều qua băng; đau bụng dữ dội, bụng chướng, nôn nhiều; sưng đau bắp chân một bên; khó thở, đau ngực đột ngột. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -5625,7 +5625,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh được bó bột hoặc nẹp, người chăm sóc, cha mẹ có con bị gãy xương.",
      "heading": "Chăm sóc bó bột, nẹp: nâng cao, cử động ngón, phát hiện sớm chèn ép",
      "urgent": {
-      "h": "Cần đến bệnh viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau tăng dần không đỡ khi kê cao chi; tê bì, mất cảm giác; ngón tím tái, trắng nhợt, lạnh, sưng to, không cử động được ngón. Đây là dấu hiệu bột chèn ép. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -6007,7 +6007,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho phụ nữ mang thai và người thân trong gia đình.",
      "heading": "Dấu hiệu nguy hiểm khi mang thai: đi khám ngay, không chờ hẹn",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Ra máu âm đạo, đau bụng nhiều, ra nước ối, đau đầu nhiều, nhìn mờ, phù mặt, co giật, ngất, thai máy ít hoặc không thấy thai máy. Đến ngay bệnh viện, cơ sở y tế gần nhất có khoa sản hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24). Mang theo sổ khám thai."
@@ -6239,7 +6239,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh được chỉ định siêu âm, X-quang, CT, điện tim và người nhà.",
      "heading": "Chuẩn bị trước khi siêu âm, chụp X-quang, chụp CT",
      "urgent": {
-      "h": "Báo ngay nhân viên y tế khi",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Ngứa, nổi mẩn, khó thở, chóng mặt, buồn nôn trong hoặc sau khi tiêm thuốc cản quang. Báo trước nếu từng dị ứng thuốc cản quang, có hen, suy thận, đang mang thai."
@@ -6616,7 +6616,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ, người chăm sóc trẻ đi tiêm chủng.",
      "heading": "Theo dõi trẻ sau tiêm chủng: yên tâm khi biết cách",
      "urgent": {
-      "h": "Cần cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ sốt cao từ 39 độ C không hạ, co giật, li bì, khóc thét kéo dài, tím tái, khó thở, sưng môi, mặt, nổi ban toàn thân. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -6750,7 +6750,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người có tăng huyết áp, đái tháo đường, mỡ máu cao, hút thuốc lá và người nhà.",
      "heading": "Nghi nhồi máu cơ tim: gọi 115 ngay",
      "urgent": {
-      "h": "Đi cấp cứu ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Nghi nhồi máu cơ tim: gọi 115 ngay. Dấu hiệu có thể là đau, thắt hoặc nặng giữa ngực, lan lên cổ, hàm, vai hoặc tay; có thể kèm vã mồ hôi, khó thở, buồn nôn hoặc choáng. Đau có thể hết rồi tái phát. Ngồi nghỉ, không tự lái xe đi viện."
@@ -6998,7 +6998,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người làm ruộng, làm vườn, người dân vùng nông thôn.",
      "heading": "Bị rắn cắn: giữ yên, bất động chi và đến viện ngay",
      "urgent": {
-      "h": "Đến viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Mọi trường hợp rắn cắn đều cần đến viện, kể cả khi chưa thấy triệu chứng. Đặc biệt khi sưng lan nhanh, chảy máu, sụp mí, nói khó, khó thở: gọi cấp cứu 115 ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -7335,7 +7335,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người dân, gia đình hay tổ chức tiệc, đám tiệc.",
      "heading": "Rượu không rõ nguồn gốc, thức ăn ôi thiu: phòng ngộ độc",
      "urgent": {
-      "h": "Đến viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sau uống rượu: lơ mơ, gọi khó tỉnh, nôn nhiều, thở chậm, nhìn mờ; gọi không tỉnh, co giật hoặc thở chậm thì gọi cấp cứu 115 ngay. Sau ăn: nôn, tiêu chảy nhiều, khát, tiểu ít, đi ngoài ra máu, sốt cao. Nhiều người cùng ăn cùng bị. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -7447,7 +7447,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh chạy thận nhân tạo chu kỳ và người nhà.",
      "heading": "Hạn chế tăng cân giữa hai lần chạy thận để tránh tụt huyết áp",
      "urgent": {
-      "h": "Báo ngay cho điều dưỡng",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đang chạy thận mà chóng mặt, hoa mắt, buồn nôn, ngáp nhiều, chuột rút, vã mồ hôi: báo ngay điều dưỡng. Ở nhà mà choáng, ngất, đau ngực, khó thở: gọi cấp cứu 115 ngay hoặc nhờ người đưa đến bệnh viện gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -7554,7 +7554,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh thận mạn, chạy thận nhân tạo và người nấu ăn trong gia đình.",
      "heading": "Ăn đúng để không tăng kali máu, bảo vệ tim",
      "urgent": {
-      "h": "Đến viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Yếu, tê chân tay, tim đập chậm hoặc không đều, khó thở, nhất là khi bỏ buổi chạy thận hoặc ăn nhiều trái cây. Gọi cấp cứu 115 ngay hoặc nhờ người đưa đến bệnh viện gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
@@ -7661,7 +7661,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh chạy thận nhân tạo.",
      "heading": "Giảm ngứa da, giữ da lành khi chạy thận",
      "urgent": {
-      "h": "Báo bác sĩ sớm",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Ngứa kèm vàng da, nổi mẩn lan nhanh, sốt, vết gãi chảy dịch, sưng đỏ quanh cầu nối: Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -7768,7 +7768,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ có con nhỏ, học sinh, người chưa tiêm vắc xin.",
      "heading": "Quai bị: nghỉ ngơi, cách ly, theo dõi biến chứng",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sốt cao, đau đầu dữ dội, nôn, cổ cứng, lơ mơ; đau bụng nhiều; sưng đau tinh hoàn. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -7875,7 +7875,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ có con nhỏ, phụ nữ mang thai, người chưa mắc hoặc chưa tiêm vắc xin.",
      "heading": "Thủy đậu: giữ sạch da, không làm vỡ mụn nước",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sốt cao kéo dài, mụn nước sưng đỏ chảy mủ, khó thở, ho nhiều, lơ mơ, co giật; phụ nữ mang thai, trẻ sơ sinh, người suy giảm miễn dịch mắc thủy đậu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -7982,7 +7982,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người đau lưng lan xuống chân, người lao động nặng, ngồi nhiều.",
      "heading": "Đau lưng lan chân: vận động đúng, tránh làm nặng thêm",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau lưng kèm tê vùng hậu môn, sinh dục; bí tiểu hoặc tiểu không tự chủ; yếu liệt chân tăng dần; đau kèm sốt, sụt cân. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8196,7 +8196,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bị gout, acid uric máu cao.",
      "heading": "Gout: ăn uống hợp lý, uống thuốc đều để không tái phát",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khớp sưng nóng đỏ kèm sốt cao, rét run; đau lan nhiều khớp; tiểu ít, đau hông lưng. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8410,7 +8410,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bị sỏi thận, sỏi niệu quản và người dễ tái phát sỏi.",
      "heading": "Sỏi tiết niệu: uống đủ nước, khám khi đau quặn hoặc sốt",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Đau quặn hông lưng kèm sốt, rét run; tiểu ra máu nhiều; bí tiểu hoặc tiểu rất ít. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8517,7 +8517,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người dân, cha mẹ có con nhỏ.",
      "heading": "Chải răng đúng, khám răng định kỳ để giữ răng chắc khỏe",
      "urgent": {
-      "h": "Đến khám sớm",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Sưng mặt, sưng nướu kèm sốt; đau răng dữ dội; chảy máu không cầm; há miệng hạn chế. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8624,7 +8624,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người vừa nhổ răng, tiểu phẫu răng khôn.",
      "heading": "Sau nhổ răng: cắn gạc đúng, giữ cục máu đông",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Chảy máu không cầm sau khi cắn gạc 1 giờ; sưng mặt tăng dần, sốt; há miệng khó, nuốt đau nhiều. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8731,7 +8731,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người hay nghẹt mũi, chảy mũi, đau nhức vùng mặt.",
      "heading": "Viêm mũi xoang: rửa mũi đúng, dùng thuốc theo đơn",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sưng đỏ quanh mắt, nhìn mờ, nhìn đôi; đau đầu dữ dội, cổ cứng, sốt cao, lơ mơ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8848,7 +8848,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người lớn, trẻ em bị đau họng.",
      "heading": "Đau họng: chăm sóc tại nhà và biết khi nào cần khám",
      "urgent": {
-      "h": "Đến khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở, chảy nước dãi, không nuốt được: gọi cấp cứu 115 ngay. Há miệng hạn chế, sưng một bên họng; sốt cao không hạ: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -8955,7 +8955,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bị chàm, cha mẹ có con bị viêm da cơ địa.",
      "heading": "Viêm da cơ địa: dưỡng ẩm hằng ngày, tránh yếu tố kích thích",
      "urgent": {
-      "h": "Đến khám sớm",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Da sưng đỏ, nóng, chảy mủ, đóng vảy vàng; mụn nước lan nhanh kèm sốt. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -9062,7 +9062,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho các cặp vợ chồng chuẩn bị có con, người mong con lâu chưa có thai.",
      "heading": "Chuẩn bị sức khỏe trước mang thai để mẹ khỏe, con khỏe",
      "urgent": {
-      "h": "Đến khám sớm",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Trễ kinh kèm đau bụng dữ dội, ra huyết âm đạo, choáng váng: có thể là thai ngoài tử cung. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -9174,7 +9174,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ có con nhỏ, phụ nữ chuẩn bị mang thai, người lớn tuổi.",
      "heading": "Tiêm chủng đủ mũi, đúng lịch để phòng bệnh nguy hiểm",
      "urgent": {
-      "h": "Đến viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sau tiêm: khó thở, tím tái, nổi mề đay toàn thân, li bì, co giật: báo ngay nhân viên y tế nếu còn ở điểm tiêm, ở nhà thì gọi cấp cứu 115 ngay. Sốt cao trên 39 độ C không hạ: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -9298,7 +9298,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho cha mẹ có con nhỏ, học sinh, sinh viên, người sống tập trung đông người.",
      "heading": "Nghi bệnh não mô cầu: gọi 115 ngay, không chờ ban tím",
      "urgent": {
-      "h": "Gọi cấp cứu 115 ngay khi nghi ngờ",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Sốt đột ngột, đau đầu dữ dội, nôn, cổ cứng; nổi ban tím, chấm xuất huyết không mất khi ấn; lơ mơ, co giật; trẻ nhỏ bỏ bú, li bì, thóp phồng. Nếu nghi bệnh não mô cầu, gọi cấp cứu 115 ngay. Không chờ xuất hiện ban tím. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24."
@@ -9425,7 +9425,7 @@ window.PULSE_DATA = {
      "lead": "Dành cho người bệnh và người nhà trong thời gian khám, điều trị tại bệnh viện. Người bệnh và người nhà là một mắt xích quan trọng giúp phát hiện sớm sai sót.",
      "heading": "An toàn người bệnh: 5 việc nhỏ người bệnh, người nhà cùng tham gia",
      "urgent": {
-      "h": "Khi thấy điều bất thường",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Báo ngay điều dưỡng hoặc bác sĩ đang chăm sóc khi người bệnh khó thở, lơ mơ, đau tăng, chảy máu, nổi mẩn ngứa sau dùng thuốc, hoặc khi thấy thuốc, dịch truyền không đúng như đã được dặn. Khi đã về nhà, đến bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -9558,7 +9558,7 @@ window.PULSE_DATA = {
      "Lú lẫn đột ngột, méo miệng, nói khó hoặc yếu tay chân cần được cấp cứu ngay."
     ],
     "slug": "sa-sut-tri-tue-o-nguoi-cao-tuoi-nhan-biet-som",
-    "khoa": "Lão khoa",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK01.POSTER",
@@ -9609,7 +9609,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Lão khoa · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Lú lẫn đột ngột, méo miệng, nói khó hoặc yếu tay chân có thể là dấu hiệu đột quỵ: gọi cấp cứu 115 ngay, kể cả khi triệu chứng đã đỡ. Không chờ triệu chứng tự hết."
@@ -9632,7 +9632,7 @@ window.PULSE_DATA = {
      "Đau hông nhiều, không đứng được hoặc nghi gãy xương: đi khám ngay và hạn chế di chuyển vùng đau."
     ],
     "slug": "loang-xuong-phong-gay-xuong",
-    "khoa": "Lão khoa; Chẩn đoán hình ảnh",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK02.POSTER",
@@ -9706,7 +9706,7 @@ window.PULSE_DATA = {
      "Khó thở do vùng cổ chèn ép hoặc cảm giác nghẹt thở cần được đánh giá cấp cứu."
     ],
     "slug": "benh-tuyen-giap-buou-co-cuong-giap-suy-giap",
-    "khoa": "Nội tiết",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK03.POSTER",
@@ -9757,7 +9757,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Nội tiết · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khó thở do vùng cổ chèn ép hoặc cảm giác nghẹt thở cần được đánh giá cấp cứu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -9780,7 +9780,7 @@ window.PULSE_DATA = {
      "Lơ mơ, bất tỉnh hoặc không nuốt được: gọi cấp cứu 115, không cho ăn uống."
     ],
     "slug": "ha-duong-huyet-nhan-biet-va-xu-tri",
-    "khoa": "Nội tiết",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK04.POSTER",
@@ -9854,7 +9854,7 @@ window.PULSE_DATA = {
      "Khó thở dữ dội lúc nghỉ, đau ngực hoặc ngất cần được cấp cứu ngay."
     ],
     "slug": "suy-tim-theo-doi-tai-nha",
-    "khoa": "Tim mạch",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK05.POSTER",
@@ -9928,7 +9928,7 @@ window.PULSE_DATA = {
      "Mang kết quả xét nghiệm đến buồng khám để đánh giá nguy cơ tim mạch và trao đổi về điều trị."
     ],
     "slug": "roi-loan-mo-mau",
-    "khoa": "Tim mạch; Tăng huyết áp",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK06.POSTER",
@@ -10002,7 +10002,7 @@ window.PULSE_DATA = {
      "Nếu sờ thấy khối, thấy da lõm hoặc núm vú tiết dịch máu, đặt lịch khám sớm."
     ],
     "slug": "tam-soat-som-ung-thu-vu",
-    "khoa": "Ngoại ung bướu",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK07.POSTER",
@@ -10081,7 +10081,7 @@ window.PULSE_DATA = {
      "Đi khám sớm nếu đi ngoài ra máu, thay đổi thói quen đại tiện kéo dài hoặc sụt cân không rõ lý do."
     ],
     "slug": "tam-soat-som-ung-thu-dai-truc-trang",
-    "khoa": "Ngoại ung bướu; Nội soi tiêu hóa",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK08.POSTER",
@@ -10132,7 +10132,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Ngoại ung bướu; Nội soi tiêu hóa · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi có dấu hiệu bất thường",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Đi khám sớm nếu đi ngoài ra máu, thay đổi thói quen đại tiện kéo dài hoặc sụt cân không rõ lý do. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10155,7 +10155,7 @@ window.PULSE_DATA = {
      "Không tiểu được, nhất là khi căng đau bụng dưới, cần được khám ngay."
     ],
     "slug": "phi-dai-tuyen-tien-liet",
-    "khoa": "Ngoại niệu – nam khoa",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK09.POSTER",
@@ -10206,7 +10206,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Ngoại niệu – nam khoa · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Không tiểu được, nhất là khi căng đau bụng dưới, cần được khám ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10229,7 +10229,7 @@ window.PULSE_DATA = {
      "Nếu nghi viêm ruột thừa, đến cơ sở y tế ngay."
     ],
     "slug": "viem-ruot-thua-dau-hieu-can-den-vien-ngay",
-    "khoa": "Ngoại tổng quát",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK10.POSTER",
@@ -10280,7 +10280,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Ngoại tổng quát · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Đi viện ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Nếu nghi viêm ruột thừa, đến cơ sở y tế ngay. Tránh tự dùng thuốc nhuận tràng hoặc trì hoãn ở nhà. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10303,7 +10303,7 @@ window.PULSE_DATA = {
      "Khối bẹn đau tăng, không xẹp, đỏ tím hoặc kèm nôn: đi cấp cứu ngay."
     ],
     "slug": "thoat-vi-ben",
-    "khoa": "Ngoại tổng quát",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK11.POSTER",
@@ -10354,7 +10354,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Ngoại tổng quát · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Dấu hiệu nguy hiểm",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Khối bẹn đau tăng, không xẹp, đỏ tím hoặc kèm nôn: đi cấp cứu ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10377,7 +10377,7 @@ window.PULSE_DATA = {
      "Gãy hở, biến dạng rõ, đau nhiều, tê hoặc chi lạnh cần được khám cấp cứu."
     ],
     "slug": "so-cuu-gay-xuong-bong-gan",
-    "khoa": "Ngoại chấn thương",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK12.POSTER",
@@ -10433,7 +10433,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Ngoại chấn thương · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Gãy hở, biến dạng rõ, đau nhiều, tê hoặc chi lạnh cần được khám cấp cứu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10456,7 +10456,7 @@ window.PULSE_DATA = {
      "Máu vẫn chảy dù ép trực tiếp, vết rách sâu hoặc có dị vật mắc trong vết thương."
     ],
     "slug": "cham-soc-vet-thuong-nho-va-ngay-cat-chi",
-    "khoa": "Buồng tiểu phẫu",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK13.POSTER",
@@ -10507,7 +10507,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Buồng tiểu phẫu · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Máu vẫn chảy dù ép trực tiếp, vết rách sâu hoặc có dị vật mắc trong vết thương. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10530,7 +10530,7 @@ window.PULSE_DATA = {
      "Khó thở rõ, tím môi, lơ mơ hoặc lú lẫn mới xuất hiện cần cấp cứu ngay."
     ],
     "slug": "viem-phoi",
-    "khoa": "Hô hấp",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK14.POSTER",
@@ -10604,7 +10604,7 @@ window.PULSE_DATA = {
      "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy. Nếu có nguy cơ làm hại bản thân ngay, gọi cấp cứu 115 hoặc đến ngay cơ sở y tế gần nhất."
     ],
     "slug": "tram-cam-lo-au-nhan-biet-va-tim-ho-tro",
-    "khoa": "Sức khỏe tâm thần",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK15.POSTER",
@@ -10678,7 +10678,7 @@ window.PULSE_DATA = {
      "Khó ngủ kéo dài, ảnh hưởng ban ngày hoặc ngáy to kèm ngưng thở nên được đánh giá."
     ],
     "slug": "mat-ngu-ngu-du-ngu-ngon",
-    "khoa": "Sức khỏe tâm thần",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK16.POSTER",
@@ -10752,7 +10752,7 @@ window.PULSE_DATA = {
      "Trẻ dưới 3 tháng sốt từ 38 °C hoặc trẻ có dấu hiệu nặng cần được khám ngay."
     ],
     "slug": "sot-o-tre-em-xu-tri-tai-nha",
-    "khoa": "Nhi",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK17.POSTER",
@@ -10803,7 +10803,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Nhi · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ dưới 3 tháng sốt từ 38 °C hoặc trẻ có dấu hiệu nặng cần được khám ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10826,7 +10826,7 @@ window.PULSE_DATA = {
      "Trẻ lừ đừ, không uống được, nôn liên tục hoặc đi ngoài có máu cần khám ngay."
     ],
     "slug": "tieu-chay-cap-o-tre-bu-nuoc-bang-ors",
-    "khoa": "Nhi",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK18.POSTER",
@@ -10877,7 +10877,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Nhi · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Trẻ lừ đừ, không uống được, nôn liên tục hoặc đi ngoài có máu cần khám ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10900,7 +10900,7 @@ window.PULSE_DATA = {
      "Nôn ra máu, đi ngoài phân đen như hắc ín hoặc choáng cần được cấp cứu."
     ],
     "slug": "viem-loet-da-day-trao-nguoc-da-day-thuc-quan",
-    "khoa": "Nội tiêu hóa",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK19.POSTER",
@@ -10956,7 +10956,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Nội tiêu hóa · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Dấu hiệu xuất huyết",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Nôn ra máu, đi ngoài phân đen như hắc ín hoặc choáng cần được cấp cứu. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -10979,7 +10979,7 @@ window.PULSE_DATA = {
      "Khám nếu tổn thương lan rộng, ở da đầu, móng hoặc không cải thiện."
     ],
     "slug": "nam-da",
-    "khoa": "Da liễu",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK20.POSTER",
@@ -11053,7 +11053,7 @@ window.PULSE_DATA = {
      "Mụn sâu, đau, để sẹo hoặc ảnh hưởng tâm lý nên được bác sĩ da liễu đánh giá."
     ],
     "slug": "mun-trung-ca",
-    "khoa": "Da liễu",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK21.POSTER",
@@ -11127,7 +11127,7 @@ window.PULSE_DATA = {
      "Ban gần mắt, đau mắt hoặc nhìn mờ cần được đánh giá ngay."
     ],
     "slug": "zona-than-kinh-gioi-leo",
-    "khoa": "Da liễu",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK22.POSTER",
@@ -11178,7 +11178,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Da liễu · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi cần đi khám ngay",
+      "h": "Dấu hiệu cần xử trí ngay",
       "blocks": [
        {
         "p": "Ban gần mắt, đau mắt hoặc nhìn mờ cần được đánh giá ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -11201,7 +11201,7 @@ window.PULSE_DATA = {
      "Trao đổi với chuyên khoa Dinh dưỡng để lập kế hoạch phù hợp với tuổi và bệnh nền."
     ],
     "slug": "thua-can-beo-phi",
-    "khoa": "Dinh dưỡng",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK23.POSTER",
@@ -11275,7 +11275,7 @@ window.PULSE_DATA = {
      "Thông báo nếu đang sốt, có nhiễm trùng hô hấp hoặc mới phẫu thuật để được hướng dẫn."
     ],
     "slug": "chuan-bi-do-chuc-nang-ho-hap-feno",
-    "khoa": "Thăm dò chức năng hô hấp",
+    "khoa": "Khoa Chẩn đoán hình ảnh – Thăm dò chức năng",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK24.POSTER",
@@ -11354,7 +11354,7 @@ window.PULSE_DATA = {
      "Nếu sợ không gian kín hoặc chưa rõ về thiết bị cấy ghép, liên hệ phòng chụp trước."
     ],
     "slug": "chuan-bi-chup-ct-mri",
-    "khoa": "Chẩn đoán hình ảnh",
+    "khoa": "Khoa Chẩn đoán hình ảnh – Thăm dò chức năng",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK25.POSTER",
@@ -11433,7 +11433,7 @@ window.PULSE_DATA = {
      "Tiếp tục thuốc theo chỉ định hiện tại, trừ khi bác sĩ hoặc phòng đo hướng dẫn khác."
     ],
     "slug": "chuan-bi-do-dien-nao-dien-co",
-    "khoa": "Thăm dò chức năng thần kinh",
+    "khoa": "Khoa Chẩn đoán hình ảnh – Thăm dò chức năng",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK26.POSTER",
@@ -11512,7 +11512,7 @@ window.PULSE_DATA = {
      "Đau ngực kéo dài, khó thở dữ dội hoặc ngất cần cấp cứu ngay, kể cả khi đang đeo máy."
     ],
     "slug": "chuan-bi-do-dien-tim-holter",
-    "khoa": "Điện tim",
+    "khoa": "Khoa Chẩn đoán hình ảnh – Thăm dò chức năng",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK27.POSTER",
@@ -11591,7 +11591,7 @@ window.PULSE_DATA = {
      "Sắp xếp người đưa về và làm theo hướng dẫn về lái xe sau thủ thuật."
     ],
     "slug": "chuan-bi-noi-soi-da-day-dai-trang",
-    "khoa": "Nội soi tiêu hóa",
+    "khoa": "Khoa Chẩn đoán hình ảnh – Thăm dò chức năng",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK28.POSTER",
@@ -11670,7 +11670,7 @@ window.PULSE_DATA = {
      "Ra máu sau quan hệ, giữa kỳ kinh hoặc sau mãn kinh cần đi khám để tìm nguyên nhân."
     ],
     "slug": "tam-soat-ung-thu-co-tu-cung-pap-smear",
-    "khoa": "Phụ khoa",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK29.POSTER",
@@ -11721,7 +11721,7 @@ window.PULSE_DATA = {
      ],
      "unit": "Phụ khoa · Phòng Điều dưỡng",
      "urgent": {
-      "h": "Khi có dấu hiệu bất thường",
+      "h": "Dấu hiệu cần đi khám sớm",
       "blocks": [
        {
         "p": "Ra máu sau quan hệ, giữa kỳ kinh hoặc sau mãn kinh cần đi khám để tìm nguyên nhân. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
@@ -11744,7 +11744,7 @@ window.PULSE_DATA = {
      "Khám sớm nếu kinh rất thưa hoặc không đều, có tiền sử bệnh ảnh hưởng sinh sản hoặc đã biết yếu tố nguy cơ."
     ],
     "slug": "hiem-muon-khi-nao-nen-di-kham",
-    "khoa": "Hiếm muộn",
+    "khoa": "Khoa Khám bệnh",
     "article": {
      "layout": "v2",
      "code": "TTGDSK.BK30.POSTER",
