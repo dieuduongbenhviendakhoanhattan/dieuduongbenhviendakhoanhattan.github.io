@@ -1975,17 +1975,54 @@
         "left:"+mask[0]+"%;top:"+mask[1]+"%;width:"+mask[2]+"%;height:"+mask[3]+"%;background:"+mask[4]})
     ]);
   }
+  function articlePosterBackButton() {
+    return el("button", {type:"button",class:"art-nav-control art-nav-secondary nt-poster-return",
+      "data-poster-return":"", "aria-controls":"article-reading-start",
+      text:chooseCopy("Đọc bài đầy đủ","Read the full article","អានអត្ថបទពេញលេញ")});
+  }
+  function connectArticleAndPoster() {
+    var poster = pageView.querySelector(".art-poster");
+    var title = pageView.querySelector("h1.page-title");
+    if (!title || !poster) return;
+    title.id = "article-reading-start";
+    title.tabIndex = -1;
+    poster.id = "article-matching-poster";
+    poster.tabIndex = -1;
+    var show = el("button", {type:"button",class:"art-nav-control art-nav-secondary",
+      "data-poster-jump":"", "aria-controls":poster.id,
+      text:chooseCopy("Xem poster tóm tắt","View the summary poster","មើលផ្ទាំងព័ត៌មានសង្ខេប")});
+    show.addEventListener("click",function(){
+      var section = poster.closest("section.page-section");
+      var closed = section && section.querySelector('.sec-toggle[aria-expanded="false"]');
+      if (closed) closed.click();
+      scrollToPageTarget(poster);
+    });
+    title.insertAdjacentElement("afterend", el("div", {class:"nt-article-poster-link"}, [show]));
+    pageView.querySelectorAll(".art-poster").forEach(function(figure){
+      var back = articlePosterBackButton();
+      back.addEventListener("click",function(){scrollToPageTarget(title);});
+      figure.appendChild(el("div",{class:"nt-poster-article-link"},[back]));
+    });
+  }
   function enlargePoster(anchor, p) {
     if (typeof HTMLDialogElement !== "function") return;
     anchor.addEventListener("click", function(ev){
       if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
       ev.preventDefault();
       var close = el("button",{type:"button",class:"nt-poster-close",text:chooseCopy("Đóng","Close","បិទ")});
+      var read = articlePosterBackButton();
+      var toArticle = false;
       var dialog = el("dialog",{class:"nt-poster-dialog","aria-label":p.caption},
-        [close,posterEducationLabel(),posterImagePart(p,{loading:"eager"})]);
+        [el("div",{class:"nt-poster-dialog-actions"},[close,read]),posterEducationLabel(),posterImagePart(p,{loading:"eager"})]);
       close.addEventListener("click",function(){dialog.close();});
+      read.addEventListener("click",function(){toArticle=true;dialog.close();});
       dialog.addEventListener("click",function(e){if(e.target===dialog)dialog.close();});
-      dialog.addEventListener("close",function(){dialog.remove();anchor.focus({preventScroll:true});},{once:true});
+      dialog.addEventListener("close",function(){
+        dialog.remove();
+        var title = document.getElementById("article-reading-start");
+        if (toArticle && title) scrollToPageTarget(title);
+        else anchor.focus({preventScroll:true});
+      },{once:true});
       document.body.appendChild(dialog);
       dialog.showModal();
     });
@@ -2001,7 +2038,7 @@
     }
     if (fiveGdskArticle(topicSlug) && p.img.indexOf(approvedPosterFolderDec17) !== 0) p = Object.assign({}, p, { caption: chooseCopy(p.caption, "Poster in Vietnamese", "ផ្ទាំងព័ត៌មានជាភាសាវៀតណាម") });
     var sheet = el("a", { class: "nt-poster-sheet", href: p.img, target: "_blank", rel: "noopener", "aria-label": p.caption }, [posterEducationLabel(),posterImagePart(p)]);
-    if (ntPosterSmallLabel[p.img.split("?")[0]]) enlargePoster(sheet,p);
+    enlargePoster(sheet,p);
     return el("figure", { class: "art-poster" }, [
       sheet,
       el("figcaption", { text: p.caption + (state.lang === "km" ? " (ចុចដើម្បីពង្រីក)" : L(" (bấm để phóng to)", " (tap to enlarge)")) }),
@@ -2473,6 +2510,7 @@
         });
       }
     }
+    connectArticleAndPoster();
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
