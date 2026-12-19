@@ -6858,7 +6858,7 @@ window.PULSE_DATA = {
     "title": "Ngừng tim: gọi người và ép tim ngay",
     "points": [
      "Bất tỉnh, không thở: hô người hỗ trợ và ép tim ngay.",
-     "Ép giữa ngực, mạnh, nhanh 100 đến 120 lần mỗi phút, sâu khoảng 5 cm ở người lớn.",
+     "Ép giữa ngực, mạnh, nhanh 100 đến 120 lần mỗi phút, sâu khoảng 5 đến 6 cm ở người lớn.",
      "Ép liên tục đến khi người bệnh tự thở hoặc có nhân viên y tế tiếp nhận."
     ],
     "slug": "ngung-tim-ep-tim",
@@ -6882,7 +6882,7 @@ window.PULSE_DATA = {
      },
      "remember": [
       "Bất tỉnh, không thở: hô người hỗ trợ và ép tim ngay.",
-      "Ép giữa ngực, mạnh, nhanh 100 đến 120 lần mỗi phút, sâu khoảng 5 cm ở người lớn.",
+      "Ép giữa ngực, mạnh, nhanh 100 đến 120 lần mỗi phút, sâu khoảng 5 đến 6 cm ở người lớn.",
       "Ép liên tục đến khi người bệnh tự thở hoặc có nhân viên y tế tiếp nhận."
      ],
      "sections": [
@@ -6942,7 +6942,7 @@ window.PULSE_DATA = {
       },
       {
        "q": "Ép tim nhanh bao nhiêu?",
-       "a": "100 đến 120 lần mỗi phút, sâu khoảng 5 cm ở người lớn."
+       "a": "100 đến 120 lần mỗi phút, sâu khoảng 5 đến 6 cm ở người lớn."
       }
      ],
      "refs": [
