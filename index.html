@@ -62,6 +62,25 @@
 .art-unit-pagination .art-nav-control:focus-visible { outline:2px solid #1673c4; outline-offset:2px; }
 [data-theme="dark"] .art-unit-pagination .art-nav-control:focus-visible { outline-color:#a1d6ff; }
 </style>
+<style id="nt-patient-first-style">
+.nt-emergency-row{display:flex;justify-content:flex-end;padding-block:5px}
+.nt-emergency-115{display:inline-flex;align-items:center;justify-content:center;gap:.45em;box-sizing:border-box;min-height:44px;padding:5px 14px;border-radius:9px;background:#a8222d;color:#fff!important;font-size:.95rem;font-weight:750;text-decoration:none}
+.nt-emergency-115 strong{font-size:1.18rem;letter-spacing:.03em}
+.nt-emergency-115:hover{background:#8d1c27;color:#fff}
+.nt-front-search{padding-block:12px 8px}
+.nt-front-search label{font-weight:750;display:block;margin-bottom:5px}
+.nt-front-fields{display:flex;gap:7px;align-items:stretch;max-width:38rem}
+.nt-front-fields input{flex:1;min-width:0;min-height:44px;font:inherit;font-size:16px;padding:7px 10px;border:1px solid #6b8798;border-radius:8px;background:var(--surface,#fff);color:var(--text,#182b3c)}
+.nt-front-fields button,.nt-priority-link{min-height:44px;padding:7px 12px;border:1px solid #174965;border-radius:8px;background:#174965;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+[data-theme="dark"] .nt-front-fields input{background:#142737;color:#fff}
+[data-theme="dark"] .nt-front-fields input::placeholder{color:#b7cadd}
+[data-theme="dark"] .nt-front-fields button,[data-theme="dark"] .nt-priority-link{background:#234c66;border-color:#91b3c9}
+.nt-emergency-115:focus-visible,.nt-front-fields :focus-visible,.nt-priority-link:focus-visible,.nt-quiz-optional summary:focus-visible{outline:3px solid #ed9c35;outline-offset:3px}
+.nt-quiz-optional{margin:.65rem 0;padding-inline:2px}
+.nt-quiz-optional summary{min-height:44px;padding:9px 0;box-sizing:border-box;font-weight:650;cursor:pointer}
+#page-view .nt-priority-link{display:block;margin:.55rem 0}
+@media(max-width:600px){.nt-emergency-row{justify-content:flex-start}}
+</style>
 <style id="nt-pilot-layout-style">
 #page-view .nt-pilot-toc{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border:1px solid #b9d3de;border-radius:14px;background:#e8f4f5;margin:1.25rem 0 1rem}
 #page-view .nt-pilot-toc button{background:#f9ffff;color:#164e56;border:1px solid #497780;border-radius:9px;font:inherit;font-weight:650;min-height:44px;padding:8px 12px;cursor:pointer;text-align:start}
@@ -241,6 +260,7 @@
       </div>
     </div>
   </div>
+  <div class="container nt-emergency-row"><a class="nt-emergency-115" href="tel:115"><span data-en="Call emergency services" data-km="ហៅសេវាសង្គ្រោះបន្ទាន់">Gọi cấp cứu</span> <strong>115</strong></a></div>
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="Điều dưỡng Bệnh viện Đa khoa Nhật Tân" data-en-aria-label="Nursing, Nhat Tan General Hospital">
       <img class="brand-logo nt-hospital-logo" src="logo-nhattan.png?v=20261204brand1" alt="Bệnh viện Đa khoa Nhật Tân" data-en-alt="Nhat Tan General Hospital" data-km-alt="និមិត្តសញ្ញាមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân" width="990" height="320">
@@ -273,6 +293,13 @@
 <p id="km-note" class="km-note" lang="km" hidden></p>
 <main id="top">
   <div id="home-view">
+  <form id="nt-front-search" class="container nt-front-search" role="search" aria-labelledby="nt-front-label" action="#gdsk-section">
+    <label id="nt-front-label" for="nt-front-query" data-en="Find health articles" data-km="ស្វែងរកអត្ថបទសុខភាព">Tìm bài sức khỏe</label>
+    <div class="nt-front-fields">
+      <input id="nt-front-query" type="search" enterkeyhint="search" autocomplete="off" maxlength="120" placeholder="Ví dụ: nhịn ăn, té ngã" data-en-placeholder="e.g. fasting, falls" data-km-placeholder="ឧ. តមអាហារ ដួល">
+      <button type="submit" data-en="Search" data-km="ស្វែងរក">Tìm</button>
+    </div>
+  </form>
   <section class="hero container">
     <div class="hero-copy">
       <div class="hero-intro">
@@ -541,7 +568,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261219-noi-poster-bai-viet"></script>
+  <script src="app.js?v=20261219-nguoi-benh"></script>
 <script id="nt-nav-script">
 (function(){
  var nav=document.getElementById("nt-nav");

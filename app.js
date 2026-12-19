@@ -2097,6 +2097,37 @@
       toc.appendChild(button);
     });
   }
+  function appendOptionalBeforeQuiz(knowledge) {
+    if (!knowledge) return;
+    var optional = el("details", { class: "nt-quiz-optional" }, [
+      el("summary", { text: chooseCopy("Câu hỏi trước khi đọc (không bắt buộc)", "Optional questions before reading", "សំណួរមុនពេលអាន (មិនចាំបាច់ឆ្លើយ)") }),
+      knowledge.pre
+    ]);
+    pageView.append(optional, knowledge.content);
+  }
+  function linkPriorityArticleSection(slug) {
+    var clinic = slug === "cac-buoc-di-kham-benh";
+    if (!clinic && slug !== "chuan-bi-lay-mau-xet-nghiem") return;
+    var title = pageView.querySelector("h1.page-title");
+    var sections = pageView.querySelectorAll(".art-section > h2, .art-section > .sec-toggle");
+    var target = clinic ? Array.from(sections).find(function (h) {
+      return /Mang theo|What to bring|ត្រូវយក|យកអ្វី/i.test(h.textContent);
+    }) : null;
+    if (!target) target = pageView.querySelector("#nt-pilot-chapter-1");
+    if (!title || !target) return;
+    if (!target.id) target.id = "nt-priority-reading";
+    target.tabIndex = -1;
+    var jump = el("button", { type:"button", class:"nt-priority-link", "aria-controls":target.id,
+      text: clinic ? chooseCopy("Mang theo gì khi đi khám?", "What should I bring to my visit?", "តើត្រូវយកអ្វីខ្លះពេលមកពិនិត្យជំងឺ?") :
+      chooseCopy("Có cần nhịn ăn trước khi lấy máu?", "Do I need to fast before a blood test?", "តើត្រូវតមអាហារមុនពេលយកឈាមឬទេ?") });
+    jump.addEventListener("click", function () {
+      var section = target.closest(".art-section") || target.nextElementSibling;
+      var collapsed = section && section.querySelector('.sec-toggle[aria-expanded="false"]');
+      if (collapsed) collapsed.click();
+      scrollToPageTarget(target);
+    });
+    title.after(jump);
+  }
   function renderArticleV2(tp, art, g, knowledge) {
     var strokeEmergency = tp.slug === "nhan-biet-som-dot-quy";
     var emergencyAvailabilityInWarning = false;
@@ -2156,7 +2187,7 @@
       emergencyAvailabilityInWarning = hasAvailability || hasEmergencyInstructions;
       pageView.appendChild(u);
     }
-    if (knowledge) pageView.append(knowledge.pre, knowledge.content);
+    appendOptionalBeforeQuiz(knowledge);
     if (art.remember && art.remember.length) {
       var r = el("section", { class: "art-remember" }, [el("h2", { text: art.rememberTitle || L("3 điều cần nhớ hôm nay", "3 things to remember today") }),
         el("ul", {}, art.remember.map(function (k) { var li = el("li"); li.innerHTML = gIcon("star", 18); li.appendChild(document.createTextNode(k)); return li; }))]);
@@ -2420,7 +2451,7 @@
     if (art && art.layout === "v2") {
       renderArticleV2(tp, art, g, knowledge);
     } else if (art) {
-      if (knowledge) pageView.append(knowledge.pre, knowledge.content);
+      appendOptionalBeforeQuiz(knowledge);
       var hero = el("div", { class: "art-hero", style: "--c:" + g.color }, [el("div", { class: "art-hero-ico" }), el("p", { class: "art-heading", text: art.heading || tr(tp.title) })]);
       hero.firstChild.innerHTML = gIcon(tp.icon, 56);
       pageView.appendChild(hero);
@@ -2441,7 +2472,7 @@
       if (art.key) pageView.appendChild(el("div", { class: "art-key" }, [el("strong", { text: L("Thông điệp cần nhớ", "Key message") }),
         el("ul", { class: "art-key-list" }, art.key.split(" · ").map(function (k) { var li = el("li"); li.innerHTML = gIcon("star", 18); li.appendChild(document.createTextNode(k.replace(/\.$/, ""))); return li; }))]));
     } else {
-      if (knowledge) pageView.append(knowledge.pre, knowledge.content);
+      appendOptionalBeforeQuiz(knowledge);
       pageView.appendChild(el("section", { class: "page-section" }, [
         el("h2", { text: L("Điều cần biết", "Key points") }),
         el("ul", {}, tp.points.map(function (s) { return el("li", { text: tr(s) }); })),
@@ -2511,6 +2542,15 @@
       }
     }
     connectArticleAndPoster();
+    linkPriorityArticleSection(slug);
+    if (unitNav) {
+      var urgent = pageView.querySelector(".art-urgent");
+      if (urgent) urgent.after(unitNav);
+      else {
+        var readingTitle = pageView.querySelector(".art-head");
+        if (readingTitle) readingTitle.after(unitNav);
+      }
+    }
     document.title = tr(tp.title) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
 
@@ -3339,11 +3379,22 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     route(false);
   }
   (function () {
+    var front = $("nt-front-search"), input = $("nt-front-query");
+    if (front && input) front.addEventListener("submit", function (evt) {
+      evt.preventDefault();
+      var q = $("gdsk-q");
+      if (!q) return;
+      gdskKhoa = "all"; gdskGroup = "all";
+      q.value = input.value.trim();
+      q.dispatchEvent(new Event("input", { bubbles: true }));
+      var result = $("gdsk-find-h");
+      if (result) { result.tabIndex = -1; scrollToPageTarget(result); }
+    });
     var quick = $("focus-find-gdsk");
     if (quick) quick.addEventListener("click", function (evt) {
       if (evt.metaKey || evt.ctrlKey || evt.shiftKey || evt.altKey) return;
       evt.preventDefault();
-      var q = $("gdsk-q");
+      var q = $("nt-front-query") || $("gdsk-q");
       if (q) { q.focus({ preventScroll: true }); q.scrollIntoView({ block: "center" }); }
     });
     var gq = $("gdsk-q"); if (gq) gq.addEventListener("input", function () { gdskQ = gq.value.trim(); gdskAll = false; renderGdsk(); });
