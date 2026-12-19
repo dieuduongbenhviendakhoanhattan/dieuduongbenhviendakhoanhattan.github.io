@@ -5065,7 +5065,7 @@ window.PULSE_DATA = {
      "quiz": [
       {
        "q": "Ai nên tiêm vắc xin cúm mỗi năm?",
-       "a": "Mọi người nên tiêm mỗi năm một lần vì virus cúm thay đổi hằng năm, nhất là người cao tuổi, người có bệnh mạn tính, phụ nữ mang thai, trẻ nhỏ."
+       "a": "Mọi người từ 6 tháng tuổi trở lên nên tiêm mỗi năm một lần vì virus cúm thay đổi hằng năm, nhất là người cao tuổi, người có bệnh mạn tính, phụ nữ mang thai, trẻ nhỏ."
       },
       {
        "q": "Bị cúm có tự dùng kháng sinh không?",
@@ -6901,7 +6901,7 @@ window.PULSE_DATA = {
          "items": [
           "Đặt người bệnh nằm ngửa trên nền cứng.",
           "Đặt gót một bàn tay giữa ngực (nửa dưới xương ức), tay kia đặt chồng lên, khuỷu tay thẳng.",
-          "Ép thẳng xuống khoảng 5 cm, để ngực nảy lên hết sau mỗi lần ép, nhịp 100 đến 120 lần mỗi phút.",
+          "Ép thẳng xuống khoảng 5 đến 6 cm, để ngực nảy lên hết sau mỗi lần ép, nhịp 100 đến 120 lần mỗi phút.",
           "Có máy sốc tim tự động (AED) thì bật máy và làm theo hướng dẫn bằng giọng nói.",
           "Mệt thì đổi người ép, hạn chế ngừng ép."
          ],
@@ -7001,7 +7001,7 @@ window.PULSE_DATA = {
       "h": "Đến viện ngay",
       "blocks": [
        {
-        "p": "Mọi trường hợp rắn cắn đều cần đến viện, kể cả khi chưa thấy triệu chứng. Đặc biệt khi sưng lan nhanh, chảy máu, sụp mí, nói khó, khó thở. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Mọi trường hợp rắn cắn đều cần đến viện, kể cả khi chưa thấy triệu chứng. Đặc biệt khi sưng lan nhanh, chảy máu, sụp mí, nói khó, khó thở: gọi cấp cứu 115 ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
@@ -7338,7 +7338,7 @@ window.PULSE_DATA = {
       "h": "Đến viện ngay",
       "blocks": [
        {
-        "p": "Sau uống rượu: lơ mơ, gọi khó tỉnh, nôn nhiều, thở chậm, nhìn mờ; sau ăn: nôn, tiêu chảy nhiều, khát, tiểu ít, đi ngoài ra máu, sốt cao. Nhiều người cùng ăn cùng bị. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Sau uống rượu: lơ mơ, gọi khó tỉnh, nôn nhiều, thở chậm, nhìn mờ; gọi không tỉnh, co giật hoặc thở chậm thì gọi cấp cứu 115 ngay. Sau ăn: nôn, tiêu chảy nhiều, khát, tiểu ít, đi ngoài ra máu, sốt cao. Nhiều người cùng ăn cùng bị. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
@@ -7450,7 +7450,7 @@ window.PULSE_DATA = {
       "h": "Báo ngay cho điều dưỡng",
       "blocks": [
        {
-        "p": "Đang chạy thận mà chóng mặt, hoa mắt, buồn nôn, ngáp nhiều, chuột rút, vã mồ hôi: báo ngay điều dưỡng. Ở nhà mà choáng, ngất, đau ngực, khó thở: Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Đang chạy thận mà chóng mặt, hoa mắt, buồn nôn, ngáp nhiều, chuột rút, vã mồ hôi: báo ngay điều dưỡng. Ở nhà mà choáng, ngất, đau ngực, khó thở: gọi cấp cứu 115 ngay hoặc nhờ người đưa đến bệnh viện gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -7557,7 +7557,7 @@ window.PULSE_DATA = {
       "h": "Đến viện ngay",
       "blocks": [
        {
-        "p": "Yếu, tê chân tay, tim đập chậm hoặc không đều, khó thở, nhất là khi bỏ buổi chạy thận hoặc ăn nhiều trái cây. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Yếu, tê chân tay, tim đập chậm hoặc không đều, khó thở, nhất là khi bỏ buổi chạy thận hoặc ăn nhiều trái cây. Gọi cấp cứu 115 ngay hoặc nhờ người đưa đến bệnh viện gần nhất; có thể gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24) để được hướng dẫn."
        }
       ]
      },
@@ -7752,7 +7752,7 @@ window.PULSE_DATA = {
     "group": "tn",
     "title": "Quai bị",
     "points": [
-     "Nghỉ học, nghỉ làm khoảng 5 ngày từ khi sưng tuyến mang tai.",
+     "Nghỉ học, nghỉ làm ít nhất 5 ngày từ khi sưng tuyến mang tai.",
      "Ăn mềm, uống đủ nước, hạ sốt theo hướng dẫn.",
      "Tiêm vắc xin phòng quai bị theo lịch."
     ],
@@ -7776,7 +7776,7 @@ window.PULSE_DATA = {
       ]
      },
      "remember": [
-      "Nghỉ học, nghỉ làm khoảng 5 ngày từ khi sưng tuyến mang tai.",
+      "Nghỉ học, nghỉ làm ít nhất 5 ngày từ khi sưng tuyến mang tai.",
       "Ăn mềm, uống đủ nước, hạ sốt theo hướng dẫn.",
       "Tiêm vắc xin phòng quai bị theo lịch."
      ],
@@ -7917,7 +7917,7 @@ window.PULSE_DATA = {
          "items": [
           "Không kiêng tắm, kiêng gió.",
           "Không chọc vỡ mụn nước, không bôi thuốc đỏ, lá cây, kem đánh răng.",
-          "Không dùng aspirin hạ sốt cho trẻ."
+          "Không dùng aspirin hạ sốt cho trẻ; không dùng ibuprofen khi bác sĩ chưa chỉ định vì có thể gây nhiễm trùng da nặng."
          ],
          "ordered": false
         }
@@ -8394,7 +8394,7 @@ window.PULSE_DATA = {
     "group": "man",
     "title": "Sỏi tiết niệu",
     "points": [
-     "Uống đủ nước để nước tiểu trong, khoảng 2 đến 2,5 lít mỗi ngày nếu không bị hạn chế nước.",
+     "Uống đủ nước để nước tiểu trong, khoảng 2,5 đến 3 lít mỗi ngày nếu không bị hạn chế nước.",
      "Ăn nhạt, hạn chế nội tạng, thịt đỏ.",
      "Đau quặn kèm sốt: khám ngay."
     ],
@@ -8418,7 +8418,7 @@ window.PULSE_DATA = {
       ]
      },
      "remember": [
-      "Uống đủ nước để nước tiểu trong, khoảng 2 đến 2,5 lít mỗi ngày nếu không bị hạn chế nước.",
+      "Uống đủ nước để nước tiểu trong, khoảng 2,5 đến 3 lít mỗi ngày nếu không bị hạn chế nước.",
       "Ăn nhạt, hạn chế nội tạng, thịt đỏ.",
       "Đau quặn kèm sốt: khám ngay."
      ],
@@ -8479,7 +8479,7 @@ window.PULSE_DATA = {
       },
       {
        "q": "Uống bao nhiêu nước mỗi ngày?",
-       "a": "Khoảng 2 đến 2,5 lít nếu bác sĩ không dặn hạn chế nước."
+       "a": "Khoảng 2,5 đến 3 lít nếu bác sĩ không dặn hạn chế nước."
       }
      ],
      "refs": [
@@ -8846,7 +8846,7 @@ window.PULSE_DATA = {
       "h": "Đến khám ngay",
       "blocks": [
        {
-        "p": "Khó thở, chảy nước dãi, không nuốt được; há miệng hạn chế, sưng một bên họng; sốt cao không hạ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Khó thở, chảy nước dãi, không nuốt được: gọi cấp cứu 115 ngay. Há miệng hạn chế, sưng một bên họng; sốt cao không hạ: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
@@ -9172,7 +9172,7 @@ window.PULSE_DATA = {
       "h": "Đến viện ngay",
       "blocks": [
        {
-        "p": "Sau tiêm: khó thở, tím tái, nổi mề đay toàn thân, li bì, co giật, sốt cao trên 39 độ C không hạ. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Sau tiêm: khó thở, tím tái, nổi mề đay toàn thân, li bì, co giật: báo ngay nhân viên y tế nếu còn ở điểm tiêm, ở nhà thì gọi cấp cứu 115 ngay. Sốt cao trên 39 độ C không hạ: đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
        }
       ]
      },
@@ -9607,7 +9607,7 @@ window.PULSE_DATA = {
       "h": "Khi cần đi khám ngay",
       "blocks": [
        {
-        "p": "Lú lẫn đột ngột, méo miệng, nói khó hoặc yếu tay chân cần được cấp cứu ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24)."
+        "p": "Lú lẫn đột ngột, méo miệng, nói khó hoặc yếu tay chân có thể là dấu hiệu đột quỵ: gọi cấp cứu 115 ngay, kể cả khi triệu chứng đã đỡ. Không chờ triệu chứng tự hết."
        }
       ]
      }
@@ -9772,7 +9772,7 @@ window.PULSE_DATA = {
     "points": [
      "Run, vã mồ hôi, đói, hồi hộp hoặc lú lẫn có thể là dấu hiệu hạ đường huyết.",
      "Với người lớn còn nuốt an toàn và đường huyết dưới 70 mg/dL, dùng 15 g đường hấp thu nhanh.",
-     "Gọi cấp cứu."
+     "Lơ mơ, bất tỉnh hoặc không nuốt được: gọi cấp cứu 115, không cho ăn uống."
     ],
     "slug": "ha-duong-huyet-nhan-biet-va-xu-tri",
     "khoa": "Nội tiết",
@@ -9788,7 +9788,7 @@ window.PULSE_DATA = {
      "remember": [
       "Run, vã mồ hôi, đói, hồi hộp hoặc lú lẫn có thể là dấu hiệu hạ đường huyết.",
       "Với người lớn còn nuốt an toàn và đường huyết dưới 70 mg/dL, dùng 15 g đường hấp thu nhanh.",
-      "Gọi cấp cứu."
+      "Lơ mơ, bất tỉnh hoặc không nuốt được: gọi cấp cứu 115, không cho ăn uống."
      ],
      "rememberTitle": "3 điều cần nhớ",
      "sections": [
@@ -9820,7 +9820,7 @@ window.PULSE_DATA = {
        "h": "Nếu lơ mơ hoặc bất tỉnh",
        "blocks": [
         {
-         "p": "Gọi cấp cứu. Không cho ăn uống. Dùng glucagon nếu có sẵn và đã được hướng dẫn."
+         "p": "Gọi cấp cứu 115. Không cho ăn uống. Dùng glucagon nếu có sẵn và đã được hướng dẫn."
         }
        ]
       }
@@ -10596,7 +10596,7 @@ window.PULSE_DATA = {
     "points": [
      "Buồn bã, mất hứng thú hoặc lo lắng khó kiểm soát có thể ảnh hưởng đến giấc ngủ và công việc.",
      "Trao đổi với người tin cậy hoặc nhân viên y tế khi triệu chứng kéo dài hay ảnh hưởng sinh hoạt.",
-     "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy và tìm hỗ trợ cấp cứu."
+     "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy. Nếu có nguy cơ làm hại bản thân ngay, gọi cấp cứu 115 hoặc đến ngay cơ sở y tế gần nhất."
     ],
     "slug": "tram-cam-lo-au-nhan-biet-va-tim-ho-tro",
     "khoa": "Sức khỏe tâm thần",
@@ -10612,7 +10612,7 @@ window.PULSE_DATA = {
      "remember": [
       "Buồn bã, mất hứng thú hoặc lo lắng khó kiểm soát có thể ảnh hưởng đến giấc ngủ và công việc.",
       "Trao đổi với người tin cậy hoặc nhân viên y tế khi triệu chứng kéo dài hay ảnh hưởng sinh hoạt.",
-      "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy và tìm hỗ trợ cấp cứu."
+      "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy. Nếu có nguy cơ làm hại bản thân ngay, gọi cấp cứu 115 hoặc đến ngay cơ sở y tế gần nhất."
      ],
      "rememberTitle": "3 điều cần nhớ",
      "sections": [
@@ -10644,7 +10644,7 @@ window.PULSE_DATA = {
        "h": "Khi cần hỗ trợ khẩn",
        "blocks": [
         {
-         "p": "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy và tìm hỗ trợ cấp cứu."
+         "p": "Nếu có ý nghĩ tự làm hại mình, báo ngay người tin cậy. Nếu có nguy cơ làm hại bản thân ngay, gọi cấp cứu 115 hoặc đến ngay cơ sở y tế gần nhất."
         }
        ]
       }
@@ -10776,7 +10776,7 @@ window.PULSE_DATA = {
        "h": "Chăm sóc tại nhà",
        "blocks": [
         {
-         "p": "Cho trẻ uống hoặc bú thường xuyên. Nếu dùng thuốc hạ sốt, hỏi về liều theo cân nặng."
+         "p": "Cho trẻ uống hoặc bú thường xuyên. Nếu dùng thuốc hạ sốt, hỏi về liều theo cân nặng. Không dùng aspirin cho trẻ, không lau người hoặc chườm nước lạnh cho trẻ."
         }
        ]
       },
@@ -11735,7 +11735,7 @@ window.PULSE_DATA = {
     "title": "Hiếm muộn: khi nào nên đi khám",
     "points": [
      "Nên đi khám nếu chưa có thai sau 12 tháng quan hệ đều đặn, không dùng biện pháp tránh thai.",
-     "Nên đi khám sau 6 tháng nếu chưa có thai.",
+     "Từ 35 tuổi trở lên, nên đi khám sau 6 tháng nếu chưa có thai.",
      "Khám sớm nếu kinh rất thưa hoặc không đều, có tiền sử bệnh ảnh hưởng sinh sản hoặc đã biết yếu tố nguy cơ."
     ],
     "slug": "hiem-muon-khi-nao-nen-di-kham",
@@ -11751,7 +11751,7 @@ window.PULSE_DATA = {
      "heading": "Khám sớm hơn khi có yếu tố nguy cơ",
      "remember": [
       "Nên đi khám nếu chưa có thai sau 12 tháng quan hệ đều đặn, không dùng biện pháp tránh thai.",
-      "Nên đi khám sau 6 tháng nếu chưa có thai.",
+      "Từ 35 tuổi trở lên, nên đi khám sau 6 tháng nếu chưa có thai.",
       "Khám sớm nếu kinh rất thưa hoặc không đều, có tiền sử bệnh ảnh hưởng sinh sản hoặc đã biết yếu tố nguy cơ."
      ],
      "rememberTitle": "3 điều cần nhớ",

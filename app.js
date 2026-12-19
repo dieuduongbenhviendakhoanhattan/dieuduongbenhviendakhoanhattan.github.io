@@ -2895,7 +2895,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
         "h": "Khi cần đi khám",
         "blocks": [
           {
-            "p": "Đi khám sớm nếu thấy máu trong phân hoặc sụt cân không chủ ý. Nếu chảy máu nhiều hoặc choáng, đi cấp cứu ngay."
+            "p": "Đi khám sớm nếu thấy máu trong phân, phân đen như hắc ín hoặc sụt cân không chủ ý. Nếu chảy máu nhiều hoặc choáng, đi cấp cứu ngay."
           }
         ]
       }
@@ -2961,7 +2961,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
           "t": "MedlinePlus - Kháng sinh"
         },
         {
-          "url": "https://tracuu-mythoi.angiang.gov.vn/thong-bao-ve-viec-goi-cap-cuu-qua-dau-so-115-tren-dia-ban-tinh-giang",
+          "url": "https://angiang.gov.vn/vi/dau-so-115-tiep-nhan-va-cap-cuu-khan-cap-ve-y-te-tai-nan-o-an-giang",
           "t": "An Giang - Đầu số cấp cứu 115"
         }
       ],
@@ -2970,7 +2970,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
         "h": "Gọi 115 ngay",
         "blocks": [
           {
-            "p": "Gọi 115 ngay nếu khó thở, đau hoặc tức ngực kéo dài, lơ mơ hoặc khó đánh thức. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24."
+            "p": "Gọi 115 ngay nếu khó thở, đau hoặc tức ngực kéo dài, lơ mơ hoặc khó đánh thức, co giật, môi hoặc mặt tím tái, hoặc không đi tiểu. Ở trẻ nhỏ, gọi 115 nếu trẻ thở nhanh hoặc rút lõm lồng ngực khi thở. Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24."
           }
         ]
       }
@@ -3036,7 +3036,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
         "h": "Khi cần cấp cứu",
         "blocks": [
           {
-            "p": "Nếu nhìn thấy hoặc cảm thấy dây rốn ở âm đạo, gọi 115 ngay và làm theo hướng dẫn cấp cứu; không chạm hoặc đẩy dây rốn vào."
+            "p": "Nếu nhìn thấy hoặc cảm thấy dây rốn ở âm đạo, gọi 115 ngay và làm theo hướng dẫn cấp cứu; không chạm hoặc đẩy dây rốn vào. Trong lúc chờ, quỳ chống hai khuỷu tay xuống sàn, chúc người về phía trước, hoặc nằm nghiêng có gối kê dưới hông; không ăn uống."
           }
         ]
       }

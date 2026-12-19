@@ -43,12 +43,12 @@ window.PULSE_GDSK_EN_URGENT = {
     }
   ],
   "ran-can": [
-    "{\"h\":\"Đến viện ngay\",\"blocks\":[{\"p\":\"Mọi trường hợp rắn cắn đều cần đến viện, kể cả khi chưa thấy triệu chứng. Đặc biệt khi sưng lan nhanh, chảy máu, sụp mí, nói khó, khó thở. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24).\"}]}",
+    "{\"h\":\"Đến viện ngay\",\"blocks\":[{\"p\":\"Mọi trường hợp rắn cắn đều cần đến viện, kể cả khi chưa thấy triệu chứng. Đặc biệt khi sưng lan nhanh, chảy máu, sụp mí, nói khó, khó thở: gọi cấp cứu 115 ngay. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24).\"}]}",
     {
       "h": "Go to hospital immediately",
       "blocks": [
         {
-          "p": "Every snakebite needs immediate medical care, even before symptoms appear. Pay particular attention to rapidly spreading swelling, bleeding, drooping eyelids, difficulty speaking, or difficulty breathing. Go immediately to the nearest hospital or health facility, or call Nhat Tan Hospital at 0296 3562 357 (24/7)."
+          "p": "Every snakebite needs immediate medical care, even before symptoms appear. Pay particular attention to rapidly spreading swelling, bleeding, drooping eyelids, difficulty speaking, or difficulty breathing: call emergency services on 115 immediately. Go immediately to the nearest hospital or health facility, or call Nhat Tan Hospital at 0296 3562 357 (24/7)."
         }
       ]
     }
@@ -76,12 +76,12 @@ window.PULSE_GDSK_EN_URGENT = {
     }
   ],
   "ngo-doc-ruou-thuc-pham": [
-    "{\"h\":\"Đến viện ngay\",\"blocks\":[{\"p\":\"Sau uống rượu: lơ mơ, gọi khó tỉnh, nôn nhiều, thở chậm, nhìn mờ; sau ăn: nôn, tiêu chảy nhiều, khát, tiểu ít, đi ngoài ra máu, sốt cao. Nhiều người cùng ăn cùng bị. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24).\"}]}",
+    "{\"h\":\"Đến viện ngay\",\"blocks\":[{\"p\":\"Sau uống rượu: lơ mơ, gọi khó tỉnh, nôn nhiều, thở chậm, nhìn mờ; gọi không tỉnh, co giật hoặc thở chậm thì gọi cấp cứu 115 ngay. Sau ăn: nôn, tiêu chảy nhiều, khát, tiểu ít, đi ngoài ra máu, sốt cao. Nhiều người cùng ăn cùng bị. Đến ngay bệnh viện, cơ sở y tế gần nhất hoặc gọi tổng đài Bệnh viện Nhật Tân 0296 3562 357 (24/24).\"}]}",
     {
       "h": "Go to hospital immediately",
       "blocks": [
         {
-          "p": "After drinking alcohol, watch for drowsiness, difficulty waking the person, repeated vomiting, slow breathing, or blurred vision. After eating, watch for vomiting, frequent diarrhoea, thirst, reduced urination, bloody stools, or a high fever. Several people who ate the same food may fall ill. Go immediately to the nearest hospital or health facility, or call Nhat Tan Hospital at 0296 3562 357 (24/7)."
+          "p": "After drinking alcohol, watch for drowsiness, difficulty waking the person, repeated vomiting, slow breathing, or blurred vision. If the person cannot be woken, has a seizure or is breathing slowly, call emergency services on 115 immediately. After eating, watch for vomiting, frequent diarrhoea, thirst, reduced urination, bloody stools, or a high fever. Several people who ate the same food may fall ill. Go immediately to the nearest hospital or health facility, or call Nhat Tan Hospital at 0296 3562 357 (24/7)."
         }
       ]
     }
