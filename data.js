@@ -12048,7 +12048,7 @@ window.PULSE_DATA = {
   "yhct": {
    "name": "Khoa Y học cổ truyền – Phục hồi chức năng",
    "intro": "Kết hợp điều trị y học cổ truyền với vật lý trị liệu, phục hồi chức năng hiện đại, giúp người bệnh giảm đau, cải thiện vận động, sớm trở lại sinh hoạt hằng ngày.",
-   "updated": "2026-11-21",
+   "updated": "2026-12-21",
    "facts": [
     [
      "Vị trí",
@@ -12097,7 +12097,7 @@ window.PULSE_DATA = {
     {
      "h": "Thành tích, sáng kiến",
      "items": [
-      "Năm 2025 đạt và vượt mục tiêu đề ra, bằng 132% so với năm 2024.",
+      "Năm 2025 thực hiện 49.000 lượt thủ thuật, tăng 15.000 lượt (44,12%) so với năm 2024 (34.000 lượt). Nguồn: Báo cáo rà soát của khoa ngày 21/12/2026.",
       "Giải Khuyến khích hội thi “Lắng nghe thấu cảm – giao tiếp sẻ san” năm 2025.",
       "Sáng kiến của kỹ thuật y: đồng phục nhận diện mỗi khoa một màu; cải tiến trang web của khoa và bệnh viện; đề xuất gửi thông tin lương, dịch vụ qua thư điện tử."
      ]
@@ -12151,8 +12151,8 @@ window.PULSE_DATA = {
     ]
    ],
    "noiquy": [
-    "Khi đến khám, xuất trình căn cước (có tích hợp bảo hiểm y tế) còn hạn tại buồng khám A29, A34; chế độ bảo hiểm được giải quyết kể từ lúc xuất trình thẻ.",
-    "Người bệnh đóng tạm ứng mỗi liệu trình tập; hết liệu trình lăn tay, thanh toán viện phí (bệnh viện hoàn lại nếu tạm ứng thừa, thiếu đóng thêm). Muốn tập tiếp liệu trình sau, đến buồng A29, A34 để được tư vấn.",
+    "Tiếp nhận khám Phục hồi chức năng tại A29; khám Y học cổ truyền tại A34.",
+    "Khi cần tiếp tục liệu trình, đến buồng khám phù hợp để được tư vấn.",
     "Người bệnh yếu, đi đứng khó khăn được hỗ trợ đăng ký khám, nhưng phải có thân nhân đi cùng.",
     "Chấp hành thứ tự sắp xếp của kỹ thuật y phòng tập; chú ý các bài tập về nhà được hướng dẫn.",
     "Giữ trật tự, vệ sinh; không hút thuốc, không quay phim, chụp ảnh trong phòng tập.",
