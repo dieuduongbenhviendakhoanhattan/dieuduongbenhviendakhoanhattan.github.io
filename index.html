@@ -67,7 +67,9 @@
 .nt-emergency-115{display:inline-flex;align-items:center;justify-content:center;gap:.45em;box-sizing:border-box;min-height:44px;padding:5px 14px;border-radius:9px;background:#a8222d;color:#fff!important;font-size:.95rem;font-weight:750;text-decoration:none}
 .nt-emergency-115 strong{font-size:1.18rem;letter-spacing:.03em}
 .nt-emergency-115:hover{background:#8d1c27;color:#fff}
-.nt-emergency-115.nt-switchboard{background:#125b9a;color:#fff!important}
+.nt-emergency-115.nt-switchboard{background:#125b9a;color:#fff!important;animation:nt-switchboard-pulse 1.5s ease-in-out 3}
+@keyframes nt-switchboard-pulse{0%,100%{background-color:#125b9a;box-shadow:0 0 0 0 rgba(18,91,154,0)}50%{background-color:#146ea9;box-shadow:0 0 0 4px rgba(56,151,220,.40)}}
+@media(prefers-reduced-motion:reduce){.nt-emergency-115.nt-switchboard{animation:none}}
 .nt-emergency-115.nt-switchboard:hover{background:#0b4679;color:#fff}
 .nt-emergency-115.nt-switchboard strong{white-space:nowrap}
 .nt-front-search{padding-block:12px 8px}
