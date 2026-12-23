@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400&display=swap">
-<link rel="stylesheet" href="styles.css?v=20261223-discover">
+<link rel="stylesheet" href="styles.css?v=20261223-discover2">
 <style>
 @media (max-width: 640px) {
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -303,6 +303,10 @@
       <input id="nt-front-query" type="search" enterkeyhint="search" autocomplete="off" maxlength="120" placeholder="Ví dụ: té ngã, Khoa Nhi, bảo hiểm y tế" data-en-placeholder="e.g. falls, pediatrics, insurance" data-km-placeholder="ឧ. ដួល កុមារ ធានារ៉ាប់រងសុខភាព">
       <button type="submit" data-en="Search" data-km="ស្វែងរក">Tìm</button>
     </div>
+    <div id="nt-suggestions" class="nt-suggestions" aria-labelledby="nt-suggestion-label" hidden>
+      <h2 id="nt-suggestion-label" data-en="Suggested results" data-km="លទ្ធផលដែលបានណែនាំ">Gợi ý tìm kiếm</h2>
+      <ul id="nt-suggestion-list" aria-live="polite"></ul>
+    </div>
   </form>
   <section id="nt-site-results" class="container nt-site-results" aria-labelledby="nt-result-heading" hidden>
     <div class="nt-result-head"><h2 id="nt-result-heading" tabindex="-1" data-en="Search results" data-km="លទ្ធផលស្វែងរក">Kết quả tìm kiếm</h2><button id="nt-result-close" type="button" data-en="Clear" data-km="សម្អាត">Xóa</button></div>
@@ -313,7 +317,7 @@
       <div class="hero-intro">
       <div class="eyebrow"><span class="dot"></span><span data-i18n="heroEyebrow">BỆNH VIỆN ĐA KHOA NHẬT TÂN</span></div>
         <figure class="hero-hospital">
-          <img src="img/bv/toan-canh-bv-nhat-tan-800.jpg?v=20261130d" width="800" height="600" decoding="async" alt="Toàn cảnh Bệnh viện Đa khoa Nhật Tân nhìn từ trên cao" data-en-alt="Aerial view of Nhat Tan General Hospital" data-km-alt="ទិដ្ឋភាពពីលើអាកាស មន្ទីរពេទ្យពហុព្យាបាល ញ៉ាត់តឹន">
+          <img src="img/bv/toan-canh-bv-nhat-tan-800.jpg?v=20261130d" width="800" height="600" fetchpriority="high" decoding="async" alt="Toàn cảnh Bệnh viện Đa khoa Nhật Tân nhìn từ trên cao" data-en-alt="Aerial view of Nhat Tan General Hospital" data-km-alt="ទិដ្ឋភាពពីលើអាកាស មន្ទីរពេទ្យពហុព្យាបាល ញ៉ាត់តឹន">
         </figure>
       <h1 class="hero-title">
         <span class="hero-name" data-en="Nhat Tan <span class=&quot;nw&quot;>Nursing</span>">Điều dưỡng <span class="nw">Nhật Tân</span></span>
@@ -594,7 +598,7 @@
   <script src="gdsk-anaphylaxis-20261217.js?v=1"></script>
   <script src="gdsk-burns-20261217.js?v=1"></script>
   <script src="gdsk-fav-20261217.js?v=1"></script>
-  <script src="app.js?v=20261223-discover"></script>
+  <script src="app.js?v=20261223-discover2"></script>
 <script id="nt-nav-script">
 (function(){
  var nav=document.getElementById("nt-nav");

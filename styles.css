@@ -1307,3 +1307,26 @@ html[lang="km"] .btn-booking::after, html[lang="km"] .booking-bar::after { conte
 [data-theme="dark"] .nt-discover, [data-theme="dark"] .nt-site-results { background:#192c3e; border-color:#527694; }
 [data-theme="dark"] .nt-discover > summary,[data-theme="dark"] .nt-result-kind,[data-theme="dark"] .nt-site-results button,[data-theme="dark"] .nt-essential a { color:#e5f3ff; background:#203f57; border-color:#7299bd; }
 @media(max-width:600px){.nt-essential a{flex-basis:100px;font-size:.88rem;padding:7px}.nt-front-fields button{min-width:60px}.nt-discover>summary{padding:12px 9px}.nt-discover > .container{padding-inline:7px}}
+
+/* Compact suggestions and related health links. Render only after input/article. */
+.nt-suggestions { margin-top:7px; border:1px solid #afc4d4; background:var(--surface,#fff); border-radius:12px; padding:8px 12px; }
+.nt-suggestions h2 { font-size:.91rem; margin:0 0 5px; font-weight:700; color:inherit; }
+.nt-suggestions ul,.nt-related-list { margin:0; padding:0; list-style:none; }
+.nt-suggestions li + li,.nt-related-list li+li { border-top:1px solid #d3e0eb; }
+.nt-suggestions a,.nt-related-list a { color:inherit; display:flex; gap:6px 10px; align-items:center; flex-wrap:wrap; text-decoration:none; padding:9px 3px; min-height:44px; font-weight:650; overflow-wrap:anywhere; }
+.nt-suggestions a:hover,.nt-related-list a:hover { text-decoration:underline; }
+.nt-suggestions a:focus-visible,.nt-related-list a:focus-visible { outline:3px solid #cb7626; outline-offset:-3px; border-radius:7px; }
+.nt-related-articles { border:1px solid #c0d1e1; border-radius:12px; padding:14px 16px; margin:24px 0 10px; background:var(--surface,#fff); }
+.nt-related-articles h2 { margin:0 0 6px; font-size:clamp(1.1rem,2vw,1.25rem); }
+.nt-related-list a::before { content:"›"; font-size:1.4em; color:#2366a1; flex:none; }
+[data-theme="dark"] .nt-related-articles,[data-theme="dark"] .nt-suggestions { background:#192c3e; border-color:#527694; }
+[data-theme="dark"] .nt-related-list a::before { color:#bde1ff; }
+@media(max-width:600px){
+  .nt-front-fields input { font-size:16px; min-width:0; }
+  .nt-front-fields button { min-width:56px; padding-inline:10px; }
+  .nt-result-head { flex-wrap:wrap; }
+  .nt-suggestions { padding:6px 9px; }
+  .nt-suggestions a,.nt-site-results li a { line-height:1.45; }
+  .nt-related-articles { margin-top:18px; padding:11px; }
+  .nt-discover > summary { overflow-wrap:anywhere; }
+}
