@@ -63,10 +63,13 @@
 [data-theme="dark"] .art-unit-pagination .art-nav-control:focus-visible { outline-color:#a1d6ff; }
 </style>
 <style id="nt-patient-first-style">
-.nt-emergency-row{display:flex;justify-content:flex-end;padding-block:5px}
+.nt-emergency-row{display:flex;justify-content:flex-end;gap:8px;align-items:stretch;padding-block:5px}
 .nt-emergency-115{display:inline-flex;align-items:center;justify-content:center;gap:.45em;box-sizing:border-box;min-height:44px;padding:5px 14px;border-radius:9px;background:#a8222d;color:#fff!important;font-size:.95rem;font-weight:750;text-decoration:none}
 .nt-emergency-115 strong{font-size:1.18rem;letter-spacing:.03em}
 .nt-emergency-115:hover{background:#8d1c27;color:#fff}
+.nt-emergency-115.nt-switchboard{background:#125b9a;color:#fff!important}
+.nt-emergency-115.nt-switchboard:hover{background:#0b4679;color:#fff}
+.nt-emergency-115.nt-switchboard strong{white-space:nowrap}
 .nt-front-search{padding-block:12px 8px}
 .nt-front-search label{font-weight:750;display:block;margin-bottom:5px}
 .nt-front-fields{display:flex;gap:7px;align-items:stretch;max-width:38rem}
@@ -79,7 +82,7 @@
 .nt-quiz-optional{margin:.65rem 0;padding-inline:2px}
 .nt-quiz-optional summary{min-height:44px;padding:9px 0;box-sizing:border-box;font-weight:650;cursor:pointer}
 #page-view .nt-priority-link{display:block;margin:.55rem 0}
-@media(max-width:600px){.nt-emergency-row{justify-content:flex-start}}
+@media(max-width:600px){.nt-emergency-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:7px}.nt-emergency-row .nt-emergency-115{flex-direction:column;text-align:center;min-width:0;min-height:58px;padding:6px 5px;gap:2px;font-size:clamp(.72rem,2.8vw,.88rem);line-height:1.3;overflow-wrap:anywhere}.nt-emergency-row .nt-emergency-115 strong{font-size:clamp(.97rem,4vw,1.18rem);letter-spacing:0;white-space:nowrap}}
 </style>
 <style id="nt-pilot-layout-style">
 #page-view .nt-pilot-toc{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border:1px solid #b9d3de;border-radius:14px;background:#e8f4f5;margin:1.25rem 0 1rem}
@@ -253,14 +256,13 @@
     <div class="container topbar-inner">
       <a id="hot-link" class="hot" href="#news-section"><span class="hot-badge" data-i18n="hotLabel">Tin mới</span><span id="hot-title" class="hot-title"></span></a>
       <div class="topbar-links">
-        <a class="tel-115" href="tel:02963562357" data-en="Hospital switchboard 24/7: 0296 3562 357" data-km="លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង៖ 0296 3562 357">Tổng đài bệnh viện 24/24: 0296 3562 357</a>
         <a class="tel-work" href="tel:02963562678" data-en="Work enquiries: 0296 3562 678" data-km="ទំនាក់ទំនងការងារ៖ 0296 3562 678">Liên hệ công việc: 0296 3562 678</a>
         <a href="#/privacy" data-en="Contact">Liên hệ</a>
         <a id="contact-top" href="#" hidden data-i18n="footerContact">Liên hệ</a>
       </div>
     </div>
   </div>
-  <div class="container nt-emergency-row"><a class="nt-emergency-115" href="tel:115"><span data-en="Call emergency services" data-km="ហៅសេវាសង្គ្រោះបន្ទាន់">Gọi cấp cứu</span> <strong>115</strong></a></div>
+  <div class="container nt-emergency-row"><a class="nt-emergency-115" href="tel:115"><span data-en="Call emergency services" data-km="ហៅសេវាសង្គ្រោះបន្ទាន់">Gọi cấp cứu</span> <strong>115</strong></a><a class="nt-emergency-115 nt-switchboard" href="tel:02963562357"><span data-en="Hospital switchboard 24/7" data-km="លេខទំនាក់ទំនងមន្ទីរពេទ្យ ២៤ ម៉ោង">Tổng đài bệnh viện 24/24</span> <strong>0296 3562 357</strong></a></div>
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="Điều dưỡng Bệnh viện Đa khoa Nhật Tân" data-en-aria-label="Nursing, Nhat Tan General Hospital">
       <img class="brand-logo nt-hospital-logo" src="logo-nhattan.png?v=20261204brand1" alt="Bệnh viện Đa khoa Nhật Tân" data-en-alt="Nhat Tan General Hospital" data-km-alt="និមិត្តសញ្ញាមន្ទីរពេទ្យពហុព្យាបាល Nhật Tân" width="990" height="320">
