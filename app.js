@@ -321,6 +321,7 @@
         if (!addN.length && !addT.length) return;
         var byDate = function (a, b) { return (b.date || "").localeCompare(a.date || ""); };
         DATA.news = addN.concat(DATA.news).sort(byDate);
+        if (siteQuery) renderSiteSearch();
         DATA.notices = addT.concat(DATA.notices || []).sort(byDate);
         renderNews(); renderNotices(); renderHot(); renderTopics();
       })
@@ -794,7 +795,7 @@
     if (open) searchInput.focus();
     else { searchInput.value = ""; state.query = ""; renderNews(); renderTools(); renderDepts(); renderRoles(); renderGdsk(); }
   }
-  searchBtn.addEventListener("click", function () { setSearch(panel.hidden); });
+  searchBtn.addEventListener("click", function () { showSiteSearch(); });
   $("search-close").addEventListener("click", function () { setSearch(false); });
   searchInput.addEventListener("input", function () { state.query = searchInput.value.trim(); renderNews(); renderTools(); renderDepts(); renderRoles(); renderGdsk(); });
   searchInput.addEventListener("keydown", function (e) { if (e.key === "Escape") setSearch(false); });
@@ -2999,6 +3000,7 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     window.scrollTo(0, window.scrollY + target.getBoundingClientRect().top - offset - 14);
   }
   function route(scroll) {
+    openDiscoveryForHash();
     var name = currentPage();
     if (name) {
       homeView.hidden = true;
@@ -3399,6 +3401,97 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     pageView.appendChild(el("p", {}, [el("a", { href: "#/gdsk", text: copy[2] })]));
     document.title = copy[0];
   }
+  // Site discovery: searchable public content, no data leaves the browser.
+  var siteQuery = "", siteLimit = 12;
+  function openDiscoveryForHash() {
+    var h = location.hash, target;
+    if (GDSK_HOME_RE.test(h) || TT_RE.test(h)) target = $("gdsk-section");
+    else if (h.length > 1 && h.charAt(1) !== "/") target = $(h.slice(1));
+    if (target) {
+      var disclosure = target.closest(".nt-discover");
+      if (disclosure) disclosure.open = true;
+    }
+  }
+  function showSiteSearch() {
+    if (homeView.hidden) { location.hash = "#top"; route(false); }
+    var input = $("nt-front-query");
+    if (input) { input.focus({preventScroll:true}); input.scrollIntoView({block:"center"}); }
+  }
+  function normalizedSearch(s) {
+    return fold(String(s || "").normalize("NFC").replace(/[\u200b-\u200d\u2060\ufeff]/g,"")).replace(/[^\p{L}\p{M}\p{N}]+/gu," ").trim();
+  }
+  function siteSearchResults(q) {
+    var query = normalizedSearch(q);
+    if (!query) return [];
+    var words = query.split(/\s+/), rows = [], seen = new Set();
+    var isKhmer=/[\u1780-\u17ff]/.test(query);
+    function contains(field,word){return isKhmer ? field.includes(word) : field.split(" ").some(function(token){return token===word || (word.length>=4&&token.indexOf(word)===0);});}
+    function add(href, title, kind, extras) {
+      if (!href || !title || !/^#(?:\/|[a-z])/.test(href) || href === "#top") return;
+      var key = href + "|" + title;
+      if (seen.has(key)) return; seen.add(key);
+      var name = normalizedSearch(title), other = normalizedSearch((extras || []).join(" "));
+      var found = words.every(function(w){return contains(name,w)||contains(other,w);});
+      if (!found) return;
+      var score = (name===query ? 100 : name.includes(query) ? 55 : 0) + words.filter(function(w){return contains(name,w);}).length*12 + (other.includes(query)?5:0);
+      if (href==="#/nguoibenh/bhyt" && /^(bhyt|bao hiem y te|health insurance|insurance|ធានារ៉ាប់រងសុខភាព)$/.test(query)) score+=100;
+      if (href==="#/gdsk/phong-te-nga-khi-nam-vien" && /^(te nga|fall|falls|fall prevention)$/.test(query)) score+=45;
+      rows.push({href:href,title:title,kind:kind,score:score});
+    }
+    var articleKind = chooseCopy("Bài GDSK","Health article","អត្ថបទសុខភាព");
+    var unitKind = chooseCopy("Khoa, bộ phận","Department","ផ្នែក");
+    var pageKind = chooseCopy("Danh mục","Category","ប្រភេទ");
+    var newsKind = chooseCopy("Tin tức","News","ព័ត៌មាន");
+    (DATA.gdsk.topics || []).forEach(function(tp){
+      var art=tp.article||{}, group=DATA.gdsk.groups[tp.group], title=clinicTopicTitle(tp);
+      add("#/gdsk/"+tp.slug,title,articleKind,[tp.title,tp.slug.replace(/-/g," "),tp.khoa,tr(tp.khoa),group&&tr(group.label),art.heading].concat((tp.points||[]).map(tr),(art.sections||[]).map(function(s){return tr(s.h); })));
+    });
+    (DATA.departments||[]).forEach(function(g){
+      if (g.group==="phong") return;
+      g.units.forEach(function(u){if(!gdskUnitExcluded(u.page)) add("#/khoa/"+u.page,tr(u.name),unitKind,[u.name,tr(u.desc),u.page==="nhi"?"pediatric paediatric pediatrics children trẻ em":""]);});
+    });
+    add("#/nguoibenh/bhyt",chooseCopy("Bảo hiểm y tế (BHYT)","Health insurance (BHYT)","ធានារ៉ាប់រងសុខភាព (BHYT)"),pageKind,["bao hiem y te","insurance","ធានារ៉ាប់រងសុខភាព"]);
+    // Navigation targets also cover public pages not represented by DATA.pages.
+    document.querySelectorAll("#nt-nav a[href],#tra-cuu-nhanh a[href]").forEach(function(a){
+      if(a.hidden || a.getAttribute("href")==="#") return;
+      var n=a.querySelector("[data-en]")||a;
+      add(a.getAttribute("href"),a.textContent.trim(),pageKind,[n.dataset.vi,n.getAttribute("data-en"),n.getAttribute("data-km"),a.getAttribute("href")==="#/nguoibenh/bhyt"?"BHYT insurance health coverage":""]);
+    });
+    [
+      ["org", "Mạng lưới quản lý điều dưỡng", "Nursing management", "បណ្តាញគ្រប់គ្រងគិលានុបដ្ឋាក", "org-section", "tổ chức nhân lực"],
+      ["comm", "Phương châm giao tiếp SBAR, AIDET", "Communication: SBAR, AIDET", "ការទំនាក់ទំនង SBAR, AIDET", "comm-section", "ISBAR bàn giao giao tiếp"],
+      ["roles", "Vai trò điều dưỡng, hộ sinh, kỹ thuật y", "Nursing, midwifery and medical technologist roles", "តួនាទីគិលានុបដ្ឋាក ឆ្មប និងបច្ចេកទេសវេជ្ជសាស្ត្រ", "roles-section", "ai hỗ trợ bạn"]
+    ].forEach(function(r){add("#"+r[4],chooseCopy(r[1],r[2],r[3]),pageKind,[r[1],r[2],r[3],r[5]]);});
+    ["about","guides","privacy","terms","nguoibenh","daotao","hoidap"].forEach(function(key){
+      var p=DATA.pages&&DATA.pages[key]; if(!p)return;
+      var localized=function(v){return v&&typeof v==="object"?v[state.lang]||v.vi:tr(v);};
+      var fields=[localized(p.intro)];
+      (p.sections||[]).forEach(function(sec){fields.push(localized(sec.h));});
+      add("#/"+key,localized(p.title),pageKind,fields);
+    });
+    (DATA.news||[]).forEach(function(n){
+      add(n.url,n.title[state.lang]||tr(n.title.vi),newsKind,[n.title.vi,n.summary&&n.summary[state.lang]]);
+    });
+    // Prefer the article/department over a duplicate navigation entry.
+    rows.sort(function(a,b){return b.score-a.score||a.title.localeCompare(b.title,state.lang);});
+    var links=new Set();
+    return rows.filter(function(r){if(links.has(r.href))return false;links.add(r.href);return true;});
+  }
+  function renderSiteSearch() {
+    var result=$("nt-site-results"),list=$("nt-result-list");
+    if (!result||!list) return;
+    result.hidden=!siteQuery;
+    list.textContent="";
+    if(!siteQuery)return;
+    var rows=siteSearchResults(siteQuery);
+    $("nt-result-count").textContent=rows.length ?
+      chooseCopy(rows.length+" kết quả",rows.length+" results","លទ្ធផល "+rows.length) :
+      chooseCopy("Chưa tìm thấy. Thử từ khác hoặc chọn danh mục bên dưới.","No results. Try another word or explore the categories below.","រកមិនឃើញ។ សាកល្បងពាក្យផ្សេង ឬជ្រើសប្រភេទខាងក្រោម។");
+    rows.slice(0,siteLimit).forEach(function(r){
+      list.appendChild(el("li",{},[el("a",{href:r.href},[el("span",{class:"nt-result-kind",text:r.kind}),el("span",{text:r.title})])]));
+    });
+    $("nt-result-more").hidden=rows.length<=siteLimit;
+  }
   function renderAll() {
     syncGdskLanguage();
     applyI18n();
@@ -3412,19 +3505,28 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
     renderPricing();
     renderNotices();
     renderTopics();
+    renderSiteSearch();
     route(false);
   }
   (function () {
     var front = $("nt-front-search"), input = $("nt-front-query");
     if (front && input) front.addEventListener("submit", function (evt) {
       evt.preventDefault();
-      var q = $("gdsk-q");
-      if (!q) return;
-      gdskKhoa = "all"; gdskGroup = "all";
-      q.value = input.value.trim();
-      q.dispatchEvent(new Event("input", { bubbles: true }));
-      var result = $("gdsk-find-h");
-      if (result) { result.tabIndex = -1; scrollToPageTarget(result); }
+      siteQuery=input.value.trim();
+      siteLimit=12; renderSiteSearch();
+      if(siteQuery) $("nt-result-heading").focus({preventScroll:true});
+    });
+    $("nt-result-close").addEventListener("click",function(){siteQuery="";input.value="";renderSiteSearch();input.focus();});
+    $("nt-result-more").addEventListener("click",function(){siteLimit+=12;renderSiteSearch();});
+    input.addEventListener("input",function(){if(!input.value.trim()){siteQuery="";renderSiteSearch();}});
+    document.addEventListener("click",function(e){
+      var a=e.target.closest("a[href^='#']");
+      if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      var h=a.getAttribute("href");
+      if(h==="#top") return;
+      var target=GDSK_HOME_RE.test(h)||TT_RE.test(h)?$("gdsk-section"):h.charAt(1)!=="/"?$(h.slice(1)):null;
+      var disclosure=target&&target.closest(".nt-discover");
+      if(disclosure)disclosure.open=true;
     });
     var quick = $("focus-find-gdsk");
     if (quick) quick.addEventListener("click", function (evt) {
@@ -3439,5 +3541,6 @@ if (state.lang === "en" && (name === "nguoibenh" || name === "hoidap")) {
   })();
 
   renderAll();
+  if(location.hash && location.hash.charAt(1)!=="/" && location.hash!=="#top") { var initialTarget=$(location.hash.slice(1)); if(initialTarget) requestAnimationFrame(function(){initialTarget.scrollIntoView({block:"start"});}); }
   loadSheetNews();
 })();
