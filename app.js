@@ -995,7 +995,7 @@
     if (hit && x.khoa !== "kham-benh") pageView.appendChild(el("p", { class: "unit-also" }, [document.createTextNode(L("Điều trị nội trú liên quan: ", "Related inpatient department: ")), el("a", { href: "#/khoa/" + x.khoa, text: tr(hit.u.name) })]));
     pageView.appendChild(el("section", { class: "page-section khoa-qr" }, [el("h2", { text: L("Mã QR của phòng khám", "Clinic QR code") }),
       el("img", { src: "img/qr/pk-" + x.slug + ".png?v=20261130a", alt: L("Mã QR ", "QR code ") + outpatientKm(x.name), loading: "lazy", width: "280" }),
-      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
+      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)"))]),
       el("p", { text: L("Dán tại cửa phòng khám; người bệnh quét để xem thông tin phòng khám và đọc bài giáo dục sức khỏe.", "Posted at the clinic door.") })]));
     document.title = outpatientKm(x.name) + L(" — Điều dưỡng BV Nhật Tân", " — Nhat Tan Hospital Nursing");
   }
@@ -1278,7 +1278,7 @@
     pageView.appendChild(el("section", { class: "page-section gdsk-qr" }, [
       el("h2", { text: L("Mã QR của đơn vị", "QR code for this unit") }),
       el("img", { src: "img/qr/don-vi-" + key + ".png?v=20261130a", alt: L("Mã QR mở trang ", "QR code opening the page ") + tr(name), width: "180", height: "180" }),
-      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
+      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)"))]),
       el("p", { text: L("Quét mã để mở trang giới thiệu này trên điện thoại.", "Scan to open this introduction page on your phone.") }),
     ]));
   }
@@ -2054,6 +2054,42 @@
     if (art.approvedClinical) return chooseCopy(" · Đã duyệt chuyên môn", " · Clinically reviewed", " · បានពិនិត្យ និងអនុម័តដោយអ្នកជំនាញ");
     return "";
   }
+  // Preserve the Vietnamese source's provenance when a localized payload omits metadata.
+  // Do not treat approval of the source as an approval of the translation.
+  function articleMetadata(tp, art, withUnit) {
+    var entry = fiveGdskTopic(tp.slug);
+    var source = entry && entry.articles && entry.articles.vi || tp.article || {};
+    var phcn = window.PULSE_PHCN_ARTICLES_VI;
+    if (phcn && phcn[tp.slug]) source = phcn[tp.slug];
+    var lab = window.PULSE_LAB_UPDATE;
+    if (lab && tp.slug === lab.slug && lab.byLang.vi && lab.byLang.vi.article) source = lab.byLang.vi.article;
+    var neonatal = window.PULSE_NEONATAL_ARTICLES;
+    if (neonatal && neonatal[tp.slug] && neonatal[tp.slug].vi) source = neonatal[tp.slug].vi.article || source;
+    if (state.lang === "vi") source = art;
+    function valid(v) { return v != null && String(v).trim() !== "" && String(v) !== "undefined" && String(v) !== "null"; }
+    var bits = [];
+    var code = valid(art.code) ? art.code : source.code;
+    if (valid(code)) bits.push(chooseCopy("Mã ", "Code ", "លេខកូដ ") + code);
+    var version = valid(art.version) ? art.version : source.version;
+    if (valid(version)) {
+      var sourceVersion = state.lang !== "vi" && valid(source.version) && (!valid(art.version) || String(version) === String(source.version));
+      bits.push((sourceVersion ? chooseCopy("Phiên bản nguồn tiếng Việt ", "Vietnamese source version ", "កំណែឯកសារយោងជាភាសាវៀតណាម ") : chooseCopy("Phiên bản ", "Version ", "កំណែ ")) + version);
+    }
+    if (valid(art.checked)) bits.push(chooseCopy("Ngày kiểm tra nguồn ", "Sources checked ", "ថ្ងៃពិនិត្យឯកសារយោង ") + formatDate(art.checked));
+    if (withUnit) {
+      var unit = valid(art.unit) ? art.unit : valid(source.unit) ? source.unit : tp.khoa;
+      if (valid(unit)) bits.push(chooseCopy("Đơn vị phụ trách: ", "Responsible: ", "ផ្នែកទទួលខុសត្រូវ៖ ") + String(unit).split(/\s*·\s*/).map(tr).join(" · "));
+    }
+    if (state.lang === "vi") {
+      if (!withUnit && valid(art.approved)) bits.push(chooseCopy("Duyệt ngày ", "Approved ", "បានអនុម័តនៅថ្ងៃ ") + formatDate(art.approved));
+      else if (articleApproval(art)) bits.push(articleApproval(art).replace(/^ · /, ""));
+    } else if (source.issued === true) {
+      bits.push(chooseCopy("Nguồn tiếng Việt đã ký ban hành", "Vietnamese source officially issued", "ឯកសារយោងជាភាសាវៀតណាមបានចេញជាផ្លូវការ"));
+    } else if (source.approvedClinical === true) {
+      bits.push(chooseCopy("Nguồn tiếng Việt đã duyệt chuyên môn", "Vietnamese source clinically reviewed", "ឯកសារយោងជាភាសាវៀតណាមបានពិនិត្យនិងអនុម័តដោយអ្នកជំនាញ"));
+    }
+    return bits.join(" · ");
+  }
   function articleNhatTanEmergencyAvailability() {
     return chooseCopy(
       "Khoa Cấp cứu Bệnh viện Đa khoa Nhật Tân tiếp nhận 24/24.",
@@ -2235,7 +2271,7 @@
       pageView.appendChild(el("section", { class: "page-section art-refs" }, [
         el("h2", { text: L("Nguồn và phiên bản", "Sources and version") }),
         det,
-        el("p", { class: "art-meta", text: (art.code ? L("Mã ", "Code ") + art.code + " · " : "") + L("Phiên bản ", "Version ") + art.version + (art.checked ? L(" · Ngày kiểm tra nguồn ", " · Sources checked ") + formatDate(art.checked) : "") + L(" · Đơn vị phụ trách: ", " · Responsible: ") + (art.unit || tr(tp.khoa) || "Phòng Điều dưỡng") + articleApproval(art) }),
+        el("p", { class: "art-meta", text: articleMetadata(tp, art, true) }),
       ]));
     }
   }
@@ -2490,7 +2526,7 @@
       pageView.appendChild(el("section", { class: "page-section art-refs" }, [
         el("h2", { text: L("Tài liệu tham khảo", "References") }),
         el("ol", {}, art.refs.map(function (r) { return el("li", { text: r }); })),
-        el("p", { class: "art-meta", text: L("Mã ", "Code ") + art.code + L(" · Phiên bản ", " · Version ") + art.version + (art.approved ? L(" · Duyệt ngày ", " · Approved ") + formatDate(art.approved) : articleApproval(art)) }),
+        el("p", { class: "art-meta", text: articleMetadata(tp, art, false) }),
       ]));
     }
     var also = unitsOfTopic(tp);
@@ -2515,7 +2551,7 @@
       qrImg,
       qrHint,
       el("p", {}, [el("a", { href: topicLink, text: qrLinkText[state.lang] })]),
-      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)")), el("br"), el("span", { class: "qr-phone-km", lang: "km", text: "មិនអាចស្កេនកូដបានទេ? សូមទូរស័ព្ទមក ២៤ម៉ោង" })]),
+      el("p", { class: "qr-phone" }, [document.createTextNode(L("Không quét được mã? Gọi ", "Can't scan? Call ")), el("a", { href: "tel:02963562357", text: "0296 3562 357" }), document.createTextNode(L(" (tổng đài 24/24)", " (24/7 switchboard)"))]),
     ]));
     pageView.appendChild(el("p", { class: "page-note", text: afterVax ? afterVax.footer : L("Nội dung mang tính hướng dẫn chung, không thay thế chỉ định của bác sĩ. Khi có dấu hiệu nặng, đến bệnh viện, cơ sở y tế gần nhất ngay. Tổng đài: 0296 3562 357.", "General guidance only, not a substitute for medical advice. If warning signs appear, go to the nearest hospital or health facility immediately. Switchboard: 0296 3562 357.") }));
     if (unitNav) {
