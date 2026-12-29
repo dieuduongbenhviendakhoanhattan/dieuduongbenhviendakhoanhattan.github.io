@@ -3054,7 +3054,12 @@ window.PULSE_DATA = {
       },
       {"t": "American Diabetes Association. Standards of Care in Diabetes 2026, mục 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises.", "url": "https://doi.org/10.2337/dc26-S006", "org": "ADA"},
       {"t": "American Diabetes Association. Standards of Care in Diabetes 2026, mục 9: Pharmacologic Approaches to Glycemic Treatment (phần kỹ thuật tiêm insulin).", "url": "https://doi.org/10.2337/dc26-S009", "org": "ADA"},
-      {"t": "NHS. How and when to take intermediate-acting insulin (nguồn minh họa kỹ thuật sử dụng bút cho insulin tác dụng trung bình).", "url": "https://www.nhs.uk/medicines/insulin/intermediate-acting-insulin/how-and-when-to-take-intermediate-acting-insulin/", "org": "NHS"}
+      {"t": "NHS. How and when to take intermediate-acting insulin (nguồn minh họa kỹ thuật sử dụng bút cho insulin tác dụng trung bình).", "url": "https://www.nhs.uk/medicines/insulin/intermediate-acting-insulin/how-and-when-to-take-intermediate-acting-insulin/", "org": "NHS"},
+      {
+       "t": "Bộ Y tế. Quyết định 4031/QĐ-BYT (công bố 25/12/2026): Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2, thay thế Quyết định 5481/QĐ-BYT năm 2020.",
+       "url": "https://kcb.vn/tin-tuc/quyet-dinh-4031-qd-byt-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2-.html",
+       "org": "Bộ Y tế"
+      }
      ],
      "credit": "Hình 1, 3, 4, 5 lấy từ thiết kế Canva poster Đái tháo đường típ 2. Hình 2, 6, 7 được tạo bằng AI và đối chiếu hướng dẫn CDC [1]–[3]; không phải ảnh người bệnh.",
      "heading": "Dùng thuốc đúng, ăn uống hợp lý, theo dõi đều để phòng biến chứng.",
@@ -4770,7 +4775,7 @@ window.PULSE_DATA = {
           "Dùng thuốc giãn phế quản dạng hít hằng ngày theo đơn, kể cả khi thấy đỡ khó thở.",
           "Mỗi loại bình hít có cách dùng riêng: nhờ nhân viên y tế hướng dẫn và xem lại kỹ thuật mỗi lần tái khám; mang bình theo khi đi khám.",
           "Súc miệng sau khi hít thuốc có corticoid.",
-          "Người dùng oxy tại nhà: dùng đúng lưu lượng, đủ số giờ theo chỉ định; tránh xa lửa, bếp khi thở oxy."
+          "Người dùng oxy tại nhà: chỉ dùng khi được bác sĩ chỉ định, đúng lưu lượng và thời gian được hướng dẫn; không tự tăng hoặc giảm lưu lượng. Không hút thuốc hoặc để người khác hút thuốc gần thiết bị oxy; tránh bếp, lửa và nguồn nhiệt. Nếu khó thở tăng nhiều, tím môi hoặc lơ mơ, gọi 115 ngay."
          ],
          "ordered": false
         }
@@ -4838,7 +4843,12 @@ window.PULSE_DATA = {
        "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
        "org": "Global Initiative for Chronic Obstructive Lung Disease (GOLD)"
       },
-      "Bộ Y tế. Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính."
+      "Bộ Y tế. Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính.",
+      {
+       "t": "NHS. Home oxygen therapy.",
+       "url": "https://www.nhs.uk/tests-and-treatments/home-oxygen-treatment/",
+       "org": "NHS"
+      }
      ],
      "unit": "Khoa Nội tổng quát · Phòng Điều dưỡng"
     },
@@ -9787,7 +9797,7 @@ window.PULSE_DATA = {
      "version": "01",
      "issued": false,
      "approvedClinical": true,
-     "checked": "2026-11-28",
+     "checked": "2026-12-29",
      "lead": "Dành cho người bệnh và người nhà đến Buồng khám A3, A5 (Nội tiết).",
      "heading": "Biết cách xử trí khi đường huyết xuống thấp",
      "remember": [
@@ -9809,7 +9819,7 @@ window.PULSE_DATA = {
        "h": "Xử trí khi còn tỉnh",
        "blocks": [
         {
-         "p": "Với người lớn còn nuốt an toàn và đường huyết dưới 70 mg/dL, dùng 15 g đường hấp thu nhanh."
+         "p": "Với người lớn còn tỉnh, nuốt an toàn và đường huyết dưới 70 mg/dL (3,9 mmol/L), dùng 15 g glucose hoặc đường hấp thu nhanh."
         }
        ]
       },
@@ -9817,7 +9827,7 @@ window.PULSE_DATA = {
        "h": "Tự kiểm tra",
        "blocks": [
         {
-         "p": "Đo lại sau 15 phút. Nếu vẫn dưới 70 mg/dL, lặp lại. Hỏi bác sĩ kế hoạch riêng cho trẻ em."
+         "p": "Đo lại sau 15 phút. Nếu vẫn dưới 70 mg/dL (3,9 mmol/L), lặp lại. Khi hồi phục, ăn bữa chính hoặc bữa phụ phù hợp. Báo bác sĩ nếu hạ đường huyết tái diễn hoặc không cải thiện; không tự chỉnh thuốc. Hỏi bác sĩ kế hoạch riêng cho trẻ em."
         }
        ]
       },
@@ -9825,7 +9835,7 @@ window.PULSE_DATA = {
        "h": "Nếu lơ mơ hoặc bất tỉnh",
        "blocks": [
         {
-         "p": "Gọi cấp cứu 115. Không cho ăn uống. Dùng glucagon nếu có sẵn và đã được hướng dẫn."
+         "p": "Gọi cấp cứu 115. Không cho ăn uống. Chỉ dùng glucagon nếu đã được kê đơn và người hỗ trợ đã được hướng dẫn cách dùng."
         }
        ]
       }
@@ -9835,6 +9845,11 @@ window.PULSE_DATA = {
        "t": "CDC. Treatment of Low Blood Sugar (Hypoglycemia).",
        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html",
        "org": "CDC"
+      },
+      {
+       "t": "Bộ Y tế. Quyết định 4031/QĐ-BYT (công bố 25/12/2026): Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2, thay thế Quyết định 5481/QĐ-BYT năm 2020.",
+       "url": "https://kcb.vn/tin-tuc/quyet-dinh-4031-qd-byt-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2-.html",
+       "org": "Bộ Y tế"
       }
      ],
      "unit": "Nội tiết · Phòng Điều dưỡng"
